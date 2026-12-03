@@ -1,0 +1,6303 @@
+{
+  "stdlib": [
+    {
+      "mangled": ".?AVbad_alloc@std@@",
+      "td_va": "0xd3804c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVexception@std@@",
+      "td_va": "0xd38068",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVlogic_error@std@@",
+      "td_va": "0xd38168",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVlength_error@std@@",
+      "td_va": "0xd38188",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVbad_cast@std@@",
+      "td_va": "0xd39a98",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVbad_typeid@std@@",
+      "td_va": "0xd39ab4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV__non_rtti_object@std@@",
+      "td_va": "0xd39ad4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVbad_exception@std@@",
+      "td_va": "0xd39fa4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVout_of_range@std@@",
+      "td_va": "0xd3b254",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVfacet@locale@std@@",
+      "td_va": "0xd419d0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUctype_base@std@@",
+      "td_va": "0xd419f0",
+      "vtable_count": 0,
+      "vtable_addrs": [],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVios_base@std@@",
+      "td_va": "0xd41a10",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$_Iosb@H@std@@",
+      "td_va": "0xd41a2c",
+      "vtable_count": 0,
+      "vtable_addrs": [],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$basic_ios@DU?$char_traits@D@std@@@std@@",
+      "td_va": "0xd41a48",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$basic_ostream@DU?$char_traits@D@std@@@std@@",
+      "td_va": "0xd41a80",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$basic_istream@DU?$char_traits@D@std@@@std@@",
+      "td_va": "0xd41abc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$basic_iostream@DU?$char_traits@D@std@@@std@@",
+      "td_va": "0xd41af8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@",
+      "td_va": "0xd41b34",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@",
+      "td_va": "0xd41b70",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@",
+      "td_va": "0xd41bc0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVruntime_error@std@@",
+      "td_va": "0xd41c10",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVfailure@ios_base@std@@",
+      "td_va": "0xd41c5c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$ctype@D@std@@",
+      "td_va": "0xd41c80",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$num_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@",
+      "td_va": "0xd41ca0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$numpunct@D@std@@",
+      "td_va": "0xd41cf4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV_Locimp@locale@std@@",
+      "td_va": "0xd56fdc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVunderflow_error@std@@",
+      "td_va": "0xd572ac",
+      "vtable_count": 0,
+      "vtable_addrs": [],
+      "method_count": 0
+    }
+  ],
+  "other_game": [
+    {
+      "mangled": ".?AVSysAllocator@@",
+      "td_va": "0xd38084",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVMallocExtension@@",
+      "td_va": "0xd380a0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVTCMallocImplementation@@",
+      "td_va": "0xd38140",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVVirtualSysAllocator@@",
+      "td_va": "0xd381dc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVtype_info@@",
+      "td_va": "0xd39afc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCThread@@",
+      "td_va": "0xd3d21c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVPackCtrl@@",
+      "td_va": "0xd3d440",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCrc32@@",
+      "td_va": "0xd3d4a4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCHardwareCursor@@",
+      "td_va": "0xd3e178",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVICursorStrategy@@",
+      "td_va": "0xd3e198",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTextAttribute@@",
+      "td_va": "0xd3e2a4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCProgressBar@@",
+      "td_va": "0xd3e2fc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCText@@",
+      "td_va": "0xd3e318",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCPicture@@",
+      "td_va": "0xd3e32c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCommonDlg@@",
+      "td_va": "0xd3e37c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCUseVIPCardDlg@@",
+      "td_va": "0xd3e42c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSlot@@",
+      "td_va": "0xd3e474",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckToUseBindDlg@@",
+      "td_va": "0xd3e568",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSDETAIL_TIPS@@",
+      "td_va": "0xd3e91c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSDETAIL_TIPS_SPELL@@",
+      "td_va": "0xd3e938",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCursorUseSpellAtGround@@",
+      "td_va": "0xd3e9c0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCursorUseSpellToLE@@",
+      "td_va": "0xd3e9e8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCPopupMenu@@",
+      "td_va": "0xd3eb48",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCChannelGroup@@",
+      "td_va": "0xd3eb9c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTrackBar@@",
+      "td_va": "0xd3ecc4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCJoinTeamDlg@@",
+      "td_va": "0xd3ed90",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSDETAIL_TIPS_ITEM@@",
+      "td_va": "0xd3edac",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckBuyAmountDlg@@",
+      "td_va": "0xd3f1c0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckBuyNewDlg@@",
+      "td_va": "0xd3f204",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckBuyDlg@@",
+      "td_va": "0xd3f2a4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSDETAIL_TIPS_ENCHANT@@",
+      "td_va": "0xd3f480",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCEvent@lapis@@",
+      "td_va": "0xd3f4a4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCUpdateEvent@lapis@@",
+      "td_va": "0xd3f4c0",
+      "vtable_count": 0,
+      "vtable_addrs": [],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCaptchaReturnEvent@@",
+      "td_va": "0xd3f4e4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLoverLoverBreakDlg@@",
+      "td_va": "0xd3f57c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLoverMarryDlg@@",
+      "td_va": "0xd3f5a0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLoverDivorceDlg@@",
+      "td_va": "0xd3f5c0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLoverDivorceRecheckDlg@@",
+      "td_va": "0xd3f5e0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLoverChallengeDlg@@",
+      "td_va": "0xd3f608",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLoverRequestDlg@@",
+      "td_va": "0xd3f64c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCoolDownInfo@@",
+      "td_va": "0xd3f68c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCancelEnchantDlg@@",
+      "td_va": "0xd3fa2c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTinyClock@@",
+      "td_va": "0xd3fa90",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyCrop@@",
+      "td_va": "0xd3fdcc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVILifeEntity@@",
+      "td_va": "0xd3fe14",
+      "vtable_count": 0,
+      "vtable_addrs": [],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVIGameObj@@",
+      "td_va": "0xd3fe30",
+      "vtable_count": 0,
+      "vtable_addrs": [],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyTreeDlg@@",
+      "td_va": "0xd40010",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSDETAIL_TIPS_FAMILYTREE_TYPE@@",
+      "td_va": "0xd40078",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRaceTeamInviteEvent@@",
+      "td_va": "0xd402a8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCWeekSelectMenu@@",
+      "td_va": "0xd404e8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLuckyStarConfirmDlg@@",
+      "td_va": "0xd40748",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckRecruitJoinDlg@@",
+      "td_va": "0xd407a4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSDETAIL_TIPS_APPELLATION_TYPE@@",
+      "td_va": "0xd40850",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTipWindow@@",
+      "td_va": "0xd4087c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCInviteDlg@@",
+      "td_va": "0xd408ec",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBeInviteDlg@@",
+      "td_va": "0xd40908",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSBaseAttrib@@",
+      "td_va": "0xd40b44",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAchievement@@",
+      "td_va": "0xd40ba0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSetRateDlg@@",
+      "td_va": "0xd40c18",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckSetAADlg@@",
+      "td_va": "0xd40c54",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBFInsCheckDlg@@",
+      "td_va": "0xd40c90",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCArenaCheckDlg@@",
+      "td_va": "0xd40cb0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCWeddingCheckDlg@@",
+      "td_va": "0xd40cd0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBFTeamJoinDlg@@",
+      "td_va": "0xd40cf0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSBaseMember@@",
+      "td_va": "0xd40e7c",
+      "vtable_count": 0,
+      "vtable_addrs": [],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCResurrectDlg@@",
+      "td_va": "0xd411c0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckTransportDlg@@",
+      "td_va": "0xd411dc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTransportMenu@@",
+      "td_va": "0xd41200",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMessageDlg@@",
+      "td_va": "0xd415a0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMissionGotoDlg@@",
+      "td_va": "0xd415bc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyDlg@@",
+      "td_va": "0xd415f8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNE_CW_ClientUpdateFamilyMember@lapis@@",
+      "td_va": "0xd4165c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAddDlg@@",
+      "td_va": "0xd416d0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCInviteeDlg@@",
+      "td_va": "0xd4172c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSDETAIL_TIPS_MISSION@@",
+      "td_va": "0xd4176c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRebirthCheckDlg@@",
+      "td_va": "0xd4197c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMiniInfo@@",
+      "td_va": "0xd4199c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCConfirmDlg@@",
+      "td_va": "0xd41d7c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckWriteDlg@@",
+      "td_va": "0xd41dfc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckDeleteDlg@@",
+      "td_va": "0xd41e1c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMentorshipDlg@@",
+      "td_va": "0xd420b0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTinyClockSetting@@",
+      "td_va": "0xd42170",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRainbowRoadDlg@@",
+      "td_va": "0xd421f8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRainbowRoadDlgEvent@@",
+      "td_va": "0xd42218",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckToAwakeDlg@@",
+      "td_va": "0xd422d8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckToAwakeBindDlg@@",
+      "td_va": "0xd422f8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckChairCombineDlg@@",
+      "td_va": "0xd42334",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBeastsTowerRegisterDlg@@",
+      "td_va": "0xd423ec",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAskFamilyTransformDlg@@",
+      "td_va": "0xd42678",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckRideCombineDlg@@",
+      "td_va": "0xd426c4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckToStrengthenTransferBindDlg@@",
+      "td_va": "0xd429bc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckToStrengthenTransferDlg@@",
+      "td_va": "0xd429ec",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckToKusoCombineDlg@@",
+      "td_va": "0xd42a78",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFishGround@@",
+      "td_va": "0xd42af4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleMineral@@",
+      "td_va": "0xd42b10",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIslePlant@@",
+      "td_va": "0xd42b2c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleCattle@@",
+      "td_va": "0xd42b48",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCDoubleCheckDlg@@",
+      "td_va": "0xd43140",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCoSitChairDlg@@",
+      "td_va": "0xd43214",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCoRideDlg@@",
+      "td_va": "0xd43258",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMegaphoneTextLimitDlg@@",
+      "td_va": "0xd435e0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMegaphoneCheckDlg@@",
+      "td_va": "0xd43624",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyFlagDlg@@",
+      "td_va": "0xd436ec",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRaidRequest@@",
+      "td_va": "0xd43710",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckRuneRemoveDlg@@",
+      "td_va": "0xd43850",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBattlefieldDlg@@",
+      "td_va": "0xd438dc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCDuelDlg@@",
+      "td_va": "0xd4391c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckToCombineBindDlg@@",
+      "td_va": "0xd439d4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckToStrengthenDlg@@",
+      "td_va": "0xd43a18",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckToStrengthenBindDlg@@",
+      "td_va": "0xd43a3c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRenameDlg@@",
+      "td_va": "0xd43b0c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCPVPServerCheck@@",
+      "td_va": "0xd43be0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLoginDlg@@",
+      "td_va": "0xd43c90",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLogoutDlg@@",
+      "td_va": "0xd43d1c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCInviteRequest@@",
+      "td_va": "0xd43d54",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCInvitByNameDlg@@",
+      "td_va": "0xd43d74",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCursorRepair@@",
+      "td_va": "0xd43e30",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCReRentConfirmDlg@@",
+      "td_va": "0xd43ed4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRentConfirmDlg@@",
+      "td_va": "0xd43ef4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRentStorageDlg@@",
+      "td_va": "0xd43f14",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCGameTipDetail@@",
+      "td_va": "0xd43f54",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTipInfoDetail@@",
+      "td_va": "0xd43f74",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVITabEvent@@",
+      "td_va": "0xd43fac",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCPopUpMenu@@",
+      "td_va": "0xd44020",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCContainerAttribute@@",
+      "td_va": "0xd441b8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSlotAttribute@@",
+      "td_va": "0xd441dc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCControlAttribute@@",
+      "td_va": "0xd44200",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCProgressBarAttribute@@",
+      "td_va": "0xd44294",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIME@@",
+      "td_va": "0xd442b8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTextCursor@@",
+      "td_va": "0xd442ec",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTrackBarAttribute@@",
+      "td_va": "0xd44308",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTab@@",
+      "td_va": "0xd4432c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSDETAIL_TIPS_TEAM_MEMBER_TYPE@@",
+      "td_va": "0xd44340",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSDETAIL_TIPS_KUSOCOMBO_TYPE@@",
+      "td_va": "0xd4436c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSDETAIL_TIPS_ABILITY_TYPE@@",
+      "td_va": "0xd44398",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSDETAIL_TIPS_RIDECOMBO_TYPE@@",
+      "td_va": "0xd443c0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSDETAIL_TIPS_STARCOMBO_TYPE@@",
+      "td_va": "0xd443ec",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTipInfoMini@@",
+      "td_va": "0xd44434",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCPictureAttribute@@",
+      "td_va": "0xd44450",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVTiXmlDocument@@",
+      "td_va": "0xd44498",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVTiXmlNode@@",
+      "td_va": "0xd444b4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVTiXmlBase@@",
+      "td_va": "0xd444cc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVTiXmlVisitor@@",
+      "td_va": "0xd444e8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVTiXmlAttribute@@",
+      "td_va": "0xd44504",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVTiXmlComment@@",
+      "td_va": "0xd44524",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVTiXmlDeclaration@@",
+      "td_va": "0xd44540",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVTiXmlUnknown@@",
+      "td_va": "0xd44560",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVTiXmlElement@@",
+      "td_va": "0xd4457c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVTiXmlText@@",
+      "td_va": "0xd44598",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVTiXmlPrinter@@",
+      "td_va": "0xd445b0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBinStream@lapis@@",
+      "td_va": "0xd44a84",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCInBinStream@lapis@@",
+      "td_va": "0xd44aa4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCOutBinStream@lapis@@",
+      "td_va": "0xd44ac8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTCPSecureConnection@lapis@@",
+      "td_va": "0xd57210",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLogger@lapis@@",
+      "td_va": "0xd575a8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    }
+  ],
+  "ui_wnd": [
+    {
+      "mangled": ".?AV?$List@PAVdefTable@?$TinyMap@PAX@@@@",
+      "td_va": "0xd3d0b8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@PAUIllegalPluginAddrInfo@@@@",
+      "td_va": "0xd3d0ec",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@VTinystr@@@@",
+      "td_va": "0xd3d11c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@K@@",
+      "td_va": "0xd3d13c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@PAVdefTable@?$TinyVMap@PAX@@@@",
+      "td_va": "0xd3d154",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@PAUdefNode@?$TinyMap@PAX@@@@",
+      "td_va": "0xd3d188",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@PAVdefTable@?$TinyMap@VTinystr@@@@@@",
+      "td_va": "0xd3d234",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@PAVPkgFileInfo@@@@",
+      "td_va": "0xd3d26c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@PAVdefTable@?$TinyMap@PAVPkgFileInfo@@@@@@",
+      "td_va": "0xd3d294",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@PAVdefTable@?$TinyMap@PAD@@@@",
+      "td_va": "0xd3d2d4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@PAVPkgSplitInfo@@@@",
+      "td_va": "0xd3d308",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@PAUPkgPtrTmp@PackCtrl@@@@",
+      "td_va": "0xd3d330",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@PAUdefNode@?$TinyMap@PAVPkgFileInfo@@@@@@",
+      "td_va": "0xd3d360",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@PAX@@",
+      "td_va": "0xd3d488",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@PAUSdirLayer@@@@",
+      "td_va": "0xd3d4c0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@PAUSFileInfo@@@@",
+      "td_va": "0xd3d4e4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@PAVdefTable@?$TinyMap@PAUSFileInfo@@@@@@",
+      "td_va": "0xd3d508",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@PAVdefTable@?$TinyMap@PAUSdirLayer@@@@@@",
+      "td_va": "0xd3d544",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@PAUdefNode@?$TinyMap@PAUSFileInfo@@@@@@",
+      "td_va": "0xd3d580",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@PAUdefNode@?$TinyMap@PAUSdirLayer@@@@@@",
+      "td_va": "0xd3d5bc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$List@PAUdefNode@?$TinyMap@VTinystr@@@@@@",
+      "td_va": "0xd3d5f8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUIUIBridge@@",
+      "td_va": "0xd3df40",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCContainerWnd@@",
+      "td_va": "0xd3e254",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCButton@@",
+      "td_va": "0xd3e270",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCWndAttribute@@",
+      "td_va": "0xd3e288",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCursorFrameWnd@@",
+      "td_va": "0xd3e2c4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFrameWnd@@",
+      "td_va": "0xd3e2e4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCHIDUIWnd@@",
+      "td_va": "0xd3e344",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCDropAnswerWnd@@",
+      "td_va": "0xd3e35c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCItemBindWnd@@",
+      "td_va": "0xd3e398",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAddElfWnd@@",
+      "td_va": "0xd3e3b4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAddCharNumWnd@@",
+      "td_va": "0xd3e3d0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRentEquipWnd@@",
+      "td_va": "0xd3e3f0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMarkedCheckWnd@@",
+      "td_va": "0xd3e40c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCGetExpiredDailyAwardWnd@@",
+      "td_va": "0xd3e44c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUINetCommand@lapis@@",
+      "td_va": "0xd3e488",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCDivideItemWnd@@",
+      "td_va": "0xd3e4f4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCInventoryUI@@",
+      "td_va": "0xd3e54c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCUseItemToItemWnd@@",
+      "td_va": "0xd3e58c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRentItemWnd@@",
+      "td_va": "0xd3e5ac",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSellCheckWnd@@",
+      "td_va": "0xd3e5c8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSellEquipTrainCheckWnd@@",
+      "td_va": "0xd3e5e4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCEquipmentUI@@",
+      "td_va": "0xd3e60c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleStorageWnd@@",
+      "td_va": "0xd3e628",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCStorageUI@@",
+      "td_va": "0xd3e648",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfInventoryWnd@@",
+      "td_va": "0xd3e664",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyStorageWnd@@",
+      "td_va": "0xd3e684",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCItemMallNewWnd@@",
+      "td_va": "0xd3e6a4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCItemMallWnd@@",
+      "td_va": "0xd3e6c4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTradeUI@@",
+      "td_va": "0xd3e6e0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCWnd@@",
+      "td_va": "0xd3e6f8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSpellCardWnd@@",
+      "td_va": "0xd3e808",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFullDressRoomWnd@@",
+      "td_va": "0xd3e888",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSpellViewWnd@@",
+      "td_va": "0xd3e8a8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCaptchaWnd@@",
+      "td_va": "0xd3e8c4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFunctionWnd@@",
+      "td_va": "0xd3e8e0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSpellNormalWnd@@",
+      "td_va": "0xd3e8fc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCChannelWnd@@",
+      "td_va": "0xd3e95c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLoverWnd@@",
+      "td_va": "0xd3e99c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCGameUIManager@@",
+      "td_va": "0xd3eaf0",
+      "vtable_count": 2,
+      "vtable_addrs": [
+        "",
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCUIMgr@@",
+      "td_va": "0xd3eb10",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsEnterIsleWnd@@",
+      "td_va": "0xd3eb28",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCListWnd@@",
+      "td_va": "0xd3eb64",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCGroupNameInputWnd@@",
+      "td_va": "0xd3ebb8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCChannelList@@",
+      "td_va": "0xd3ebdc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCEdit@@",
+      "td_va": "0xd3ebf8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAuctionBuyList@CAuctionBuyWnd@@",
+      "td_va": "0xd3ee08",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNameListMgr@@",
+      "td_va": "0xd3ee38",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAuctionSellConfirmWnd@@",
+      "td_va": "0xd3ee54",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAuctionBuyConfirmWnd@@",
+      "td_va": "0xd3ee7c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAuctionSellList@CAuctionSellWnd@@",
+      "td_va": "0xd3eea0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAuctionBuyWnd@@",
+      "td_va": "0xd3eeec",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAuctionSellWnd@@",
+      "td_va": "0xd3ef0c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCEquItemBindWnd@@",
+      "td_va": "0xd3ef2c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCConfirmWnd@@",
+      "td_va": "0xd3ef4c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfItemBindWnd@@",
+      "td_va": "0xd3ef68",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfUIWnd@@",
+      "td_va": "0xd3ef88",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfLotteryListWnd@@",
+      "td_va": "0xd3efa0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfEquipWnd@@",
+      "td_va": "0xd3efdc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfAttackWnd@@",
+      "td_va": "0xd3eff8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfDropAnswerWnd@@",
+      "td_va": "0xd3f014",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfINVItemBindWnd@@",
+      "td_va": "0xd3f034",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfDivideItemWnd@@",
+      "td_va": "0xd3f058",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfUseItemToItemWnd@@",
+      "td_va": "0xd3f078",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfSellCheckWnd@@",
+      "td_va": "0xd3f09c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCStoDropAnswerWnd@CIsleStorageWnd@@",
+      "td_va": "0xd3f0bc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCStoItemBindWnd@CIsleStorageWnd@@",
+      "td_va": "0xd3f0ec",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCStoDropAnswerWnd@@",
+      "td_va": "0xd3f11c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCStoDivideItemWnd@@",
+      "td_va": "0xd3f13c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCStoItemBindWnd@@",
+      "td_va": "0xd3f15c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSerialNumberNewWnd@@",
+      "td_va": "0xd3f19c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCItemMallMailWnd@@",
+      "td_va": "0xd3f1e4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCItemMallNewDetailWnd@@",
+      "td_va": "0xd3f224",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSerialNumberWnd@@",
+      "td_va": "0xd3f284",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfDecomposeWnd@@",
+      "td_va": "0xd3f2c0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCGetCODMailConfirmWnd@@",
+      "td_va": "0xd3f2e0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMailSendConfirmWnd@@",
+      "td_va": "0xd3f304",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMailReadWnd@@",
+      "td_va": "0xd3f328",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMailSendWnd@@",
+      "td_va": "0xd3f344",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMailListWnd@@",
+      "td_va": "0xd3f360",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSDETAIL_TIPS_UI@@",
+      "td_va": "0xd3f37c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTeamWnd@@",
+      "td_va": "0xd3f508",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCItemMallItemWnd@@",
+      "td_va": "0xd3f540",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCShortcutWnd@@",
+      "td_va": "0xd3f560",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLoverMessageWnd@@",
+      "td_va": "0xd3f62c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTreasureInfoWnd@@",
+      "td_va": "0xd3f778",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCProgramInfoWndWnd@@",
+      "td_va": "0xd3f7ec",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfPickSettingWnd@@",
+      "td_va": "0xd3fa08",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCEnchantListPopupBuff@@",
+      "td_va": "0xd3fa4c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCEnchantListWnd@@",
+      "td_va": "0xd3fa70",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCStarAvenueWnd@@",
+      "td_va": "0xd3faac",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCollectionPointAbilityWnd@@",
+      "td_va": "0xd3facc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCEqTMenu@CUIEquipTrainWnd@@",
+      "td_va": "0xd3faf8",
+      "vtable_count": 0,
+      "vtable_addrs": [],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCreateEqTDlg@CUIEquipTrainWnd@@",
+      "td_va": "0xd3fb20",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCChangeEqTDlg@CUIEquipTrainWnd@@",
+      "td_va": "0xd3fb50",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCEqTType1Menu@CUIEquipTrainWnd@@",
+      "td_va": "0xd3fb80",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCEqTType2Menu@CUIEquipTrainWnd@@",
+      "td_va": "0xd3fbb0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCUIEquipTrainWnd@@",
+      "td_va": "0xd3fbe0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAutoAcceptMissionWnd@@",
+      "td_va": "0xd3fc00",
+      "vtable_count": 2,
+      "vtable_addrs": [
+        "",
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCDiaryWnd@@",
+      "td_va": "0xd3fc24",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleInfoWnd@@",
+      "td_va": "0xd3fc54",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleStatueWnd@@",
+      "td_va": "0xd3fc70",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSetWorkElfDlg@CIsleElfWorkWnd@@",
+      "td_va": "0xd3fc90",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleElfWorkWnd@@",
+      "td_va": "0xd3fcc0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleAltarWnd@@",
+      "td_va": "0xd3fce0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCreateIsleDlg@CIsleWnd@@",
+      "td_va": "0xd3fcfc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCStyleListWnd@CIsleWnd@@",
+      "td_va": "0xd3fd24",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleMenu@CIsleWnd@@",
+      "td_va": "0xd3fd4c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsReNameWnd@CIsleWnd@@",
+      "td_va": "0xd3fd70",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleRecordWnd@@",
+      "td_va": "0xd3fd94",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleWnd@@",
+      "td_va": "0xd3fdb4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyReapCropWnd@@",
+      "td_va": "0xd3fe68",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyCropWnd@@",
+      "td_va": "0xd3fefc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBotSlotWnd@@",
+      "td_va": "0xd3ff9c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBotNormalWnd@@",
+      "td_va": "0xd3ffb8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBotDrinkWnd@@",
+      "td_va": "0xd3ffd4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRecruitPlayerWnd@@",
+      "td_va": "0xd3fff0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyTreeItemViewWnd@@",
+      "td_va": "0xd40030",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyTreeWnd@@",
+      "td_va": "0xd40058",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCDailyAwardsWnd@@",
+      "td_va": "0xd400a4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRaceResultWnd@@",
+      "td_va": "0xd400c4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCApplyCheckDlg@CRaceTeamRecordWnd@@",
+      "td_va": "0xd400e4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCancelCheckDlg@CRaceTeamRecordWnd@@",
+      "td_va": "0xd40114",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRaceFilterWnd@@",
+      "td_va": "0xd40148",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRaceCommentWnd@@",
+      "td_va": "0xd40168",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCreateDlg@CRaceWnd@@",
+      "td_va": "0xd40188",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLeaveCheckDlg@CRaceWnd@@",
+      "td_va": "0xd401ac",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCKickMemberCheckDlg@CRaceWnd@@",
+      "td_va": "0xd401d4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCInviteDlg@CRaceWnd@@",
+      "td_va": "0xd40200",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBeInviteDlg@CRaceWnd@@",
+      "td_va": "0xd40224",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCDismissDlg@CRaceWnd@@",
+      "td_va": "0xd40248",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRaceWnd@@",
+      "td_va": "0xd4026c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCResponseOP@CRaceWnd@@",
+      "td_va": "0xd40284",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRaceTeamRecordWnd@@",
+      "td_va": "0xd402cc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCreateCheckDlg@CRaceWnd@@",
+      "td_va": "0xd402f0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMemberOP@CRaceWnd@@",
+      "td_va": "0xd40318",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRaceRankWnd@@",
+      "td_va": "0xd4033c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRaceTimerWnd@@",
+      "td_va": "0xd40358",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckWnd@COptimizeRecommendedEventsWnd@@",
+      "td_va": "0xd40374",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckWnd@CREStarRewardListWnd@@",
+      "td_va": "0xd403ac",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCConvertCheckWnd@CREStarRewardListWnd@@",
+      "td_va": "0xd403dc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCREStarRewardListWnd@@",
+      "td_va": "0xd40410",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCShopBuyWnd@CREStarShopWnd@@",
+      "td_va": "0xd40434",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCREStarShopWnd@@",
+      "td_va": "0xd40460",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCWeekSelectMenu@COptimizeRecommendedEventsWnd@@",
+      "td_va": "0xd40480",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCOptimizeRecommendedEventsWnd@@",
+      "td_va": "0xd404bc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNewRecommendedEventsWnd@@",
+      "td_va": "0xd40508",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRecommendedEventsWnd@@",
+      "td_va": "0xd40530",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCQuestTraceWnd@@",
+      "td_va": "0xd40558",
+      "vtable_count": 2,
+      "vtable_addrs": [
+        "",
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLuckyBarElfWnd@@",
+      "td_va": "0xd406e8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRenderToTextureWnd@@",
+      "td_va": "0xd40708",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLuckyBarWnd@@",
+      "td_va": "0xd4072c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLuckyStarWnd@@",
+      "td_va": "0xd4076c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCustomKeyWnd@@",
+      "td_va": "0xd40788",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyRecruitWnd@@",
+      "td_va": "0xd407c8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSelectClassRankInfoWnd@@",
+      "td_va": "0xd407e8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRankInfoWnd@@",
+      "td_va": "0xd40810",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCChannelItemTipsWnd@@",
+      "td_va": "0xd4082c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBotBackWnd@@",
+      "td_va": "0xd40898",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBotOtherWnd@@",
+      "td_va": "0xd408b4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBotBattleWnd@@",
+      "td_va": "0xd408d0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyBattleScheduleWnd@@",
+      "td_va": "0xd40924",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCScreenMessageWnd@@",
+      "td_va": "0xd409bc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCDressRoomWnd@@",
+      "td_va": "0xd40af8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyAchievementWnd@@",
+      "td_va": "0xd40b7c",
+      "vtable_count": 2,
+      "vtable_addrs": [
+        "",
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAchievementWnd@@",
+      "td_va": "0xd40bbc",
+      "vtable_count": 2,
+      "vtable_addrs": [
+        "",
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCollectionWnd@@",
+      "td_va": "0xd40bdc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfSendWnd@@",
+      "td_va": "0xd40bfc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSpellAAWnd@@",
+      "td_va": "0xd40c74",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBattlefieldListWnd@@",
+      "td_va": "0xd40d10",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCActivitiesWnd@@",
+      "td_va": "0xd40d34",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCWebBrowserWnd@@",
+      "td_va": "0xd40d54",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCGameHelpWnd@@",
+      "td_va": "0xd40d74",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTutorialWnd@@",
+      "td_va": "0xd40d90",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfCollectWnd@@",
+      "td_va": "0xd40dac",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfTrainWnd@@",
+      "td_va": "0xd40dcc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfWorkWnd@@",
+      "td_va": "0xd40e38",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSearchListMgr@CSearchWnd@@",
+      "td_va": "0xd40e54",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSFindMember@CSearchWnd@@",
+      "td_va": "0xd40e98",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSearchWnd@@",
+      "td_va": "0xd410ac",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNameList@CAddressBookWnd@@",
+      "td_va": "0xd410c8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAddressBookWnd@@",
+      "td_va": "0xd410f0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCommonInviteWnd@@",
+      "td_va": "0xd41110",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyAffairWnd@@",
+      "td_va": "0xd41130",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCastingBarWnd@@",
+      "td_va": "0xd41150",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCUIOption@@",
+      "td_va": "0xd41170",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSystemWnd@@",
+      "td_va": "0xd41188",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCReviveWnd@@",
+      "td_va": "0xd411a4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTransportWnd@@",
+      "td_va": "0xd41220",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNPCTalkConfirmWnd@@",
+      "td_va": "0xd4123c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNPCTalkWnd@@",
+      "td_va": "0xd41260",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNotifyWnd@@",
+      "td_va": "0xd4127c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCZoneMapOptionWnd@@",
+      "td_va": "0xd41298",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTPCheckWnd@@",
+      "td_va": "0xd412b8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCZoneMapFrameMenu@@",
+      "td_va": "0xd41544",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCZoneMapFrameWnd@@",
+      "td_va": "0xd41564",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCPrestigeWnd@@",
+      "td_va": "0xd41584",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCQuestLogWnd@@",
+      "td_va": "0xd415dc",
+      "vtable_count": 2,
+      "vtable_addrs": [
+        "",
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCList@CFamilyWnd@@",
+      "td_va": "0xd41614",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSFamilyMember@CFamilyWnd@@",
+      "td_va": "0xd41634",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyWnd@@",
+      "td_va": "0xd41690",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCListMgr@CFriendsWnd@@",
+      "td_va": "0xd416ac",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSFriendMember@CFriendsWnd@@",
+      "td_va": "0xd416e8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFriendsWnd@@",
+      "td_va": "0xd41710",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCQuestAutoNotifyWnd@@",
+      "td_va": "0xd41748",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCButtonAttribute@@",
+      "td_va": "0xd41900",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRadarWnd@@",
+      "td_va": "0xd41920",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTargetWnd@@",
+      "td_va": "0xd419b4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCOptionalLuckyBagConfirmWnd@@",
+      "td_va": "0xd41c30",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCOptionalLuckyBagWnd@@",
+      "td_va": "0xd41d14",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfCardModifyWnd@@",
+      "td_va": "0xd41d5c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfSkillModifyWnd@@",
+      "td_va": "0xd41d98",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCOtherEquipmentUI@@",
+      "td_va": "0xd41dbc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMessageWriteWnd@@",
+      "td_va": "0xd41ddc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMessageReadWnd@@",
+      "td_va": "0xd41e3c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMessageBoardWnd@@",
+      "td_va": "0xd41e5c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSearchOptWnd@@",
+      "td_va": "0xd41e7c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAchievementMonsterInfoWnd@@",
+      "td_va": "0xd41eb8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBuyBackListWnd@@",
+      "td_va": "0xd41f04",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTeamKindList@@",
+      "td_va": "0xd41f24",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSearchListMgr@CSearchTeamWnd@@",
+      "td_va": "0xd41f40",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSFindMember@CSearchTeamWnd@@",
+      "td_va": "0xd41f6c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSearchTeamWnd@@",
+      "td_va": "0xd41f98",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSpellSTWnd@@",
+      "td_va": "0xd41fb8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCShopSpellWnd@@",
+      "td_va": "0xd41fd4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSpellListWnd@@",
+      "td_va": "0xd41ff0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSpellOverviewWnd@@",
+      "td_va": "0xd4200c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfTrainSendWnd@@",
+      "td_va": "0xd4202c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCUpanishadListWnd@@",
+      "td_va": "0xd4204c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCUpanishadWnd@@",
+      "td_va": "0xd4206c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMentorshipLVRewardWnd@@",
+      "td_va": "0xd42088",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCStudentListMgr@CMentorshipWnd@@",
+      "td_va": "0xd420d0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSStudentMember@CMentorshipWnd@@",
+      "td_va": "0xd42100",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMentorshipWnd@@",
+      "td_va": "0xd4212c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCPartBreakingDropWnd@@",
+      "td_va": "0xd4214c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCPostCardWnd@@",
+      "td_va": "0xd42190",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyWishingWellWnd@@",
+      "td_va": "0xd421ac",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRainbowRoadGameWnd@@",
+      "td_va": "0xd421d0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRainbowRoadTypeWnd@@",
+      "td_va": "0xd4223c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLotteryGoSpecialWnd@@",
+      "td_va": "0xd42260",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLotteryGoWnd@@",
+      "td_va": "0xd42284",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCStarComboWnd@@",
+      "td_va": "0xd422a0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAutoAwakeWnd@@",
+      "td_va": "0xd422bc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAwakeWnd@@",
+      "td_va": "0xd4231c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCChairCombineWnd@@",
+      "td_va": "0xd42358",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCWorldMapWnd@@",
+      "td_va": "0xd42394",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIEConfirmWnd@@",
+      "td_va": "0xd423b0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCItemExchangeWnd@@",
+      "td_va": "0xd423cc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBeastsTowerListMgr@CBeastsTowerRegisterWnd@@",
+      "td_va": "0xd42414",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSBeastsTowerMember@CBeastsTowerRegisterWnd@@",
+      "td_va": "0xd42450",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBeastsTowerRegisterWnd@@",
+      "td_va": "0xd4248c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBeastsTowerInfoWnd@@",
+      "td_va": "0xd424b4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfRacingBuyCoinWnd@@",
+      "td_va": "0xd424f8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfRacingRewardWnd@@",
+      "td_va": "0xd4251c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfRacingWnd@@",
+      "td_va": "0xd4255c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCReturnSpellListWnd@@",
+      "td_va": "0xd42594",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCReturnCheckDlg@CSpellReturnWnd@@",
+      "td_va": "0xd425b8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCStorageCheckDlg@CSpellStorageWnd@@",
+      "td_va": "0xd425e8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSpellStorageWnd@@",
+      "td_va": "0xd42618",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSpellReturnWnd@@",
+      "td_va": "0xd42638",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFBDeepfathomWnd@@",
+      "td_va": "0xd42658",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyTransformWnd@@",
+      "td_va": "0xd426a0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRideCombineWnd@@",
+      "td_va": "0xd426e8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCShopBuyWnd@CNewArenaRewardWnd@@",
+      "td_va": "0xd42708",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCArenaScoreWnd@@",
+      "td_va": "0xd42738",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNewArenaRewardWnd@@",
+      "td_va": "0xd42758",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNewArenaScoreWnd@@",
+      "td_va": "0xd4277c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleSummonWnd@@",
+      "td_va": "0xd4279c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfFightKingWnd@@",
+      "td_va": "0xd427bc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSOPMenu@CElfSkillWnd@@",
+      "td_va": "0xd427dc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRentShortcutWnd@CElfSkillWnd@@",
+      "td_va": "0xd42800",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLevelUpDlg@CElfSkillWnd@@",
+      "td_va": "0xd4282c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCOblivionDlg@CElfSkillWnd@@",
+      "td_va": "0xd42854",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCDecomposeCheckWnd@CElfSkillWnd@@",
+      "td_va": "0xd4287c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfSkillWnd@@",
+      "td_va": "0xd428ac",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfGladiatorWnd@@",
+      "td_va": "0xd428c8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTypeListWnd@CRideTrainWnd@@",
+      "td_va": "0xd428e8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckWnd@CRideTrainWnd@@",
+      "td_va": "0xd42914",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRideTrainWnd@@",
+      "td_va": "0xd4293c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCDynamicEventWnd@@",
+      "td_va": "0xd4295c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfSchoolResultWnd@@",
+      "td_va": "0xd4297c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfSchoolWnd@@",
+      "td_va": "0xd429a0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCStrengthenTransferWnd@@",
+      "td_va": "0xd42a18",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCGameTimerWnd@@",
+      "td_va": "0xd42a40",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCProgressWnd@@",
+      "td_va": "0xd42a5c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCKusoCombineWnd@@",
+      "td_va": "0xd42aa0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSetHPWnd@@",
+      "td_va": "0xd42ac0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCPKPalaceWnd@@",
+      "td_va": "0xd42ad8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMineralEnchantWnd@CIsleMineralWnd@@",
+      "td_va": "0xd42b64",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCReapMineralWnd@CIsleMineralWnd@@",
+      "td_va": "0xd42b98",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCEnchantWnd@CIslePlantWnd@@",
+      "td_va": "0xd42bc8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCReapWnd@CIslePlantWnd@@",
+      "td_va": "0xd42bf0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCEnchantWnd@CIsleCattleWnd@@",
+      "td_va": "0xd42c18",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCReapWnd@CIsleCattleWnd@@",
+      "td_va": "0xd42c44",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleFishWnd@@",
+      "td_va": "0xd42c6c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleMineralWnd@@",
+      "td_va": "0xd42c88",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIslePlantWnd@@",
+      "td_va": "0xd42ca8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleCattleWnd@@",
+      "td_va": "0xd42cc4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVICrop@CIsleFarmWnd@@",
+      "td_va": "0xd42ce4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleFarmWnd@@",
+      "td_va": "0xd42d08",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleFishGroundWnd@@",
+      "td_va": "0xd42d24",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIslePitWnd@@",
+      "td_va": "0xd42d48",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIslePlantationWnd@@",
+      "td_va": "0xd42d64",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIslePasturageWnd@@",
+      "td_va": "0xd42d88",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFish@CIsleFishGroundWnd@@",
+      "td_va": "0xd42da8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMineral@CIslePitWnd@@",
+      "td_va": "0xd42dd0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCPlant@CIslePlantationWnd@@",
+      "td_va": "0xd42df4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCattle@CIslePasturageWnd@@",
+      "td_va": "0xd42e1c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleMatchWnd@@",
+      "td_va": "0xd42e5c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleCookWnd@@",
+      "td_va": "0xd42e98",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleAutoFishingWnd@@",
+      "td_va": "0xd42eb4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleFishingWnd@@",
+      "td_va": "0xd42ed8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleElfViewWnd@@",
+      "td_va": "0xd42f48",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCIsleBulletinWnd@@",
+      "td_va": "0xd42f68",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyHiredWnd@@",
+      "td_va": "0xd42f88",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyFarmWnd@@",
+      "td_va": "0xd42fa8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSBFInviteWnd@@",
+      "td_va": "0xd42fc8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSBFSGroupMenu@CSBFSetWnd@@",
+      "td_va": "0xd42fe4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCOpList@CSBFSetWnd@@",
+      "td_va": "0xd4300c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSBFMenu@CSpecialBattlefieldWnd@@",
+      "td_va": "0xd43030",
+      "vtable_count": 0,
+      "vtable_addrs": [],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBFTypeMenu@CSpecialBattlefieldWnd@@",
+      "td_va": "0xd43060",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLvLimitMenu@CSpecialBattlefieldWnd@@",
+      "td_va": "0xd43094",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTimeLimitMenu@CSpecialBattlefieldWnd@@",
+      "td_va": "0xd430c8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSpecialBattlefieldWnd@@",
+      "td_va": "0xd430fc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSBFSetWnd@@",
+      "td_va": "0xd43124",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyElfAlterWnd@@",
+      "td_va": "0xd43160",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTerritoryWnd@@",
+      "td_va": "0xd43184",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfSearchWnd@@",
+      "td_va": "0xd431a0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfBetWnd@@",
+      "td_va": "0xd431bc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRollWnd@@",
+      "td_va": "0xd431d8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCKickCoSitChairWnd@@",
+      "td_va": "0xd43234",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCKickCoRideWnd@@",
+      "td_va": "0xd43274",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMissionBookWnd@@",
+      "td_va": "0xd43294",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfBoxingScheduleWnd@@",
+      "td_va": "0xd432b4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfBoxingWnd@@",
+      "td_va": "0xd43340",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCharPasswordWnd@@",
+      "td_va": "0xd43398",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfTeamFightPlusJoinWnd@@",
+      "td_va": "0xd433fc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfTeamFightPlusReplyWnd@@",
+      "td_va": "0xd43424",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfTeamFightPlusLeaveWnd@@",
+      "td_va": "0xd4344c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfTeamFightPlusWnd@@",
+      "td_va": "0xd43494",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfTypeMune@CElfTeamFightPlusWnd@@",
+      "td_va": "0xd434b8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfTeamFightJoinWnd@@",
+      "td_va": "0xd4352c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfTeamFightReplyWnd@@",
+      "td_va": "0xd43550",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfTeamFightLeaveWnd@@",
+      "td_va": "0xd43574",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfTeamFightWnd@@",
+      "td_va": "0xd43598",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyBattleResultWnd@@",
+      "td_va": "0xd435b8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMegaphoneWnd@@",
+      "td_va": "0xd43608",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfUIWnd_Game@@",
+      "td_va": "0xd43660",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLootRuleWnd@@",
+      "td_va": "0xd43680",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfDuelWnd@@",
+      "td_va": "0xd4369c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyFlagWnd@@",
+      "td_va": "0xd436cc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRaidWnd@@",
+      "td_va": "0xd4372c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCItemLockCheckWnd@@",
+      "td_va": "0xd43744",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCVirtualKBWnd@@",
+      "td_va": "0xd43764",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfFaceChangeWnd@@",
+      "td_va": "0xd43780",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfFaceChangeDecideWnd@@",
+      "td_va": "0xd437a0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFaceChangeWnd@@",
+      "td_va": "0xd437c8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFaceChangeDecideWnd@@",
+      "td_va": "0xd437e8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyCommentWnd@@",
+      "td_va": "0xd4380c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBattlefieldJoinWnd@@",
+      "td_va": "0xd4382c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRemoveRuneWnd@@",
+      "td_va": "0xd43874",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBattlefieldRewardWnd@@",
+      "td_va": "0xd43894",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBattlefieldResultWnd@@",
+      "td_va": "0xd438b8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBattlefieldWnd@@",
+      "td_va": "0xd438fc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCDuelWnd@@",
+      "td_va": "0xd43934",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfReturnWnd@@",
+      "td_va": "0xd43970",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyEditScheduleMsgWnd@@",
+      "td_va": "0xd4398c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCombineWnd@@",
+      "td_va": "0xd439fc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCStrengthenWnd@@",
+      "td_va": "0xd43a64",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFamilyBulletinWnd@@",
+      "td_va": "0xd43a84",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCreateCharacterWnd@@",
+      "td_va": "0xd43aa8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSelectCharacterWnd@@",
+      "td_va": "0xd43ba0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCListMgr@CWorldServerListWnd@@",
+      "td_va": "0xd43c00",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSWorldStreamList@@",
+      "td_va": "0xd43c2c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCWorldServerListWnd@@",
+      "td_va": "0xd43c4c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSWorldServerList@@",
+      "td_va": "0xd43c70",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCLoginWnd@@",
+      "td_va": "0xd43ca8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSetPrivilegeWnd@@",
+      "td_va": "0xd43cc0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSetCadreWnd@@",
+      "td_va": "0xd43ce0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSpellLearnWnd@@",
+      "td_va": "0xd43cfc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCQuestWnd@@",
+      "td_va": "0xd43d38",
+      "vtable_count": 2,
+      "vtable_addrs": [
+        "",
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCStackNumWnd@@",
+      "td_va": "0xd43db4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCShopBuyConfirmWnd@@",
+      "td_va": "0xd43dd0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCShopCheckConformWnd@@",
+      "td_va": "0xd43df4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCShopWnd@@",
+      "td_va": "0xd43e18",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSetPVPWnd@@",
+      "td_va": "0xd43e4c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCChannelGroupContentWnd@@",
+      "td_va": "0xd43e68",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfGamesWndCloseEvent@@",
+      "td_va": "0xd43e90",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfGamesWnd@@",
+      "td_va": "0xd43eb8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNineWnd@@",
+      "td_va": "0xd43f94",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCUISetingWnd@@",
+      "td_va": "0xd43fc4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAudioSetWndPopUpMenu@@",
+      "td_va": "0xd43fe0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCAudioSetWnd@@",
+      "td_va": "0xd44004",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCVideoSetWnd@@",
+      "td_va": "0xd4403c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMultiLineEditAttribute@@",
+      "td_va": "0xd44220",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCEditAttribute@@",
+      "td_va": "0xd44248",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSingleLineEditAttribute@@",
+      "td_va": "0xd44268",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCScreenFrameWnd@@",
+      "td_va": "0xd442cc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCWndRootAttribute@@",
+      "td_va": "0xd44478",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCEditBoxAttribute@@",
+      "td_va": "0xd44608",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    }
+  ],
+  "world_scene": [
+    {
+      "mangled": ".?AVdefTable@?$TinyMap@PAX@@",
+      "td_va": "0xd3d1b8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$TinyMap@PAX@@",
+      "td_va": "0xd3d1e0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$TinyVMap@PAX@@",
+      "td_va": "0xd3d1fc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVdefTable@?$TinyMap@PAVPkgFileInfo@@@@",
+      "td_va": "0xd3d3a0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$TinyMap@VTinystr@@@@",
+      "td_va": "0xd3d3d4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$TinyMap@PAVPkgFileInfo@@@@",
+      "td_va": "0xd3d3f8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$TinyMap@PAD@@",
+      "td_va": "0xd3d424",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVdefTable@?$TinyMap@PAUSFileInfo@@@@",
+      "td_va": "0xd3d630",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVdefTable@?$TinyMap@PAUSdirLayer@@@@",
+      "td_va": "0xd3d660",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVdefTable@?$TinyMap@VTinystr@@@@",
+      "td_va": "0xd3d690",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$TinyMap@PAUSFileInfo@@@@",
+      "td_va": "0xd3d6bc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$TinyMap@PAUSdirLayer@@@@",
+      "td_va": "0xd3d6e4",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCursorUseItemToIsleScene@@",
+      "td_va": "0xd3e730",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNC_CZ_ZoneServerWhoIs@lapis@@",
+      "td_va": "0xd3ed24",
+      "vtable_count": 2,
+      "vtable_addrs": [
+        "",
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNC_CZ_ZoneServerFamilyFarmOp@lapis@@",
+      "td_va": "0xd3ff1c",
+      "vtable_count": 2,
+      "vtable_addrs": [
+        "",
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSceneEffectDieEvent@@",
+      "td_va": "0xd40970",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSCreateParam@CSceneEffect@@",
+      "td_va": "0xd40994",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCWorldMapMenu@@",
+      "td_va": "0xd42378",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    }
+  ],
+  "managers_core": [
+    {
+      "mangled": ".?AVFileMgr@@",
+      "td_va": "0xd3d70c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVIICursorMgr@@",
+      "td_va": "0xd3e1e0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCursorMgr@@",
+      "td_va": "0xd3e1fc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCFellowshipMgr@@",
+      "td_va": "0xd3f66c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$TSingleton@VCDragManager@@@@",
+      "td_va": "0xd44170",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCDragManager@@",
+      "td_va": "0xd4419c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCToolTipsMgr@@",
+      "td_va": "0xd44418",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    }
+  ],
+  "gamebryo_ni": [
+    {
+      "mangled": ".?AVNiProperty@@",
+      "td_va": "0xd3df58",
+      "vtable_count": 0,
+      "vtable_addrs": [],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVNiObjectNET@@",
+      "td_va": "0xd3df74",
+      "vtable_count": 0,
+      "vtable_addrs": [],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVNiObject@@",
+      "td_va": "0xd3df90",
+      "vtable_count": 0,
+      "vtable_addrs": [],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVNiRefObject@@",
+      "td_va": "0xd3dfa8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVNiMemObject@@",
+      "td_va": "0xd3dfc4",
+      "vtable_count": 0,
+      "vtable_addrs": [],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVNiActionData@@",
+      "td_va": "0xd3dfe0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVNiVertexColorProperty@@",
+      "td_va": "0xd3dffc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVNiDX9Renderer@@",
+      "td_va": "0xd3e140",
+      "vtable_count": 0,
+      "vtable_addrs": [],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVNiRenderer@@",
+      "td_va": "0xd3e15c",
+      "vtable_count": 0,
+      "vtable_addrs": [],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$NiTListBase@V?$NiTPointerAllocator@I@@PAUSChannelText@CChannelWnd@@@@",
+      "td_va": "0xd3ec10",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$NiTPointerListBase@V?$NiTPointerAllocator@I@@PAUSChannelText@CChannelWnd@@@@",
+      "td_va": "0xd3ec68",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$NiTPointerList@PAUSChannelText@CChannelWnd@@@@",
+      "td_va": "0xd3ed50",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$NiTListBase@V?$NiTPointerAllocator@I@@PAUSTreasureInfo@@@@",
+      "td_va": "0xd3f6d8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$NiTPointerListBase@V?$NiTPointerAllocator@I@@PAUSTreasureInfo@@@@",
+      "td_va": "0xd3f728",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVNiAlphaProperty@@",
+      "td_va": "0xd3f798",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$NiTPointerList@PAUSTreasureInfo@@@@",
+      "td_va": "0xd3f7b8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$NiTArray@PAUSINFO_ELEMENT@CZoneMapInfo@CZoneMapFrameWnd@@V?$NiTMallocInterface@PAUSINFO_ELEMENT@CZoneMapInfo@CZoneMapFrameWnd@@@@@@",
+      "td_va": "0xd412d8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$NiTArray@PAUSScenePoint@CZoneMapFrameWnd@@V?$NiTMallocInterface@PAUSScenePoint@CZoneMapFrameWnd@@@@@@",
+      "td_va": "0xd41370",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$NiTPrimitiveArray@PAUSINFO_ELEMENT@CZoneMapInfo@CZoneMapFrameWnd@@@@",
+      "td_va": "0xd413e8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$NiTPrimitiveArray@PAUSScenePoint@CZoneMapFrameWnd@@@@",
+      "td_va": "0xd41440",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$NiTArray@V?$NiPointer@VNiScreenElements@@@@V?$NiTNewInterface@V?$NiPointer@VNiScreenElements@@@@@@@@",
+      "td_va": "0xd41488",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$NiTObjectArray@V?$NiPointer@VNiScreenElements@@@@@@",
+      "td_va": "0xd41500",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$NiTArray@PAUSINFO_ELEMENT@CMapInfo@CRadarWnd@@V?$NiTMallocInterface@PAUSINFO_ELEMENT@CMapInfo@CRadarWnd@@@@@@",
+      "td_va": "0xd41790",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$NiTArray@PAUSScenePoint@CRadarWnd@@V?$NiTMallocInterface@PAUSScenePoint@CRadarWnd@@@@@@",
+      "td_va": "0xd41810",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$NiTPrimitiveArray@PAUSINFO_ELEMENT@CMapInfo@CRadarWnd@@@@",
+      "td_va": "0xd41878",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$NiTPrimitiveArray@PAUSScenePoint@CRadarWnd@@@@",
+      "td_va": "0xd418c0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVNiZBufferProperty@@",
+      "td_va": "0xd43474",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$NiTFixedStringMapBase@V?$DFALL@V?$NiPointer@VNiTexturingProperty@@@@@@V?$NiPointer@VNiTexturingProperty@@@@@@",
+      "td_va": "0xd440a0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$NiTFixedStringMap@V?$NiPointer@VNiTexturingProperty@@@@@@",
+      "td_va": "0xd44120",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    }
+  ],
+  "graphics_fx": [
+    {
+      "mangled": ".?AVCDX9RendererHC@@",
+      "td_va": "0xd3e120",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    }
+  ],
+  "gameplay_systems": [
+    {
+      "mangled": ".?AVCCursorUseItemToSpellAA@@",
+      "td_va": "0xd3e1b8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNC_CW_ServerFortuneBagItemQuery@lapis@@",
+      "td_va": "0xd3e514",
+      "vtable_count": 2,
+      "vtable_addrs": [
+        "",
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCursorUseItemToItem@@",
+      "td_va": "0xd3e70c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCursorUseItemToIsleStatue@@",
+      "td_va": "0xd3e758",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCursorUseItemToFamilyFarm@@",
+      "td_va": "0xd3e784",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCursorUseItemToBiology@@",
+      "td_va": "0xd3e7e0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSTxAuction@@",
+      "td_va": "0xd3eed0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCursorShop@@",
+      "td_va": "0xd3f248",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCTradeRequestDlg@@",
+      "td_va": "0xd3f460",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCQuest@@",
+      "td_va": "0xd3fc3c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCropPopupBuff@@",
+      "td_va": "0xd3fe48",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCUseItem2SpellAA@@",
+      "td_va": "0xd40c34",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCancelBuffDlg@@",
+      "td_va": "0xd41938",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMiniInfoPopupBuff@@",
+      "td_va": "0xd41958",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCRollItemReturnEvent@@",
+      "td_va": "0xd431f0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    }
+  ],
+  "network": [
+    {
+      "mangled": ".?AV?$CNetCommand@VCNC_CW_ServerFortuneBagItemQuery@lapis@@@lapis@@",
+      "td_va": "0xd3e4a8",
+      "vtable_count": 2,
+      "vtable_addrs": [
+        "",
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$CNetCommand@VCNC_CZ_ZoneServerWhoIs@lapis@@@lapis@@",
+      "td_va": "0xd3ece0",
+      "vtable_count": 2,
+      "vtable_addrs": [
+        "",
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNetEvent@lapis@@",
+      "td_va": "0xd3fe8c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$CNetCommand@VCNC_CZ_ZoneServerFamilyFarmOp@lapis@@@lapis@@",
+      "td_va": "0xd3feb0",
+      "vtable_count": 2,
+      "vtable_addrs": [
+        "",
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCountdownMsgEvent@@",
+      "td_va": "0xd4094c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AV?$CNetCommand@VCNC_CW_ServerCharPassword@lapis@@@lapis@@",
+      "td_va": "0xd43b28",
+      "vtable_count": 2,
+      "vtable_addrs": [
+        "",
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNetworkLostEvent@lapis@@",
+      "td_va": "0xd571c0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNetworkCloseEvent@lapis@@",
+      "td_va": "0xd571e8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNetChannel@lapis@@",
+      "td_va": "0xd5723c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    }
+  ],
+  "entity_actor": [
+    {
+      "mangled": ".?AVCCursorUseItemToElfSpellShortcut@@",
+      "td_va": "0xd3e7b0",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckToUseItemToElfBindDlg@@",
+      "td_va": "0xd3e85c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCursorUseItemToElf@@",
+      "td_va": "0xd3e978",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCChangeElfNameDlg@@",
+      "td_va": "0xd3f520",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNpc@@",
+      "td_va": "0xd3fde8",
+      "vtable_count": 0,
+      "vtable_addrs": [],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCMonster@@",
+      "td_va": "0xd3fdfc",
+      "vtable_count": 0,
+      "vtable_addrs": [],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNE_CZ_ClientSeeMob@lapis@@",
+      "td_va": "0xd3ff50",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCBotPopElfMoodMenu@@",
+      "td_va": "0xd3ff78",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNE_CZ_ClientDisplayChar@lapis@@",
+      "td_va": "0xd40b14",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AUSCharAttrib@@",
+      "td_va": "0xd40b60",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckElfWorkDlg@@",
+      "td_va": "0xd40e18",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfCardConfirmDlg@@",
+      "td_va": "0xd41d38",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfRacingBuyDlg@@",
+      "td_va": "0xd424d8",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCElfRacingDlg@@",
+      "td_va": "0xd42540",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCUseCharPasswordDlg@@",
+      "td_va": "0xd43374",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCCheckElfReturnDlg@@",
+      "td_va": "0xd4394c",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCDeleteCharDlg@@",
+      "td_va": "0xd43acc",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCSelectCharDlg@@",
+      "td_va": "0xd43aec",
+      "vtable_count": 1,
+      "vtable_addrs": [
+        ""
+      ],
+      "method_count": 0
+    },
+    {
+      "mangled": ".?AVCNC_CW_ServerCharPassword@lapis@@",
+      "td_va": "0xd43b70",
+      "vtable_count": 2,
+      "vtable_addrs": [
+        "",
+        ""
+      ],
+      "method_count": 0
+    }
+  ]
+}

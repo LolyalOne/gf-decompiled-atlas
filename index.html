@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grand Fantasia — Decompiled Atlas & Layer 1</title>
+  <style>
+    :root { --bg:#0d1117; --card:#161b22; --border:#30363d; --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --green:#3fb950; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+    .wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+    h1 { margin:0 0 8px; font-size:1.75rem; }
+    h2 { margin:28px 0 12px; font-size:1.2rem; border-bottom:1px solid var(--border); padding-bottom:6px; }
+    .sub { color:var(--muted); margin:0 0 18px; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:10px; margin:14px 0; }
+    .stat { background:var(--card); border:1px solid var(--border); border-radius:8px; padding:12px; }
+    .stat .k { font-size:.78rem; color:var(--muted); }
+    .stat .v { font-size:1.25rem; font-weight:700; font-family:ui-monospace,monospace; color:var(--green); }
+    .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:12px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:8px; padding:14px; }
+    .card h3 { margin:0 0 6px; font-size:1rem; }
+    .card p { margin:0 0 10px; font-size:.88rem; color:var(--muted); }
+    .links { display:flex; flex-wrap:wrap; gap:8px; font-size:.85rem; }
+    .pill { background:#21262d; border:1px solid var(--border); padding:3px 9px; border-radius:999px; }
+    .search-box { display:flex; gap:10px; margin:12px 0; flex-wrap:wrap; }
+    input[type=text] { flex:1; min-width:260px; background:var(--card); border:1px solid var(--border); color:var(--text); padding:9px 12px; border-radius:6px; font-size:.95rem; }
+    button { background:#238636; color:#fff; border:none; padding:9px 14px; border-radius:6px; cursor:pointer; font-weight:600; }
+    button:hover { background:#2ea043; }
+    table { width:100%; border-collapse:collapse; font-size:.85rem; background:var(--card); border:1px solid var(--border); }
+    th,td { padding:7px 9px; border-bottom:1px solid var(--border); text-align:left; vertical-align:top; }
+    th { background:#21262d; position:sticky; top:0; }
+    code { font-family:ui-monospace,monospace; font-size:.82rem; }
+    pre { background:var(--card); border:1px solid var(--border); padding:12px; border-radius:8px; overflow:auto; font-size:.82rem; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <h1>GrandFantasia.exe — Decompiled Atlas &amp; Layer 1</h1>
+  <p class="sub">Extração determinística com <strong>0 arredondamento</strong> (Camada 1) + código decompilado completo (<code>1306</code> batches, <code>52218</code> funções) e baseline do <code>client64</code> para análise rápida por I.A. web.</p>
+
+  <div class="links" style="margin-bottom:16px">
+    <a class="pill" href="llms.txt">llms.txt (índice p/ I.A. web)</a>
+    <a class="pill" href="https://github.com/LolyalOne/gf-decompiled-atlas">Repositório GitHub</a>
+    <a class="pill" href="https://github.com/LolyalOne/gf-decompiled-atlas/tree/main/decompiled/all_batches">all_batches/ (1306 .c)</a>
+    <a class="pill" href="https://github.com/LolyalOne/gf-decompiled-atlas/tree/main/decompiled/metadata">metadata/ (9 arquivos)</a>
+    <a class="pill" href="https://github.com/LolyalOne/gf-decompiled-atlas/tree/main/decompiled/named">named/ (2611 símbolos)</a>
+    <button id="copyPromptBtn">Copiar Prompt p/ I.A. Web</button>
+  </div>
+
+  <h2>Métricas Exatas (0 Arredondamento)</h2>
+  <div id="stats" class="grid"><div class="stat"><div class="k">Carregando...</div><div class="v">...</div></div></div>
+
+  <h2>Relatórios da Camada 1 (<code>layer1/</code>)</h2>
+  <div class="cards">
+    <div class="card"><h3>00 — Master Metrics</h3><p>Contagens exatas, categorias de função, top 30 maiores e top 30 mais referenciadas.</p><div class="links"><a href="layer1/00_MASTER_METRICS.md">Markdown</a> · <a href="layer1/00_MASTER_METRICS.json">JSON</a></div></div>
+    <div class="card"><h3>01 — Batch Map (1306 batches)</h3><p>Mapa completo de faixas de endereço, tamanho em bytes, RTTI, opcodes e strings por batch.</p><div class="links"><a href="layer1/01_BATCH_MAP.md">Markdown</a> · <a href="layer1/01_BATCH_MAP.json">JSON</a></div></div>
+    <div class="card"><h3>02 — Functions Catalog (52218 funções)</h3><p>Catálogo CSV completo de todas as funções parseadas com xrefs, callers, RTTI, opcodes e assinatura.</p><div class="links"><a href="layer1/02_FUNCTIONS_CATALOG.csv">CSV (6.26 MB)</a></div></div>
+    <div class="card"><h3>03 — RTTI &amp; VTables (700 classes)</h3><p>Hierarquia de classes e vtables agrupadas por domínio (UI, Gamebryo, Rede, Mundo, Entidades).</p><div class="links"><a href="layer1/03_RTTI_VTABLES_SUMMARY.md">Markdown</a> · <a href="layer1/03_RTTI_BY_DOMAIN.json">JSON</a></div></div>
+    <div class="card"><h3>04 — Network Opcodes (694 opcodes)</h3><p>Tabela completa C2S/S2C com hex, alloc_size, ctor, serializer, deserializer, exec e strings.</p><div class="links"><a href="layer1/04_NETWORK_OPCODES_COMPLETE.md">Markdown</a></div></div>
+    <div class="card"><h3>05 — DLL Imports &amp; APIs (344 símbolos)</h3><p>Todas as funções Win32/D3D9/Winsock/Áudio importadas por DLL com IAT e xrefs.</p><div class="links"><a href="layer1/05_IMPORTS_AND_APIS.md">Markdown</a></div></div>
+    <div class="card"><h3>06 — Strings por Domínio (8237 total)</h3><p>Índice de strings de assets (.nif/.kfm/.dds/.fsm), tabelas (.ini/.db/.pkg), rede, UI e engine.</p><div class="links"><a href="layer1/06_STRINGS_INDEX_BY_DOMAIN.md">Markdown</a></div></div>
+    <div class="card"><h3>07 — Constantes &amp; Magic Numbers</h3><p>Top 250 constantes hexadecimais e 250 literais float exatos com funções de ocorrência.</p><div class="links"><a href="layer1/07_CONSTANTS_AND_MAGIC_NUMBERS.md">Markdown</a></div></div>
+    <div class="card"><h3>08 — Baseline <code>client64</code></h3><p>Inventário exato dos 28 arquivos de <code>re-project/client64/src</code> (34526 linhas) para comparação de paridade.</p><div class="links"><a href="layer1/08_CLIENT64_PARITY_INDEX.md">Markdown</a> · <a href="layer1/08_CLIENT64_PARITY_INDEX.json">JSON</a></div></div>
+  </div>
+
+  <h2>Busca Rápida nos 1306 Batches</h2>
+  <div class="search-box">
+    <input id="q" type="text" placeholder="Filtrar por batch (ex: batch_0330), endereço (0x006f), classe RTTI (CRadarWnd), opcode (WORLD:0x), ou string..." />
+    <span id="count" style="align-self:center;color:var(--muted);font-size:.88rem"></span>
+  </div>
+  <div style="max-height:520px;overflow:auto">
+    <table>
+      <thead><tr><th>Batch</th><th>Endereços</th><th>Funcs</th><th>Bytes</th><th>RTTI / Opcodes / Top Funções</th></tr></thead>
+      <tbody id="rows"><tr><td colspan="5">Carregando índice de batches...</td></tr></tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+const RAW = 'https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/';
+let batches = [];
+
+fetch('layer1/00_MASTER_METRICS.json').then(r => r.json()).then(m => {
+  const c = m.exact_counts;
+  const items = [
+    ['Batches (.c)', c.all_batches_c_files],
+    ['Funções Parseadas', c.parsed_c_functions],
+    ['Classes RTTI', c.metadata_rtti_classes],
+    ['Opcodes Rede', c.metadata_opcodes_v3_rows],
+    ['Strings', c.metadata_strings_rows],
+    ['Imports DLL', c.metadata_imports_rows],
+    ['Named Symbols', c.named_dir_files],
+    ['Code Bytes', c.total_decompiled_code_bytes],
+    ['client64 Linhas', c.client64_src_lines]
+  ];
+  document.getElementById('stats').innerHTML = items.map(([k,v]) =>
+    `<div class="stat"><div class="k">${k}</div><div class="v">${v}</div></div>`
+  ).join('');
+});
+
+fetch('layer1/01_BATCH_MAP.json').then(r => r.json()).then(data => {
+  batches = data;
+  render('');
+});
+
+function render(q) {
+  const ql = q.trim().toLowerCase();
+  const filtered = !ql ? batches.slice(0, 100) : batches.filter(b =>
+    (b.batch + ' ' + b.min_addr + ' ' + b.max_addr + ' ' +
+     (b.rtti_sample||[]).join(' ') + ' ' +
+     (b.opcode_sample||[]).join(' ') + ' ' +
+     (b.top_funcs||[]).join(' ') + ' ' +
+     (b.strings_sample||[]).join(' ')).toLowerCase().includes(ql)
+  ).slice(0, 150);
+  document.getElementById('count').textContent = ql
+    ? `Mostrando ${filtered.length} resultados para "${q}"`
+    : `Mostrando primeiros 100 de ${batches.length} batches (use a busca para filtrar todos)`;
+  document.getElementById('rows').innerHTML = filtered.map(b => {
+    const info = [
+      b.rtti_sample?.length ? `<div><b>RTTI:</b> <code>${b.rtti_sample.slice(0,3).join(', ')}</code></div>` : '',
+      b.opcode_sample?.length ? `<div><b>Opcodes:</b> <code>${b.opcode_sample.slice(0,3).join(', ')}</code></div>` : '',
+      `<div><b>Top:</b> <code>${(b.top_funcs||[]).join(', ')}</code></div>`
+    ].join('');
+    return `<tr>
+      <td><a href="${RAW}decompiled/all_batches/${b.file}" target="_blank"><code>${b.batch}</code></a></td>
+      <td><code>${b.min_addr}..${b.max_addr}</code></td>
+      <td><code>${b.func_count}</code></td>
+      <td><code>${b.total_code_bytes}</code></td>
+      <td>${info}</td>
+    </tr>`;
+  }).join('');
+}
+
+document.getElementById('q').addEventListener('input', e => render(e.target.value));
+document.getElementById('copyPromptBtn').addEventListener('click', () => {
+  const txt = `Analise o código decompilado completo de GrandFantasia.exe (32-bit) e compare com o client64 usando o índice em:\nhttps://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/llms.txt\n\nComece lendo layer1/00_MASTER_METRICS.md, layer1/04_NETWORK_OPCODES_COMPLETE.md, layer1/03_RTTI_VTABLES_SUMMARY.md e layer1/08_CLIENT64_PARITY_INDEX.md. Sempre que precisar inspecionar uma função específica, consulte layer1/01_BATCH_MAP.json e leia o batch exato em decompiled/all_batches/batch_XXXX.c. Use 0 arredondamento.`;
+  navigator.clipboard.writeText(txt).then(() => alert('Prompt copiado!'));
+});
+</script>
+</body>
+</html>

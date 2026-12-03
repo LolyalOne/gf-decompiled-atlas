@@ -1,0 +1,33 @@
+# GrandFantasia.exe Decompiled Atlas & Layer 1 (llms.txt)
+> Zero-rounding deterministic Layer 1 extraction + full Ghidra decompiled C batches (`52218` parsed functions across `1306` batches) for `GrandFantasia.exe` (32-bit x86, Gamebryo) and `client64` parity baseline.
+
+Base Pages URL: https://lolyalone.github.io/gf-decompiled-atlas/
+Base Raw URL: https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/
+
+## Start Here (Layer 1 — Lightweight Summaries)
+- Master Metrics (MD): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/layer1/00_MASTER_METRICS.md
+- Master Metrics (JSON): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/layer1/00_MASTER_METRICS.json
+- Batch Map (MD): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/layer1/01_BATCH_MAP.md
+- Batch Map (JSON): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/layer1/01_BATCH_MAP.json
+- RTTI & VTables Summary (MD): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/layer1/03_RTTI_VTABLES_SUMMARY.md
+- RTTI by Domain (JSON): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/layer1/03_RTTI_BY_DOMAIN.json
+- Network Opcodes Complete (MD): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/layer1/04_NETWORK_OPCODES_COMPLETE.md
+- DLL Imports & APIs (MD): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/layer1/05_IMPORTS_AND_APIS.md
+- Strings by Domain (MD): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/layer1/06_STRINGS_INDEX_BY_DOMAIN.md
+- Constants & Magic Numbers (MD): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/layer1/07_CONSTANTS_AND_MAGIC_NUMBERS.md
+- client64 Parity Index (MD): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/layer1/08_CLIENT64_PARITY_INDEX.md
+- client64 Parity Index (JSON): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/layer1/08_CLIENT64_PARITY_INDEX.json
+
+## Full Catalogs & Raw Metadata
+- Full Functions Catalog (CSV, 6.26 MB, 52218 rows): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/layer1/02_FUNCTIONS_CATALOG.csv
+- Raw Ghidra Functions Index (CSV): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/decompiled/all_batches/ALL_FUNCTIONS_INDEX.csv
+- Raw Ghidra Functions Metadata (CSV): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/decompiled/metadata/functions.csv
+- Raw RTTI VTables Full (JSON): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/decompiled/metadata/rtti_vtables_full.json
+- Raw Opcode Tables (JSON): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/decompiled/metadata/opcode_tables_raw.json
+- Raw Opcodes v3 (CSV): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/decompiled/metadata/opcodes_v3.csv
+- Raw Strings (CSV): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/decompiled/metadata/strings.csv
+- Raw Imports (CSV): https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/decompiled/metadata/imports.csv
+
+## Fetching Any Specific C Batch
+Pattern: `https://raw.githubusercontent.com/LolyalOne/gf-decompiled-atlas/main/decompiled/all_batches/batch_XXXX.c` (`0001` .. `1306`)
+Use `layer1/01_BATCH_MAP.json` or `layer1/02_FUNCTIONS_CATALOG.csv` to resolve any function address or subsystem to its exact `batch_XXXX.c`.

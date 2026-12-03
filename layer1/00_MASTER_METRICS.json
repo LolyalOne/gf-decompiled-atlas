@@ -1,0 +1,515 @@
+{
+  "generated_at_utc": "2026-12-03T00:21:54Z",
+  "source_binary": "GrandFantasia.exe (32-bit x86, Gamebryo)",
+  "exact_counts": {
+    "all_batches_total_files": 1307,
+    "all_batches_c_files": 1306,
+    "all_functions_index_csv_rows": 52225,
+    "parsed_c_functions": 52218,
+    "metadata_functions_csv_rows": 52296,
+    "named_dir_files": 2611,
+    "metadata_imports_rows": 344,
+    "metadata_strings_rows": 8237,
+    "metadata_opcodes_v3_rows": 694,
+    "metadata_opcodes_detailed_rows": 694,
+    "metadata_rtti_classes": 700,
+    "total_decompiled_code_bytes": 7686163,
+    "client64_src_files": 28,
+    "client64_src_lines": 34526,
+    "client64_src_bytes": 1631088
+  },
+  "function_categories": {
+    "game_or_engine": 30195,
+    "named_symbol": 21203,
+    "crt_stl": 347,
+    "crt_range_candidate": 473
+  },
+  "address_bounds": {
+    "min_func_addr": "0x00401000",
+    "max_func_addr": "0x00c4335a"
+  },
+  "largest_functions_top30": [
+    {
+      "name": "FUN_00489b50",
+      "address": "0x00489b50",
+      "batch": "batch_0078",
+      "size_bytes": 16126,
+      "line_count": 2018,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_006f61a0",
+      "address": "0x006f61a0",
+      "batch": "batch_0330",
+      "size_bytes": 15529,
+      "line_count": 2584,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_007a7530",
+      "address": "0x007a7530",
+      "batch": "batch_0376",
+      "size_bytes": 13736,
+      "line_count": 1990,
+      "xrefs_count": 9
+    },
+    {
+      "name": "FUN_007abce0",
+      "address": "0x007abce0",
+      "batch": "batch_0377",
+      "size_bytes": 11330,
+      "line_count": 1846,
+      "xrefs_count": 6
+    },
+    {
+      "name": "FUN_00513870",
+      "address": "0x00513870",
+      "batch": "batch_0131",
+      "size_bytes": 11204,
+      "line_count": 1198,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_00890540",
+      "address": "0x00890540",
+      "batch": "batch_0437",
+      "size_bytes": 11064,
+      "line_count": 1165,
+      "xrefs_count": 2
+    },
+    {
+      "name": "FUN_00440b20",
+      "address": "0x00440b20",
+      "batch": "batch_0042",
+      "size_bytes": 11040,
+      "line_count": 1508,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_006f3570",
+      "address": "0x006f3570",
+      "batch": "batch_0330",
+      "size_bytes": 10986,
+      "line_count": 2015,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_007e20a0",
+      "address": "0x007e20a0",
+      "batch": "batch_0390",
+      "size_bytes": 10750,
+      "line_count": 1397,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_00ab92d0",
+      "address": "0x00ab92d0",
+      "batch": "batch_0669",
+      "size_bytes": 10732,
+      "line_count": 2477,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_00ac0ef0",
+      "address": "0x00ac0ef0",
+      "batch": "batch_0669",
+      "size_bytes": 10715,
+      "line_count": 2471,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_00abcd90",
+      "address": "0x00abcd90",
+      "batch": "batch_0669",
+      "size_bytes": 10696,
+      "line_count": 2468,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_009411f0",
+      "address": "0x009411f0",
+      "batch": "batch_0488",
+      "size_bytes": 10629,
+      "line_count": 1492,
+      "xrefs_count": 3
+    },
+    {
+      "name": "FUN_00ac4d40",
+      "address": "0x00ac4d40",
+      "batch": "batch_0669",
+      "size_bytes": 10453,
+      "line_count": 2441,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_0075c690",
+      "address": "0x0075c690",
+      "batch": "batch_0354",
+      "size_bytes": 10375,
+      "line_count": 2448,
+      "xrefs_count": 2
+    },
+    {
+      "name": "FUN_0094d5e0",
+      "address": "0x0094d5e0",
+      "batch": "batch_0490",
+      "size_bytes": 9441,
+      "line_count": 1421,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_00452790",
+      "address": "0x00452790",
+      "batch": "batch_0045",
+      "size_bytes": 9253,
+      "line_count": 1410,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_007f4980",
+      "address": "0x007f4980",
+      "batch": "batch_0395",
+      "size_bytes": 9042,
+      "line_count": 1442,
+      "xrefs_count": 13
+    },
+    {
+      "name": "FUN_006e7f80",
+      "address": "0x006e7f80",
+      "batch": "batch_0327",
+      "size_bytes": 8488,
+      "line_count": 1166,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_0050bea0",
+      "address": "0x0050bea0",
+      "batch": "batch_0130",
+      "size_bytes": 7978,
+      "line_count": 1508,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_004a97c0",
+      "address": "0x004a97c0",
+      "batch": "batch_0082",
+      "size_bytes": 7720,
+      "line_count": 1538,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_005da1c7",
+      "address": "0x005da1c7",
+      "batch": "batch_0182",
+      "size_bytes": 7656,
+      "line_count": 1726,
+      "xrefs_count": 5
+    },
+    {
+      "name": "FUN_0083cd10",
+      "address": "0x0083cd10",
+      "batch": "batch_0414",
+      "size_bytes": 7577,
+      "line_count": 1537,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_007e0310",
+      "address": "0x007e0310",
+      "batch": "batch_0390",
+      "size_bytes": 7379,
+      "line_count": 1058,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_008ad3b0",
+      "address": "0x008ad3b0",
+      "batch": "batch_0446",
+      "size_bytes": 7243,
+      "line_count": 1297,
+      "xrefs_count": 3
+    },
+    {
+      "name": "FUN_00861250",
+      "address": "0x00861250",
+      "batch": "batch_0423",
+      "size_bytes": 7076,
+      "line_count": 1542,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_007e4b60",
+      "address": "0x007e4b60",
+      "batch": "batch_0390",
+      "size_bytes": 6777,
+      "line_count": 1036,
+      "xrefs_count": 4
+    },
+    {
+      "name": "FUN_008422a0",
+      "address": "0x008422a0",
+      "batch": "batch_0414",
+      "size_bytes": 6709,
+      "line_count": 1350,
+      "xrefs_count": 3
+    },
+    {
+      "name": "FUN_006df130",
+      "address": "0x006df130",
+      "batch": "batch_0325",
+      "size_bytes": 6544,
+      "line_count": 921,
+      "xrefs_count": 1
+    },
+    {
+      "name": "FUN_0053c8d0",
+      "address": "0x0053c8d0",
+      "batch": "batch_0134",
+      "size_bytes": 6373,
+      "line_count": 1353,
+      "xrefs_count": 2
+    }
+  ],
+  "most_referenced_functions_top30": [
+    {
+      "name": "FUN_004dd294",
+      "address": "0x004dd294",
+      "batch": "batch_0109",
+      "xrefs_count": 14898,
+      "callers_count": 2941,
+      "size_bytes": 16
+    },
+    {
+      "name": "FUN_004013b0",
+      "address": "0x004013b0",
+      "batch": "batch_0001",
+      "xrefs_count": 13964,
+      "callers_count": 7823,
+      "size_bytes": 17
+    },
+    {
+      "name": "FUN_006703d0",
+      "address": "0x006703d0",
+      "batch": "batch_0277",
+      "xrefs_count": 6531,
+      "callers_count": 5591,
+      "size_bytes": 35
+    },
+    {
+      "name": "FUN_00401710",
+      "address": "0x00401710",
+      "batch": "batch_0001",
+      "xrefs_count": 5969,
+      "callers_count": 3486,
+      "size_bytes": 62
+    },
+    {
+      "name": "FID_conflict:___CxxFrameHandler3",
+      "address": "0x004dc26f",
+      "batch": "batch_0108",
+      "xrefs_count": 4916,
+      "callers_count": 4916,
+      "size_bytes": 54
+    },
+    {
+      "name": "FUN_00455150",
+      "address": "0x00455150",
+      "batch": "batch_0045",
+      "xrefs_count": 4528,
+      "callers_count": 622,
+      "size_bytes": 262
+    },
+    {
+      "name": "FUN_006c2010",
+      "address": "0x006c2010",
+      "batch": "batch_0310",
+      "xrefs_count": 4434,
+      "callers_count": 0,
+      "size_bytes": 5
+    },
+    {
+      "name": "FUN_00401370",
+      "address": "0x00401370",
+      "batch": "batch_0001",
+      "xrefs_count": 4361,
+      "callers_count": 2760,
+      "size_bytes": 17
+    },
+    {
+      "name": "___RTDynamicCast",
+      "address": "0x00a2e962",
+      "batch": "batch_0570",
+      "xrefs_count": 3168,
+      "callers_count": 1079,
+      "size_bytes": 186
+    },
+    {
+      "name": "FUN_009c0700",
+      "address": "0x009c0700",
+      "batch": "batch_0519",
+      "xrefs_count": 2908,
+      "callers_count": 868,
+      "size_bytes": 113
+    },
+    {
+      "name": "FUN_006b4ab0",
+      "address": "0x006b4ab0",
+      "batch": "batch_0304",
+      "xrefs_count": 2852,
+      "callers_count": 2789,
+      "size_bytes": 39
+    },
+    {
+      "name": "FUN_0041bfe0",
+      "address": "0x0041bfe0",
+      "batch": "batch_0020",
+      "xrefs_count": 2830,
+      "callers_count": 0,
+      "size_bytes": 5
+    },
+    {
+      "name": "FUN_009bfc70",
+      "address": "0x009bfc70",
+      "batch": "batch_0519",
+      "xrefs_count": 2672,
+      "callers_count": 811,
+      "size_bytes": 51
+    },
+    {
+      "name": "FUN_006b45b0",
+      "address": "0x006b45b0",
+      "batch": "batch_0304",
+      "xrefs_count": 2454,
+      "callers_count": 205,
+      "size_bytes": 1
+    },
+    {
+      "name": "FUN_00455030",
+      "address": "0x00455030",
+      "batch": "batch_0045",
+      "xrefs_count": 2433,
+      "callers_count": 578,
+      "size_bytes": 116
+    },
+    {
+      "name": "FUN_004096a0",
+      "address": "0x004096a0",
+      "batch": "batch_0008",
+      "xrefs_count": 2346,
+      "callers_count": 1256,
+      "size_bytes": 199
+    },
+    {
+      "name": "FUN_00401000",
+      "address": "0x00401000",
+      "batch": "batch_0001",
+      "xrefs_count": 2151,
+      "callers_count": 473,
+      "size_bytes": 33
+    },
+    {
+      "name": "__purecall",
+      "address": "0x004dd140",
+      "batch": "batch_0109",
+      "xrefs_count": 2035,
+      "callers_count": 0,
+      "size_bytes": 42
+    },
+    {
+      "name": "FUN_004d95b0",
+      "address": "0x004d95b0",
+      "batch": "batch_0105",
+      "xrefs_count": 1908,
+      "callers_count": 876,
+      "size_bytes": 104
+    },
+    {
+      "name": "FUN_004095b0",
+      "address": "0x004095b0",
+      "batch": "batch_0008",
+      "xrefs_count": 1838,
+      "callers_count": 1014,
+      "size_bytes": 230
+    },
+    {
+      "name": "FUN_00604210",
+      "address": "0x00604210",
+      "batch": "batch_0203",
+      "xrefs_count": 1800,
+      "callers_count": 1100,
+      "size_bytes": 56
+    },
+    {
+      "name": "FUN_004fea80",
+      "address": "0x004fea80",
+      "batch": "batch_0126",
+      "xrefs_count": 1735,
+      "callers_count": 790,
+      "size_bytes": 80
+    },
+    {
+      "name": "FUN_006d36d0",
+      "address": "0x006d36d0",
+      "batch": "batch_0320",
+      "xrefs_count": 1632,
+      "callers_count": 256,
+      "size_bytes": 401
+    },
+    {
+      "name": "FUN_00409840",
+      "address": "0x00409840",
+      "batch": "batch_0008",
+      "xrefs_count": 1590,
+      "callers_count": 562,
+      "size_bytes": 61
+    },
+    {
+      "name": "FUN_0044e990",
+      "address": "0x0044e990",
+      "batch": "batch_0044",
+      "xrefs_count": 1508,
+      "callers_count": 122,
+      "size_bytes": 3
+    },
+    {
+      "name": "FUN_004d9690",
+      "address": "0x004d9690",
+      "batch": "batch_0105",
+      "xrefs_count": 1392,
+      "callers_count": 1351,
+      "size_bytes": 36
+    },
+    {
+      "name": "FUN_005f96d0",
+      "address": "0x005f96d0",
+      "batch": "batch_0196",
+      "xrefs_count": 1384,
+      "callers_count": 455,
+      "size_bytes": 34
+    },
+    {
+      "name": "FUN_00a77a20",
+      "address": "0x00a77a20",
+      "batch": "batch_0637",
+      "xrefs_count": 1265,
+      "callers_count": 60,
+      "size_bytes": 3
+    },
+    {
+      "name": "FUN_009c0f00",
+      "address": "0x009c0f00",
+      "batch": "batch_0520",
+      "xrefs_count": 1211,
+      "callers_count": 446,
+      "size_bytes": 208
+    },
+    {
+      "name": "FUN_009d79a0",
+      "address": "0x009d79a0",
+      "batch": "batch_0531",
+      "xrefs_count": 1200,
+      "callers_count": 940,
+      "size_bytes": 1
+    }
+  ]
+}
