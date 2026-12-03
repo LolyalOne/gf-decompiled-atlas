@@ -1,0 +1,34 @@
+// Address:   0x00b14d80
+// Name:      FUN_00b14d80
+// Size:      122 bytes
+// Signature: undefined FUN_00b14d80()
+// Callers:   0x00b10163
+
+
+int FUN_00b14d80(void)
+
+{
+  int iVar1;
+  int *piVar2;
+  int in_ECX;
+  void *local_10;
+  undefined1 *puStack_c;
+  undefined4 local_8;
+  
+  local_8 = 0xffffffff;
+  puStack_c = &LAB_00c307db;
+  local_10 = ExceptionList;
+  ExceptionList = &local_10;
+  iVar1 = FUN_00401370(0x24,DAT_00d39fcc ^ (int)register0x00000010 - 4U);
+  local_8 = 0;
+  if (iVar1 != 0) {
+    piVar2 = (int *)FUN_00b18700(in_ECX + -0x10,1);
+    if (piVar2 != (int *)0x0) {
+      ExceptionList = local_10;
+      return *(int *)(*piVar2 + 4) + (int)piVar2;
+    }
+  }
+  ExceptionList = local_10;
+  return 0;
+}
+

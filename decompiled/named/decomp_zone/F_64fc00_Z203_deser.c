@@ -1,0 +1,13 @@
+// 0064fc00 Z203_deser size=38
+
+void FUN_0064fc00(void)
+
+{
+  int in_ECX;
+  
+  FUN_00a252d6(in_ECX + -8);
+  FUN_00a2532d(in_ECX + -6);
+  return;
+}
+
+
