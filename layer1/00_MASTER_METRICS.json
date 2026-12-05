@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-03T00:21:54Z",
+  "generated_at_utc": "2026-12-05T02:42:22Z",
   "source_binary": "GrandFantasia.exe (32-bit x86, Gamebryo)",
   "exact_counts": {
     "all_batches_total_files": 1307,
@@ -13,16 +13,21 @@
     "metadata_opcodes_v3_rows": 694,
     "metadata_opcodes_detailed_rows": 694,
     "metadata_rtti_classes": 700,
-    "total_decompiled_code_bytes": 7686163,
+    "total_decompiled_x86_code_bytes": 7686163,
+    "total_decompiled_c_text_bytes": 46621170,
     "client64_src_files": 28,
     "client64_src_lines": 34526,
-    "client64_src_bytes": 1631088
+    "client64_src_bytes": 1631088,
+    "client64_libs_files": 68,
+    "client64_libs_lines": 119403,
+    "client64_libs_bytes": 4953084
   },
   "function_categories": {
-    "game_or_engine": 30195,
+    "game_or_engine": 26884,
+    "rtti_vtable_method": 3315,
     "named_symbol": 21203,
     "crt_stl": 347,
-    "crt_range_candidate": 473
+    "crt_range_candidate": 469
   },
   "address_bounds": {
     "min_func_addr": "0x00401000",

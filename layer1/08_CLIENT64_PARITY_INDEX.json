@@ -1,757 +1,2089 @@
 {
-  "files": [
-    {
-      "path": "anim/anim_player.cpp",
-      "bytes": 8623,
-      "lines": 263,
-      "types_count": 0,
-      "types_sample": [],
-      "funcs_count": 15,
-      "funcs_sample": [
-        "attach_for_model",
-        "evaluate_pose",
-        "extract_stem_lower",
-        "for",
-        "get_or_load_kf",
-        "if",
-        "load_standalone_kf",
-        "reset",
-        "resolve_kfm_kf_path",
-        "select_state",
-        "set_time",
-        "sort"
-      ]
-    },
-    {
-      "path": "anim/anim_player.hpp",
-      "bytes": 2302,
-      "lines": 71,
-      "types_count": 3,
-      "types_sample": [
-        "AnimPlayer",
-        "KfmClipOption",
-        "LoadedKfFile"
-      ],
-      "funcs_count": 0,
-      "funcs_sample": []
-    },
-    {
-      "path": "app/play_app.cpp",
-      "bytes": 544078,
-      "lines": 9674,
-      "types_count": 16,
-      "types_sample": [
-        "ArmorSetSpec",
-        "BranchPairDesc",
-        "CheckRow",
-        "ClassPreviewPreset",
-        "EmBtn",
-        "ExprPreset",
-        "HairSwatch",
-        "HotbarSlotDef",
-        "LeftRow",
-        "NpcOpt",
-        "OfficialSpriteClassUI",
-        "PlacedLoot"
-      ],
-      "funcs_count": 78,
-      "funcs_sample": [
-        "anim_kind_label",
-        "bring_hud_to_front",
-        "build_buff_tooltip_body",
-        "build_spellbook_items",
-        "draw_buff_overlay_badge",
-        "draw_button_label",
-        "draw_centered_shadow_text",
-        "draw_cooldown_wipe",
-        "draw_rarity_slot_frame",
-        "draw_shadow_text",
-        "draw_tab_label",
-        "enter_char_create_stage"
-      ]
-    },
-    {
-      "path": "app/play_app.hpp",
-      "bytes": 15317,
-      "lines": 371,
-      "types_count": 3,
-      "types_sample": [
-        "HudRichTip",
-        "PlayApp",
-        "PlayStage"
-      ],
-      "funcs_count": 0,
-      "funcs_sample": []
-    },
-    {
-      "path": "app/viewer_app.cpp",
-      "bytes": 53067,
-      "lines": 1135,
-      "types_count": 0,
-      "types_sample": [],
-      "funcs_count": 24,
-      "funcs_sample": [
-        "apply_skin_override",
-        "attach_weapon_preview",
-        "clear_weapon_preview",
-        "draw_browser_panel",
-        "draw_inspector_panel",
-        "draw_tree_node",
-        "draw_ui",
-        "draw_viewport_panel",
-        "for",
-        "handle_map_input",
-        "handle_nif_camera_input",
-        "icontains"
-      ]
-    },
-    {
-      "path": "app/viewer_app.hpp",
-      "bytes": 4744,
-      "lines": 136,
-      "types_count": 2,
-      "types_sample": [
-        "PreviewMode",
-        "ViewerApp"
-      ],
-      "funcs_count": 0,
-      "funcs_sample": []
-    },
-    {
-      "path": "game/mini_json.hpp",
-      "bytes": 10744,
-      "lines": 300,
-      "types_count": 3,
-      "types_sample": [
-        "JsonValue",
-        "Parser",
-        "Type"
-      ],
-      "funcs_count": 20,
-      "funcs_sample": [
-        "Parser",
-        "append_escaped",
-        "dump",
-        "dump_into",
-        "for",
-        "if",
-        "make_arr",
-        "make_bool",
-        "make_int",
-        "make_null",
-        "make_num",
-        "make_obj"
-      ]
-    },
-    {
-      "path": "game/rpg_data.cpp",
-      "bytes": 113301,
-      "lines": 2583,
-      "types_count": 3,
-      "types_sample": [
-        "ClassTopologyMeta",
-        "StaticZone",
-        "TableFile"
-      ],
-      "funcs_count": 58,
-      "funcs_sample": [
-        "class_id_to_table_key",
-        "class_info",
-        "class_lineage_ids",
-        "class_skill_progression",
-        "clean_spell_description",
-        "compute_class_base_stats",
-        "eligible_evolutions",
-        "faction_name",
-        "find_skill",
-        "for",
-        "for_each_ini_record",
-        "for_each_pipe_record_in_string"
-      ]
-    },
-    {
-      "path": "game/rpg_data.hpp",
-      "bytes": 21873,
-      "lines": 497,
-      "types_count": 26,
-      "types_sample": [
-        "ClassBaseStats",
-        "ClassDef",
-        "ClassInfo",
-        "ClassLevelStep",
-        "ClassTree",
-        "DropTableItem",
-        "ElfCollectTask",
-        "ElfCraftRecipe",
-        "ElfDef",
-        "ElfSkillDef",
-        "ElfTrainCourse",
-        "EnchantDef"
-      ],
-      "funcs_count": 0,
-      "funcs_sample": []
-    },
-    {
-      "path": "game/world_session.cpp",
-      "bytes": 415536,
-      "lines": 8875,
-      "types_count": 3,
-      "types_sample": [
-        "ElfVisualRow",
-        "Lv30RewardSet",
-        "OfficialSpriteClass"
-      ],
-      "funcs_count": 185,
-      "funcs_sample": [
-        "abandon_quest",
-        "accept_quest",
-        "add_item",
-        "apply_active_character_starter_state",
-        "apply_armor_visual_slot",
-        "apply_enchant_to_entity",
-        "apply_player_appearance_to_scene",
-        "apply_player_buff",
-        "apply_player_part_slots",
-        "apply_pvp_hit_to_remote",
-        "apply_skill_damage_to_entity",
-        "apply_sprite_room_decor"
-      ]
-    },
-    {
-      "path": "game/world_session.hpp",
-      "bytes": 58231,
-      "lines": 1402,
-      "types_count": 47,
-      "types_sample": [
-        "AccessoryCatalogEntry",
-        "ActiveBuff",
-        "ActiveDuelState",
-        "ActiveInstanceState",
-        "ActiveMountState",
-        "ActiveProjectile",
-        "ActiveQuestState",
-        "BossCatalogEntry",
-        "BossTelegraphZone",
-        "CharacterProfile",
-        "ChatChannel",
-        "ChatLogEntry"
-      ],
-      "funcs_count": 1,
-      "funcs_sample": [
-        "apply_save_json_for_test"
-      ]
-    },
-    {
-      "path": "game/world_session_net.cpp",
-      "bytes": 77324,
-      "lines": 1764,
-      "types_count": 0,
-      "types_sample": [],
-      "funcs_count": 36,
-      "funcs_sample": [
-        "append_system_chat",
-        "apply_player_appear",
-        "apply_save_json",
-        "attempt_login",
-        "build_appearance_update_json",
-        "build_save_json",
-        "chat_channel_tag",
-        "code_from_map_id",
-        "configure_char_scene_appearance",
-        "connect_live_zone",
-        "decode_remote_anim",
-        "disconnect_all_network"
-      ]
-    },
-    {
-      "path": "gfx/com_ptr.hpp",
-      "bytes": 1065,
-      "lines": 45,
-      "types_count": 1,
-      "types_sample": [
-        "ComPtr"
-      ],
-      "funcs_count": 3,
-      "funcs_sample": [
-        "ComPtr",
-        "if",
-        "reset"
-      ]
-    },
-    {
-      "path": "gfx/d3d11_context.cpp",
-      "bytes": 11122,
-      "lines": 303,
-      "types_count": 0,
-      "types_sample": [],
-      "funcs_count": 15,
-      "funcs_sample": [
-        "bind_backbuffer",
-        "bind_backbuffer_no_clear",
-        "bind_offscreen",
-        "create_backbuffer_rtv",
-        "ensure_offscreen_target",
-        "feature_level_name",
-        "if",
-        "init",
-        "present",
-        "query_adapter_info",
-        "readback_texture_rgba8",
-        "resize_swapchain"
-      ]
-    },
-    {
-      "path": "gfx/d3d11_context.hpp",
-      "bytes": 2620,
-      "lines": 78,
-      "types_count": 3,
-      "types_sample": [
-        "AdapterInfo",
-        "D3D11Context",
-        "OffscreenTarget"
-      ],
-      "funcs_count": 0,
-      "funcs_sample": []
-    },
-    {
-      "path": "gfx/dds_texture.cpp",
-      "bytes": 6186,
-      "lines": 179,
-      "types_count": 0,
-      "types_sample": [],
-      "funcs_count": 5,
-      "funcs_sample": [
-        "create_dds_texture",
-        "create_solid_rgba_texture",
-        "for",
-        "if",
-        "try_map_bc_dxgi"
-      ]
-    },
-    {
-      "path": "gfx/dds_texture.hpp",
-      "bytes": 848,
-      "lines": 34,
-      "types_count": 1,
-      "types_sample": [
-        "GpuTexture"
-      ],
-      "funcs_count": 0,
-      "funcs_sample": []
-    },
-    {
-      "path": "gfx/nif_renderer.cpp",
-      "bytes": 95344,
-      "lines": 2160,
-      "types_count": 5,
-      "types_sample": [
-        "MeshVertex",
-        "NodeFlags",
-        "VSIn",
-        "VSOut",
-        "alignas"
-      ],
-      "funcs_count": 50,
-      "funcs_sample": [
-        "apply_part_slot_visibility",
-        "build_retargeted_pose",
-        "choose_best_lod_child",
-        "clear_part_slot_textures",
-        "clear_texture_cache",
-        "constexpr",
-        "contains_ci",
-        "count_subtree_tris",
-        "extract_stem_lower",
-        "fit_bounds",
-        "for",
-        "get_blend_state"
-      ]
-    },
-    {
-      "path": "gfx/nif_renderer.hpp",
-      "bytes": 13717,
-      "lines": 360,
-      "types_count": 12,
-      "types_sample": [
-        "EmbeddedAlphaCtrl",
-        "EmbeddedColorCtrl",
-        "EmbeddedFlipCtrl",
-        "EmbeddedNodeTransformCtrl",
-        "EmbeddedTexTransformCtrl",
-        "EmbeddedVisCtrl",
-        "NifRenderSettings",
-        "NifRenderer",
-        "NifScene",
-        "NifSubmesh",
-        "OrbitCamera",
-        "PartSlotGroup"
-      ],
-      "funcs_count": 0,
-      "funcs_sample": []
-    },
-    {
-      "path": "gfx/vfx_renderer.cpp",
-      "bytes": 34743,
-      "lines": 795,
-      "types_count": 4,
-      "types_sample": [
-        "RibbonNode",
-        "VSIn",
-        "VSOut",
-        "alignas"
-      ],
-      "funcs_count": 21,
-      "funcs_sample": [
-        "begin_frame",
-        "create_gaussian_glow_texture",
-        "create_swoosh_fallback_texture",
-        "draw_aoe_ring",
-        "draw_billboard",
-        "draw_glow_orb",
-        "draw_ground_circle",
-        "draw_ground_telegraph",
-        "draw_light_pillar",
-        "draw_spark_burst",
-        "draw_swoosh_trail",
-        "draw_weapon_enhance_aura"
-      ]
-    },
-    {
-      "path": "gfx/vfx_renderer.hpp",
-      "bytes": 4122,
-      "lines": 133,
-      "types_count": 5,
-      "types_sample": [
-        "DrawBatch",
-        "SwooshSample",
-        "VfxRenderer",
-        "VfxVertex",
-        "WeaponGlowTier"
-      ],
-      "funcs_count": 0,
-      "funcs_sample": []
-    },
-    {
-      "path": "main.cpp",
-      "bytes": 23887,
-      "lines": 582,
-      "types_count": 1,
-      "types_sample": [
-        "CliOptions"
-      ],
-      "funcs_count": 7,
-      "funcs_sample": [
-        "find_game_dir",
-        "find_mods_dir",
-        "for",
-        "if",
-        "main",
-        "parse_cli",
-        "while"
-      ]
-    },
-    {
-      "path": "map/map_viewer.cpp",
-      "bytes": 54990,
-      "lines": 1279,
-      "types_count": 5,
-      "types_sample": [
-        "FrustumPlanes",
-        "TerrainVertex",
-        "VSIn",
-        "VSOut",
-        "alignas"
-      ],
-      "funcs_count": 24,
-      "funcs_sample": [
-        "build_outdoor_floor_index",
-        "build_smp_overlay_texture",
-        "build_terrain_chunks",
-        "build_water_chunks",
-        "for",
-        "if",
-        "init",
-        "init_shaders",
-        "load_map",
-        "load_terrain_textures",
-        "parse_spawn_from_scene_ini",
-        "register"
-      ]
-    },
-    {
-      "path": "map/map_viewer.hpp",
-      "bytes": 7236,
-      "lines": 200,
-      "types_count": 6,
-      "types_sample": [
-        "IndoorWalkTri",
-        "MapCamera",
-        "MapRenderStats",
-        "MapViewer",
-        "PlacedObject",
-        "TerrainChunk"
-      ],
-      "funcs_count": 1,
-      "funcs_sample": [
-        "if"
-      ]
-    },
-    {
-      "path": "ui/ui_renderer.cpp",
-      "bytes": 24888,
-      "lines": 599,
-      "types_count": 4,
-      "types_sample": [
-        "DrawItem",
-        "VSIn",
-        "VSOut",
-        "alignas"
-      ],
-      "funcs_count": 17,
-      "funcs_sample": [
-        "draw_solid_rect",
-        "draw_srv_circle",
-        "draw_srv_rect",
-        "draw_tex_circle_f",
-        "draw_tex_rect",
-        "flush_quads",
-        "for",
-        "get_or_load_ui_tex",
-        "get_ui_srv",
-        "if",
-        "init",
-        "load_layout_from_vfs"
-      ]
-    },
-    {
-      "path": "ui/ui_renderer.hpp",
-      "bytes": 6051,
-      "lines": 164,
-      "types_count": 7,
-      "types_sample": [
-        "DrawBatch",
-        "QuadVertex",
-        "ScreenRect",
-        "UiControlOverride",
-        "UiInteractionState",
-        "UiRenderer",
-        "UiWindowInstance"
-      ],
-      "funcs_count": 0,
-      "funcs_sample": []
-    },
-    {
-      "path": "vfs/vfs.cpp",
-      "bytes": 15720,
-      "lines": 450,
-      "types_count": 0,
-      "types_sample": [],
-      "funcs_count": 19,
-      "funcs_sample": [
-        "build_indices_and_tree",
-        "clean_slashes",
-        "extract_basename",
-        "extract_ext_lower",
-        "find_entry",
-        "for",
-        "if",
-        "load_pkg_idx",
-        "mount",
-        "normalize_path",
-        "read_cstr_fixed",
-        "read_entry"
-      ]
-    },
-    {
-      "path": "vfs/vfs.hpp",
-      "bytes": 3409,
-      "lines": 94,
-      "types_count": 5,
-      "types_sample": [
-        "EntrySource",
-        "FileEntry",
-        "TreeNode",
-        "Vfs",
-        "VfsStats"
-      ],
-      "funcs_count": 0,
-      "funcs_sample": []
-    }
-  ],
-  "total_bytes": 1631088,
-  "total_lines": 34526,
-  "types": [
-    "AccessoryCatalogEntry",
-    "ActiveBuff",
-    "ActiveDuelState",
-    "ActiveInstanceState",
-    "ActiveMountState",
-    "ActiveProjectile",
-    "ActiveQuestState",
-    "AdapterInfo",
-    "AnimPlayer",
-    "ArmorSetSpec",
-    "BossCatalogEntry",
-    "BossTelegraphZone",
-    "BranchPairDesc",
-    "CharacterProfile",
-    "ChatChannel",
-    "ChatLogEntry",
-    "CheckRow",
-    "ClassBaseStats",
-    "ClassDef",
-    "ClassInfo",
-    "ClassLevelStep",
-    "ClassPreviewPreset",
-    "ClassTopologyMeta",
-    "ClassTree",
-    "CliOptions",
-    "ClipSource",
-    "ComPtr",
-    "CompanionSpriteState",
-    "D3D11Context",
-    "DamagePopup",
-    "DrawBatch",
-    "DrawItem",
-    "DropTableItem",
-    "DuelPhase",
-    "DungeonCatalogEntry",
-    "ElfCollectTask",
-    "ElfCraftRecipe",
-    "ElfDef",
-    "ElfSkillDef",
-    "ElfTrainCourse",
-    "ElfVisualRow",
-    "EmBtn",
-    "EmbeddedAlphaCtrl",
-    "EmbeddedColorCtrl",
-    "EmbeddedFlipCtrl",
-    "EmbeddedNodeTransformCtrl",
-    "EmbeddedTexTransformCtrl",
-    "EmbeddedVisCtrl",
-    "EmoteKind",
-    "EnchantDef",
-    "EntityAnimKind",
-    "EntityModelTemplate",
-    "EntrySource",
-    "EquipVisualDef",
-    "EquippedAccessory",
-    "EquippedArmorOverlay",
-    "EquippedArmorSlot",
-    "EquippedWeaponSlot",
-    "ExprPreset",
-    "FaceEntry",
-    "FileEntry",
-    "FrustumPlanes",
-    "FullItemDef",
-    "GatewayPortal",
-    "GearStats",
-    "GpuTexture",
-    "GroundDrop",
-    "HairSwatch",
-    "HotbarSlotDef",
-    "HudRichTip",
-    "IndoorWalkTri",
-    "InventoryItem",
-    "JsonValue",
-    "KfmClipOption",
-    "Kind",
-    "LeftRow",
-    "LoadedKfFile",
-    "Lv30RewardSet",
-    "MapCamera",
-    "MapCatalogEntry",
-    "MapRenderStats",
-    "MapViewer",
-    "MeshVertex",
-    "MissionDef",
-    "MissionObjKind",
-    "MissionObjective",
-    "MonsterVisualSpec",
-    "MountCatalogEntry",
-    "NetworkLoginStatus",
-    "NifRenderSettings",
-    "NifRenderer",
-    "NifScene",
-    "NifSubmesh",
-    "NodeFlags",
-    "NpcDialogueData",
-    "NpcOpt",
-    "NpcTalkTopic",
-    "OfficialSpriteClass",
-    "OfficialSpriteClassUI",
-    "OffscreenTarget",
-    "OrbitCamera",
-    "OutboundZoneCmd",
-    "Parser",
-    "PartSlotGroup",
-    "PlacedLoot",
-    "PlacedNp",
-    "PlacedObject",
-    "PlayApp",
-    "PlayStage",
-    "PlayerStats",
-    "PreviewMode",
-    "QuadVertex",
-    "QuestState",
-    "RemotePlayerState",
-    "RibbonNode",
-    "RpgDatabase",
-    "ScreenRect",
-    "ServerDropEntry",
-    "ServerMonsterStats",
-    "ServerParams",
-    "ShopServiceOption",
-    "SkillBookEntry",
-    "SkillCategory",
-    "SkillDef",
-    "SpellEmoteDef",
-    "SpellVfxEvent",
-    "SpriteCatalogEntry",
-    "StaticZone",
-    "StoreDef",
-    "StoreItemEntry",
-    "StrCand",
-    "StrengthenTargetView",
-    "SwooshSample",
-    "TableFile",
-    "TerrainChunk",
-    "TerrainVertex",
-    "TreeNode",
-    "Type",
-    "UiControlOverride",
-    "UiInteractionState",
-    "UiRenderer",
-    "UiWindowInstance",
-    "VSIn",
-    "VSOut",
-    "Vfs",
-    "VfsStats",
-    "VfxRenderer",
-    "VfxStyle",
-    "VfxVertex",
-    "ViewerApp",
-    "WeaponCatalogEntry",
-    "WeaponGlowTier",
-    "WorldEntity",
-    "WorldSession",
-    "alignas"
-  ],
-  "opcodes_seen": [
-    "0x000e",
-    "0x00cf",
-    "0x025a",
-    "0x025e",
-    "0x0263",
-    "0x0266",
-    "0x0267",
-    "0x0269",
-    "0x026a",
-    "0x026b",
-    "0x20",
-    "0x2d",
-    "0x7c",
-    "0x80",
-    "0xff"
-  ]
+  "src": {
+    "label": "client64/src",
+    "files": [
+      {
+        "path": "anim/anim_player.cpp",
+        "bytes": 8623,
+        "lines": 263,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 11,
+        "funcs_sample": [
+          "attach_for_model",
+          "evaluate_pose",
+          "extract_stem_lower",
+          "get_or_load_kf",
+          "load_standalone_kf",
+          "reset",
+          "resolve_kfm_kf_path",
+          "select_state",
+          "set_time",
+          "step",
+          "top_folder"
+        ]
+      },
+      {
+        "path": "anim/anim_player.hpp",
+        "bytes": 2302,
+        "lines": 71,
+        "cpp_types_count": 3,
+        "cpp_types_sample": [
+          "AnimPlayer",
+          "KfmClipOption",
+          "LoadedKfFile"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "app/play_app.cpp",
+        "bytes": 544078,
+        "lines": 9674,
+        "cpp_types_count": 16,
+        "cpp_types_sample": [
+          "ArmorSetSpec",
+          "BranchPairDesc",
+          "CheckRow",
+          "ClassPreviewPreset",
+          "EmBtn",
+          "ExprPreset",
+          "HairSwatch",
+          "HotbarSlotDef",
+          "LeftRow",
+          "NpcOpt",
+          "OfficialSpriteClassUI",
+          "PlacedLoot"
+        ],
+        "funcs_count": 73,
+        "funcs_sample": [
+          "anim_kind_label",
+          "bring_hud_to_front",
+          "build_buff_tooltip_body",
+          "build_spellbook_items",
+          "draw_buff_overlay_badge",
+          "draw_button_label",
+          "draw_centered_shadow_text",
+          "draw_cooldown_wipe",
+          "draw_rarity_slot_frame",
+          "draw_shadow_text",
+          "draw_tab_label",
+          "enter_char_create_stage"
+        ]
+      },
+      {
+        "path": "app/play_app.hpp",
+        "bytes": 15317,
+        "lines": 371,
+        "cpp_types_count": 3,
+        "cpp_types_sample": [
+          "HudRichTip",
+          "PlayApp",
+          "PlayStage"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "app/viewer_app.cpp",
+        "bytes": 53067,
+        "lines": 1135,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 21,
+        "funcs_sample": [
+          "apply_skin_override",
+          "attach_weapon_preview",
+          "clear_weapon_preview",
+          "draw_browser_panel",
+          "draw_inspector_panel",
+          "draw_tree_node",
+          "draw_ui",
+          "draw_viewport_panel",
+          "handle_map_input",
+          "handle_nif_camera_input",
+          "icontains",
+          "init"
+        ]
+      },
+      {
+        "path": "app/viewer_app.hpp",
+        "bytes": 4744,
+        "lines": 136,
+        "cpp_types_count": 2,
+        "cpp_types_sample": [
+          "PreviewMode",
+          "ViewerApp"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "game/mini_json.hpp",
+        "bytes": 10744,
+        "lines": 300,
+        "cpp_types_count": 3,
+        "cpp_types_sample": [
+          "JsonValue",
+          "Parser",
+          "Type"
+        ],
+        "funcs_count": 6,
+        "funcs_sample": [
+          "Parser",
+          "append_escaped",
+          "dump",
+          "dump_into",
+          "parse",
+          "skip_ws"
+        ]
+      },
+      {
+        "path": "game/rpg_data.cpp",
+        "bytes": 113301,
+        "lines": 2583,
+        "cpp_types_count": 3,
+        "cpp_types_sample": [
+          "ClassTopologyMeta",
+          "StaticZone",
+          "TableFile"
+        ],
+        "funcs_count": 72,
+        "funcs_sample": [
+          "base_monster_exp",
+          "calc_official_monster_exp",
+          "can_evolve_to",
+          "class_id_to_table_key",
+          "class_info",
+          "class_lineage_ids",
+          "class_lineage_mask",
+          "class_skill_progression",
+          "clean_spell_description",
+          "compute_class_base_stats",
+          "eligible_evolutions",
+          "exp_for_next_level"
+        ]
+      },
+      {
+        "path": "game/rpg_data.hpp",
+        "bytes": 21873,
+        "lines": 497,
+        "cpp_types_count": 26,
+        "cpp_types_sample": [
+          "ClassBaseStats",
+          "ClassDef",
+          "ClassInfo",
+          "ClassLevelStep",
+          "ClassTree",
+          "DropTableItem",
+          "ElfCollectTask",
+          "ElfCraftRecipe",
+          "ElfDef",
+          "ElfSkillDef",
+          "ElfTrainCourse",
+          "EnchantDef"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "game/world_session.cpp",
+        "bytes": 415536,
+        "lines": 8875,
+        "cpp_types_count": 3,
+        "cpp_types_sample": [
+          "ElfVisualRow",
+          "Lv30RewardSet",
+          "OfficialSpriteClass"
+        ],
+        "funcs_count": 210,
+        "funcs_sample": [
+          "abandon_quest",
+          "accept_quest",
+          "active_boss",
+          "add_item",
+          "apply_active_character_starter_state",
+          "apply_armor_visual_slot",
+          "apply_enchant_to_entity",
+          "apply_player_appearance_to_scene",
+          "apply_player_buff",
+          "apply_player_part_slots",
+          "apply_pvp_hit_to_remote",
+          "apply_skill_damage_to_entity"
+        ]
+      },
+      {
+        "path": "game/world_session.hpp",
+        "bytes": 58231,
+        "lines": 1402,
+        "cpp_types_count": 47,
+        "cpp_types_sample": [
+          "AccessoryCatalogEntry",
+          "ActiveBuff",
+          "ActiveDuelState",
+          "ActiveInstanceState",
+          "ActiveMountState",
+          "ActiveProjectile",
+          "ActiveQuestState",
+          "BossCatalogEntry",
+          "BossTelegraphZone",
+          "CharacterProfile",
+          "ChatChannel",
+          "ChatLogEntry"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "game/world_session_net.cpp",
+        "bytes": 77324,
+        "lines": 1764,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 34,
+        "funcs_sample": [
+          "append_system_chat",
+          "apply_player_appear",
+          "apply_save_json",
+          "attempt_login",
+          "build_appearance_update_json",
+          "build_save_json",
+          "chat_channel_tag",
+          "code_from_map_id",
+          "configure_char_scene_appearance",
+          "connect_live_zone",
+          "decode_remote_anim",
+          "disconnect_all_network"
+        ]
+      },
+      {
+        "path": "gfx/com_ptr.hpp",
+        "bytes": 1065,
+        "lines": 45,
+        "cpp_types_count": 1,
+        "cpp_types_sample": [
+          "ComPtr"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfx/d3d11_context.cpp",
+        "bytes": 11122,
+        "lines": 303,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 14,
+        "funcs_sample": [
+          "bind_backbuffer",
+          "bind_backbuffer_no_clear",
+          "bind_offscreen",
+          "create_backbuffer_rtv",
+          "ensure_offscreen_target",
+          "feature_level_name",
+          "init",
+          "present",
+          "query_adapter_info",
+          "readback_texture_rgba8",
+          "resize_swapchain",
+          "save_texture_png"
+        ]
+      },
+      {
+        "path": "gfx/d3d11_context.hpp",
+        "bytes": 2620,
+        "lines": 78,
+        "cpp_types_count": 3,
+        "cpp_types_sample": [
+          "AdapterInfo",
+          "D3D11Context",
+          "OffscreenTarget"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfx/dds_texture.cpp",
+        "bytes": 6186,
+        "lines": 179,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 3,
+        "funcs_sample": [
+          "create_dds_texture",
+          "create_solid_rgba_texture",
+          "try_map_bc_dxgi"
+        ]
+      },
+      {
+        "path": "gfx/dds_texture.hpp",
+        "bytes": 848,
+        "lines": 34,
+        "cpp_types_count": 1,
+        "cpp_types_sample": [
+          "GpuTexture"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfx/nif_renderer.cpp",
+        "bytes": 95344,
+        "lines": 2160,
+        "cpp_types_count": 4,
+        "cpp_types_sample": [
+          "BonePaletteCB",
+          "MeshVertex",
+          "NodeFlags",
+          "SceneCB"
+        ],
+        "funcs_count": 54,
+        "funcs_sample": [
+          "apply_part_slot_visibility",
+          "build_retargeted_pose",
+          "choose_best_lod_child",
+          "clear_part_slot_textures",
+          "clear_texture_cache",
+          "contains_ci",
+          "count_subtree_tris",
+          "extract_stem_lower",
+          "eye_position",
+          "find_node_index",
+          "fit_bounds",
+          "get_blend_state"
+        ]
+      },
+      {
+        "path": "gfx/nif_renderer.hpp",
+        "bytes": 13717,
+        "lines": 360,
+        "cpp_types_count": 12,
+        "cpp_types_sample": [
+          "EmbeddedAlphaCtrl",
+          "EmbeddedColorCtrl",
+          "EmbeddedFlipCtrl",
+          "EmbeddedNodeTransformCtrl",
+          "EmbeddedTexTransformCtrl",
+          "EmbeddedVisCtrl",
+          "NifRenderSettings",
+          "NifRenderer",
+          "NifScene",
+          "NifSubmesh",
+          "OrbitCamera",
+          "PartSlotGroup"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfx/vfx_renderer.cpp",
+        "bytes": 34743,
+        "lines": 795,
+        "cpp_types_count": 2,
+        "cpp_types_sample": [
+          "RibbonNode",
+          "VfxCB"
+        ],
+        "funcs_count": 19,
+        "funcs_sample": [
+          "begin_frame",
+          "catmull_rom",
+          "compute_weapon_glow_tier",
+          "create_gaussian_glow_texture",
+          "create_swoosh_fallback_texture",
+          "draw_aoe_ring",
+          "draw_billboard",
+          "draw_glow_orb",
+          "draw_ground_circle",
+          "draw_ground_telegraph",
+          "draw_light_pillar",
+          "draw_spark_burst"
+        ]
+      },
+      {
+        "path": "gfx/vfx_renderer.hpp",
+        "bytes": 4122,
+        "lines": 133,
+        "cpp_types_count": 5,
+        "cpp_types_sample": [
+          "DrawBatch",
+          "SwooshSample",
+          "VfxRenderer",
+          "VfxVertex",
+          "WeaponGlowTier"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "main.cpp",
+        "bytes": 23887,
+        "lines": 582,
+        "cpp_types_count": 1,
+        "cpp_types_sample": [
+          "CliOptions"
+        ],
+        "funcs_count": 4,
+        "funcs_sample": [
+          "find_game_dir",
+          "find_mods_dir",
+          "main",
+          "parse_cli"
+        ]
+      },
+      {
+        "path": "map/map_viewer.cpp",
+        "bytes": 54990,
+        "lines": 1279,
+        "cpp_types_count": 3,
+        "cpp_types_sample": [
+          "FrustumPlanes",
+          "TerrainCB",
+          "TerrainVertex"
+        ],
+        "funcs_count": 25,
+        "funcs_sample": [
+          "build_outdoor_floor_index",
+          "build_smp_overlay_texture",
+          "build_terrain_chunks",
+          "build_water_chunks",
+          "extract_frustum",
+          "forward",
+          "init",
+          "init_shaders",
+          "is_walkable",
+          "load_map",
+          "load_terrain_textures",
+          "parse_spawn_from_scene_ini"
+        ]
+      },
+      {
+        "path": "map/map_viewer.hpp",
+        "bytes": 7236,
+        "lines": 200,
+        "cpp_types_count": 6,
+        "cpp_types_sample": [
+          "IndoorWalkTri",
+          "MapCamera",
+          "MapRenderStats",
+          "MapViewer",
+          "PlacedObject",
+          "TerrainChunk"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "ui/ui_renderer.cpp",
+        "bytes": 24888,
+        "lines": 599,
+        "cpp_types_count": 2,
+        "cpp_types_sample": [
+          "DrawItem",
+          "UiCB"
+        ],
+        "funcs_count": 16,
+        "funcs_sample": [
+          "compute_virtual_viewport",
+          "draw_solid_rect",
+          "draw_srv_circle",
+          "draw_srv_rect",
+          "draw_tex_circle_f",
+          "draw_tex_rect",
+          "flush_quads",
+          "get_or_load_ui_tex",
+          "get_rect",
+          "get_ui_srv",
+          "init",
+          "load_layout_from_vfs"
+        ]
+      },
+      {
+        "path": "ui/ui_renderer.hpp",
+        "bytes": 6051,
+        "lines": 164,
+        "cpp_types_count": 7,
+        "cpp_types_sample": [
+          "DrawBatch",
+          "QuadVertex",
+          "ScreenRect",
+          "UiControlOverride",
+          "UiInteractionState",
+          "UiRenderer",
+          "UiWindowInstance"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "vfs/vfs.cpp",
+        "bytes": 15720,
+        "lines": 450,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 17,
+        "funcs_sample": [
+          "build_indices_and_tree",
+          "clean_slashes",
+          "extract_basename",
+          "extract_ext_lower",
+          "find_entry",
+          "load_pkg_idx",
+          "mount",
+          "normalize_path",
+          "read_cstr_fixed",
+          "read_entry",
+          "read_file",
+          "read_u32_le"
+        ]
+      },
+      {
+        "path": "vfs/vfs.hpp",
+        "bytes": 3409,
+        "lines": 94,
+        "cpp_types_count": 5,
+        "cpp_types_sample": [
+          "EntrySource",
+          "FileEntry",
+          "TreeNode",
+          "Vfs",
+          "VfsStats"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      }
+    ],
+    "total_bytes": 1631088,
+    "total_lines": 34526,
+    "cpp_types": [
+      "AccessoryCatalogEntry",
+      "ActiveBuff",
+      "ActiveDuelState",
+      "ActiveInstanceState",
+      "ActiveMountState",
+      "ActiveProjectile",
+      "ActiveQuestState",
+      "AdapterInfo",
+      "AnimPlayer",
+      "ArmorSetSpec",
+      "BonePaletteCB",
+      "BossCatalogEntry",
+      "BossTelegraphZone",
+      "BranchPairDesc",
+      "CharacterProfile",
+      "ChatChannel",
+      "ChatLogEntry",
+      "CheckRow",
+      "ClassBaseStats",
+      "ClassDef",
+      "ClassInfo",
+      "ClassLevelStep",
+      "ClassPreviewPreset",
+      "ClassTopologyMeta",
+      "ClassTree",
+      "CliOptions",
+      "ClipSource",
+      "ComPtr",
+      "CompanionSpriteState",
+      "D3D11Context",
+      "DamagePopup",
+      "DrawBatch",
+      "DrawItem",
+      "DropTableItem",
+      "DuelPhase",
+      "DungeonCatalogEntry",
+      "ElfCollectTask",
+      "ElfCraftRecipe",
+      "ElfDef",
+      "ElfSkillDef",
+      "ElfTrainCourse",
+      "ElfVisualRow",
+      "EmBtn",
+      "EmbeddedAlphaCtrl",
+      "EmbeddedColorCtrl",
+      "EmbeddedFlipCtrl",
+      "EmbeddedNodeTransformCtrl",
+      "EmbeddedTexTransformCtrl",
+      "EmbeddedVisCtrl",
+      "EmoteKind",
+      "EnchantDef",
+      "EntityAnimKind",
+      "EntityModelTemplate",
+      "EntrySource",
+      "EquipVisualDef",
+      "EquippedAccessory",
+      "EquippedArmorOverlay",
+      "EquippedArmorSlot",
+      "EquippedWeaponSlot",
+      "ExprPreset",
+      "FaceEntry",
+      "FileEntry",
+      "FrustumPlanes",
+      "FullItemDef",
+      "GatewayPortal",
+      "GearStats",
+      "GpuTexture",
+      "GroundDrop",
+      "HairSwatch",
+      "HotbarSlotDef",
+      "HudRichTip",
+      "IndoorWalkTri",
+      "InventoryItem",
+      "JsonValue",
+      "KfmClipOption",
+      "Kind",
+      "LeftRow",
+      "LoadedKfFile",
+      "Lv30RewardSet",
+      "MapCamera",
+      "MapCatalogEntry",
+      "MapRenderStats",
+      "MapViewer",
+      "MeshVertex",
+      "MissionDef",
+      "MissionObjKind",
+      "MissionObjective",
+      "MonsterVisualSpec",
+      "MountCatalogEntry",
+      "NetworkLoginStatus",
+      "NifRenderSettings",
+      "NifRenderer",
+      "NifScene",
+      "NifSubmesh",
+      "NodeFlags",
+      "NpcDialogueData",
+      "NpcOpt",
+      "NpcTalkTopic",
+      "OfficialSpriteClass",
+      "OfficialSpriteClassUI",
+      "OffscreenTarget",
+      "OrbitCamera",
+      "OutboundZoneCmd",
+      "Parser",
+      "PartSlotGroup",
+      "PlacedLoot",
+      "PlacedNp",
+      "PlacedObject",
+      "PlayApp",
+      "PlayStage",
+      "PlayerStats",
+      "PreviewMode",
+      "QuadVertex",
+      "QuestState",
+      "RemotePlayerState",
+      "RibbonNode",
+      "RpgDatabase",
+      "SceneCB",
+      "ScreenRect",
+      "ServerDropEntry",
+      "ServerMonsterStats",
+      "ServerParams",
+      "ShopServiceOption",
+      "SkillBookEntry",
+      "SkillCategory",
+      "SkillDef",
+      "SpellEmoteDef",
+      "SpellVfxEvent",
+      "SpriteCatalogEntry",
+      "StaticZone",
+      "StoreDef",
+      "StoreItemEntry",
+      "StrCand",
+      "StrengthenTargetView",
+      "SwooshSample",
+      "TableFile",
+      "TerrainCB",
+      "TerrainChunk",
+      "TerrainVertex",
+      "TreeNode",
+      "Type",
+      "UiCB",
+      "UiControlOverride",
+      "UiInteractionState",
+      "UiRenderer",
+      "UiWindowInstance",
+      "Vfs",
+      "VfsStats",
+      "VfxCB",
+      "VfxRenderer",
+      "VfxStyle",
+      "VfxVertex",
+      "ViewerApp",
+      "WeaponCatalogEntry",
+      "WeaponGlowTier",
+      "WorldEntity",
+      "WorldSession"
+    ],
+    "hlsl_types": [
+      "VSIn",
+      "VSOut"
+    ],
+    "opcodes_seen_16bit": []
+  },
+  "libs": {
+    "label": "client64/libs",
+    "files": [
+      {
+        "path": "gfaudio/build/msvc-x64/CMakeFiles/3.31.6-msvc6/CompilerIdC/CMakeCCompilerId.c",
+        "bytes": 28524,
+        "lines": 904,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 1,
+        "funcs_sample": [
+          "main"
+        ]
+      },
+      {
+        "path": "gfaudio/build/msvc-x64/CMakeFiles/3.31.6-msvc6/CompilerIdCXX/CMakeCXXCompilerId.cpp",
+        "bytes": 29376,
+        "lines": 919,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 1,
+        "funcs_sample": [
+          "main"
+        ]
+      },
+      {
+        "path": "gfaudio/build/msvc-x64/CMakeFiles/ShowIncludes/foo.h",
+        "bytes": 2,
+        "lines": 1,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfaudio/build/msvc-x64/CMakeFiles/ShowIncludes/main.c",
+        "bytes": 33,
+        "lines": 2,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 1,
+        "funcs_sample": [
+          "main"
+        ]
+      },
+      {
+        "path": "gfaudio/include/gfaudio/audio_engine.hpp",
+        "bytes": 1503,
+        "lines": 50,
+        "cpp_types_count": 3,
+        "cpp_types_sample": [
+          "AudioEngine",
+          "DecodedAudio",
+          "Impl"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfaudio/src/audio_engine.cpp",
+        "bytes": 6304,
+        "lines": 192,
+        "cpp_types_count": 1,
+        "cpp_types_sample": [
+          "AudioEngine"
+        ],
+        "funcs_count": 11,
+        "funcs_sample": [
+          "AudioEngine",
+          "decode_audio_file",
+          "decode_audio_memory",
+          "decode_from_ma_decoder",
+          "init",
+          "is_initialized",
+          "play_bgm",
+          "play_sfx",
+          "set_master_volume",
+          "shutdown",
+          "stop_bgm"
+        ]
+      },
+      {
+        "path": "gfaudio/src/miniaudio_impl.c",
+        "bytes": 167,
+        "lines": 8,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfaudio/third_party/miniaudio.h",
+        "bytes": 4161918,
+        "lines": 96949,
+        "cpp_types_count": 52,
+        "cpp_types_sample": [
+          "audio_swpar",
+          "ma_IActivateAudioInterfaceAsyncOperation",
+          "ma_IAudioCaptureClient",
+          "ma_IAudioClient",
+          "ma_IAudioClient2",
+          "ma_IAudioClient3",
+          "ma_IAudioRenderClient",
+          "ma_IDirectSound",
+          "ma_IDirectSoundBuffer",
+          "ma_IDirectSoundCapture",
+          "ma_IDirectSoundCaptureBuffer",
+          "ma_IDirectSoundNotify"
+        ],
+        "funcs_count": 2914,
+        "funcs_sample": [
+          "Tonic",
+          "__attribute__",
+          "_vscprintf",
+          "device",
+          "headers",
+          "ma_AVAudioSessionPortDescription_to_device_info",
+          "ma_IAudioCaptureClient_AddRef",
+          "ma_IAudioCaptureClient_GetBuffer",
+          "ma_IAudioCaptureClient_GetNextPacketSize",
+          "ma_IAudioCaptureClient_QueryInterface",
+          "ma_IAudioCaptureClient_Release",
+          "ma_IAudioCaptureClient_ReleaseBuffer"
+        ]
+      },
+      {
+        "path": "gfaudio/third_party/stb_vorbis.c",
+        "bytes": 198004,
+        "lines": 5704,
+        "cpp_types_count": 2,
+        "cpp_types_sample": [
+          "STBVorbisError",
+          "stb_vorbis"
+        ],
+        "funcs_count": 122,
+        "funcs_sample": [
+          "add_entry",
+          "bit_reverse",
+          "capture_pattern",
+          "codebook_decode",
+          "codebook_decode_deinterleave_repeat",
+          "codebook_decode_scalar",
+          "codebook_decode_scalar_raw",
+          "codebook_decode_start",
+          "codebook_decode_step",
+          "compute_accelerated_huffman",
+          "compute_bitreverse",
+          "compute_codewords"
+        ]
+      },
+      {
+        "path": "gfaudio/tools/audiodump.cpp",
+        "bytes": 2122,
+        "lines": 70,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 2,
+        "funcs_sample": [
+          "check_file",
+          "main"
+        ]
+      },
+      {
+        "path": "gfdata/build/msvc-x64/CMakeFiles/3.31.6-msvc6/CompilerIdCXX/CMakeCXXCompilerId.cpp",
+        "bytes": 29376,
+        "lines": 919,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 1,
+        "funcs_sample": [
+          "main"
+        ]
+      },
+      {
+        "path": "gfdata/build/msvc-x64/CMakeFiles/ShowIncludes/foo.h",
+        "bytes": 2,
+        "lines": 1,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfdata/build/msvc-x64/CMakeFiles/ShowIncludes/main.c",
+        "bytes": 33,
+        "lines": 2,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 1,
+        "funcs_sample": [
+          "main"
+        ]
+      },
+      {
+        "path": "gfdata/include/gfdata/game_db.hpp",
+        "bytes": 3481,
+        "lines": 93,
+        "cpp_types_count": 5,
+        "cpp_types_sample": [
+          "GameDatabase",
+          "ItemRecord",
+          "MonsterRecord",
+          "NodeRecord",
+          "NpcRecord"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfdata/include/gfdata/pipe_table.hpp",
+        "bytes": 765,
+        "lines": 25,
+        "cpp_types_count": 1,
+        "cpp_types_sample": [
+          "PipeTable"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfdata/include/gfdata/scene_table.hpp",
+        "bytes": 3967,
+        "lines": 131,
+        "cpp_types_count": 10,
+        "cpp_types_sample": [
+          "SceneAreaLink",
+          "SceneData",
+          "SceneEnvSound",
+          "SceneEventArea",
+          "SceneEventScript",
+          "SceneGlobeData",
+          "SceneMonsterSpawn",
+          "SceneNpcSpawn",
+          "ScenePatrol",
+          "ScenePatrolWaypoint"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfdata/include/gfdata/string_table.hpp",
+        "bytes": 769,
+        "lines": 31,
+        "cpp_types_count": 2,
+        "cpp_types_sample": [
+          "StringEntry",
+          "StringTable"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfdata/src/game_db.cpp",
+        "bytes": 7545,
+        "lines": 220,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 11,
+        "funcs_sample": [
+          "find_item",
+          "find_monster",
+          "find_node",
+          "find_node_by_scene",
+          "find_npc",
+          "load_from_dir",
+          "to_f64",
+          "to_i32",
+          "to_i64",
+          "to_u32",
+          "to_upper"
+        ]
+      },
+      {
+        "path": "gfdata/src/pipe_table.cpp",
+        "bytes": 6415,
+        "lines": 173,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 7,
+        "funcs_sample": [
+          "big5_to_utf8",
+          "find_big5_pipe",
+          "is_whitespace_only",
+          "parse",
+          "parse_file",
+          "strip_leading_nl",
+          "strip_trailing_nl"
+        ]
+      },
+      {
+        "path": "gfdata/src/scene_table.cpp",
+        "bytes": 10924,
+        "lines": 262,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 10,
+        "funcs_sample": [
+          "map_model_code_paths",
+          "parse",
+          "parse_f32",
+          "parse_file",
+          "parse_i32",
+          "parse_u32",
+          "resolve_names",
+          "split_csv_big5",
+          "to_lower_ascii",
+          "trim_sv"
+        ]
+      },
+      {
+        "path": "gfdata/src/string_table.cpp",
+        "bytes": 1934,
+        "lines": 61,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 3,
+        "funcs_sample": [
+          "find",
+          "load",
+          "load_file"
+        ]
+      },
+      {
+        "path": "gfdata/tools/dbdump.cpp",
+        "bytes": 6733,
+        "lines": 148,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 1,
+        "funcs_sample": [
+          "main"
+        ]
+      },
+      {
+        "path": "gfformats/build/msvc-x64/CMakeFiles/3.31.6-msvc6/CompilerIdCXX/CMakeCXXCompilerId.cpp",
+        "bytes": 29376,
+        "lines": 919,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 1,
+        "funcs_sample": [
+          "main"
+        ]
+      },
+      {
+        "path": "gfformats/build/msvc-x64/CMakeFiles/ShowIncludes/foo.h",
+        "bytes": 2,
+        "lines": 1,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfformats/build/msvc-x64/CMakeFiles/ShowIncludes/main.c",
+        "bytes": 33,
+        "lines": 2,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 1,
+        "funcs_sample": [
+          "main"
+        ]
+      },
+      {
+        "path": "gfformats/include/gfformats/animation.hpp",
+        "bytes": 2655,
+        "lines": 70,
+        "cpp_types_count": 4,
+        "cpp_types_sample": [
+          "AnimationClip",
+          "AnimationTrack",
+          "PoseSample",
+          "SampledTransform"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfformats/include/gfformats/binary_reader.hpp",
+        "bytes": 5117,
+        "lines": 166,
+        "cpp_types_count": 1,
+        "cpp_types_sample": [
+          "BinaryReader"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfformats/include/gfformats/dds.hpp",
+        "bytes": 1582,
+        "lines": 67,
+        "cpp_types_count": 3,
+        "cpp_types_sample": [
+          "DdsFormat",
+          "DdsImage",
+          "DdsMipLevel"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfformats/include/gfformats/gltf_exporter.hpp",
+        "bytes": 1060,
+        "lines": 31,
+        "cpp_types_count": 2,
+        "cpp_types_sample": [
+          "AnimationClipSource",
+          "GltfExportOptions"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfformats/include/gfformats/kfm.hpp",
+        "bytes": 1210,
+        "lines": 49,
+        "cpp_types_count": 4,
+        "cpp_types_sample": [
+          "KfmAnimation",
+          "KfmFile",
+          "KfmIntermediateAnim",
+          "KfmTransition"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfformats/include/gfformats/map_formats.hpp",
+        "bytes": 3011,
+        "lines": 98,
+        "cpp_types_count": 9,
+        "cpp_types_sample": [
+          "AreaFile",
+          "FsmCell",
+          "FsmFile",
+          "FsmHeightMap",
+          "FsmObjectPlacement",
+          "FsmTextureEntry",
+          "FsmTextureLayer",
+          "MapGltfOptions",
+          "SmpFile"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfformats/include/gfformats/math_types.hpp",
+        "bytes": 4291,
+        "lines": 163,
+        "cpp_types_count": 12,
+        "cpp_types_sample": [
+          "Color3",
+          "Color4",
+          "Mat3",
+          "Mat4",
+          "NiBound",
+          "NiQuatTransform",
+          "NiTransform",
+          "Quat",
+          "Triangle",
+          "Vec2",
+          "Vec3",
+          "Vec4"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfformats/include/gfformats/nif_parser.hpp",
+        "bytes": 335,
+        "lines": 14,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfformats/include/gfformats/nif_types.hpp",
+        "bytes": 17611,
+        "lines": 681,
+        "cpp_types_count": 96,
+        "cpp_types_sample": [
+          "BoneData",
+          "BoneVertWeight",
+          "ControlledBlock",
+          "Key",
+          "KeyGroup",
+          "LODRange",
+          "MaterialEntry",
+          "MorphTarget",
+          "MorphWeight",
+          "NiAVObject",
+          "NiAlphaController",
+          "NiAlphaProperty"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfformats/src/animation.cpp",
+        "bytes": 20731,
+        "lines": 530,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 16,
+        "funcs_sample": [
+          "compute_world_transforms",
+          "euler_xyz_to_quat",
+          "eval_bspline_compact",
+          "extract_animation_clips",
+          "is_valid_float",
+          "is_valid_quat",
+          "is_valid_vec3",
+          "kb_tangent_in",
+          "kb_tangent_out",
+          "map_clip_time",
+          "quat_mul",
+          "quat_slerp"
+        ]
+      },
+      {
+        "path": "gfformats/src/dds.cpp",
+        "bytes": 17273,
+        "lines": 421,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 10,
+        "funcs_sample": [
+          "calc_mip_size",
+          "classify_format",
+          "decode_dxt5_alpha_block",
+          "decode_dxt_color_block",
+          "decode_rgba8",
+          "format_name",
+          "make_fourcc",
+          "parse_dds",
+          "parse_dds_file",
+          "unpack_rgb565"
+        ]
+      },
+      {
+        "path": "gfformats/src/gltf_exporter.cpp",
+        "bytes": 33012,
+        "lines": 781,
+        "cpp_types_count": 10,
+        "cpp_types_sample": [
+          "AccessorDesc",
+          "AnimChannelDesc",
+          "AnimSamplerDesc",
+          "AnimationDesc",
+          "BufferViewDesc",
+          "GltfNodeDesc",
+          "MaterialDesc",
+          "MeshDesc",
+          "PrimitiveDesc",
+          "SkinDesc"
+        ],
+        "funcs_count": 5,
+        "funcs_sample": [
+          "append_aligned",
+          "export_gltf",
+          "export_obj",
+          "json_escape",
+          "normalize_tex_uri"
+        ]
+      },
+      {
+        "path": "gfformats/src/kfm.cpp",
+        "bytes": 4600,
+        "lines": 134,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 3,
+        "funcs_sample": [
+          "parse_kfm",
+          "parse_kfm_file",
+          "parse_kfm_version_str"
+        ]
+      },
+      {
+        "path": "gfformats/src/map_formats.cpp",
+        "bytes": 27453,
+        "lines": 604,
+        "cpp_types_count": 6,
+        "cpp_types_sample": [
+          "Acc",
+          "Bv",
+          "Mat",
+          "Mesh",
+          "Node",
+          "Prim"
+        ],
+        "funcs_count": 16,
+        "funcs_sample": [
+          "cell",
+          "export_map_gltf",
+          "json_escape",
+          "parse_area",
+          "parse_area_file",
+          "parse_fsm",
+          "parse_fsm_file",
+          "parse_smp",
+          "parse_smp_file",
+          "read_file_bytes",
+          "read_fixed_cstr",
+          "sample_height"
+        ]
+      },
+      {
+        "path": "gfformats/src/nif_parser.cpp",
+        "bytes": 60330,
+        "lines": 1590,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 31,
+        "funcs_sample": [
+          "get_triangles",
+          "parse_block",
+          "parse_nif",
+          "parse_nif_file",
+          "read_av_object",
+          "read_bspline_interp",
+          "read_color3",
+          "read_color4",
+          "read_dynamic_effect",
+          "read_extra_data",
+          "read_geometry",
+          "read_geometry_data"
+        ]
+      },
+      {
+        "path": "gfformats/tools/mapdump.cpp",
+        "bytes": 6342,
+        "lines": 163,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 6,
+        "funcs_sample": [
+          "cmd_batch",
+          "cmd_dump_area",
+          "cmd_dump_fsm",
+          "cmd_dump_smp",
+          "main",
+          "print_usage"
+        ]
+      },
+      {
+        "path": "gfformats/tools/nifdump.cpp",
+        "bytes": 14495,
+        "lines": 366,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 9,
+        "funcs_sample": [
+          "cmd_batch",
+          "cmd_dds_info",
+          "cmd_dump_kfm",
+          "cmd_dump_nif",
+          "cmd_validate_anim",
+          "dump_node_tree",
+          "main",
+          "print_indent",
+          "print_usage"
+        ]
+      },
+      {
+        "path": "gfnet/build/msvc-x64/CMakeFiles/3.31.6-msvc6/CompilerIdCXX/CMakeCXXCompilerId.cpp",
+        "bytes": 29376,
+        "lines": 919,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 1,
+        "funcs_sample": [
+          "main"
+        ]
+      },
+      {
+        "path": "gfnet/build/msvc-x64/CMakeFiles/ShowIncludes/foo.h",
+        "bytes": 2,
+        "lines": 1,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfnet/build/msvc-x64/CMakeFiles/ShowIncludes/main.c",
+        "bytes": 33,
+        "lines": 2,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 1,
+        "funcs_sample": [
+          "main"
+        ]
+      },
+      {
+        "path": "gfnet/include/gfnet/bin_stream.hpp",
+        "bytes": 4058,
+        "lines": 133,
+        "cpp_types_count": 2,
+        "cpp_types_sample": [
+          "BinReader",
+          "BinWriter"
+        ],
+        "funcs_count": 2,
+        "funcs_sample": [
+          "BinReader",
+          "clear"
+        ]
+      },
+      {
+        "path": "gfnet/include/gfnet/channel_connection.hpp",
+        "bytes": 1638,
+        "lines": 48,
+        "cpp_types_count": 1,
+        "cpp_types_sample": [
+          "ChannelConnection"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfnet/include/gfnet/crypto.hpp",
+        "bytes": 2165,
+        "lines": 61,
+        "cpp_types_count": 3,
+        "cpp_types_sample": [
+          "Rc4Cipher",
+          "RsaHandshakeClient",
+          "RsaPublicKey"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfnet/include/gfnet/login_client.hpp",
+        "bytes": 3225,
+        "lines": 97,
+        "cpp_types_count": 4,
+        "cpp_types_sample": [
+          "LoginClient",
+          "LoginOpcode",
+          "LoginState",
+          "WorldEntry"
+        ],
+        "funcs_count": 1,
+        "funcs_sample": [
+          "dummy_err"
+        ]
+      },
+      {
+        "path": "gfnet/include/gfnet/packet_framer.hpp",
+        "bytes": 954,
+        "lines": 38,
+        "cpp_types_count": 2,
+        "cpp_types_sample": [
+          "Packet",
+          "PacketFramer"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfnet/include/gfnet/world_zone_client.hpp",
+        "bytes": 15353,
+        "lines": 377,
+        "cpp_types_count": 19,
+        "cpp_types_sample": [
+          "WorldCharacterInfo",
+          "WorldClient",
+          "WorldOpcodeMap",
+          "ZoneChatMessage",
+          "ZoneClient",
+          "ZoneCombatResult",
+          "ZoneDuelRequest",
+          "ZoneDuelState",
+          "ZoneEntitySpawn",
+          "ZoneHandoffInfo",
+          "ZoneInstanceInfo",
+          "ZoneMonsterHp"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfnet/src/channel_connection.cpp",
+        "bytes": 7002,
+        "lines": 234,
+        "cpp_types_count": 1,
+        "cpp_types_sample": [
+          "WsaGuard"
+        ],
+        "funcs_count": 9,
+        "funcs_sample": [
+          "close",
+          "close_sock",
+          "connect_and_handshake",
+          "ensure_net_init",
+          "has_readable_data",
+          "poll_packets",
+          "send_all",
+          "send_packet",
+          "wait_readable"
+        ]
+      },
+      {
+        "path": "gfnet/src/crypto.cpp",
+        "bytes": 12162,
+        "lines": 352,
+        "cpp_types_count": 1,
+        "cpp_types_sample": [
+          "BigUint"
+        ],
+        "funcs_count": 7,
+        "funcs_sample": [
+          "apply",
+          "encrypt_rc4_key_pkcs1_v15",
+          "generate_random_bytes",
+          "init",
+          "md5_hex",
+          "mod_pow_be",
+          "parse_server_greeting"
+        ]
+      },
+      {
+        "path": "gfnet/src/login_client.cpp",
+        "bytes": 5797,
+        "lines": 166,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 7,
+        "funcs_sample": [
+          "connect",
+          "disconnect",
+          "handle_packet",
+          "poll",
+          "send_account_login",
+          "send_hello",
+          "send_select_world"
+        ]
+      },
+      {
+        "path": "gfnet/src/packet_framer.cpp",
+        "bytes": 2519,
+        "lines": 66,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 2,
+        "funcs_sample": [
+          "encode_packet",
+          "feed_bytes"
+        ]
+      },
+      {
+        "path": "gfnet/src/world_zone_client.cpp",
+        "bytes": 23464,
+        "lines": 627,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 25,
+        "funcs_sample": [
+          "connect",
+          "disconnect",
+          "handle_packet",
+          "poll",
+          "send_attack",
+          "send_chat",
+          "send_create_character",
+          "send_delete_character",
+          "send_duel_request",
+          "send_duel_response",
+          "send_enter_zone",
+          "send_enter_zone_token"
+        ]
+      },
+      {
+        "path": "gfnet/tools/gfnet_probe.cpp",
+        "bytes": 26018,
+        "lines": 582,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 3,
+        "funcs_sample": [
+          "main",
+          "run_loopback_login_test",
+          "run_unit_tests"
+        ]
+      },
+      {
+        "path": "gfui/build/msvc-x64/CMakeFiles/3.31.6-msvc6/CompilerIdCXX/CMakeCXXCompilerId.cpp",
+        "bytes": 29376,
+        "lines": 919,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 1,
+        "funcs_sample": [
+          "main"
+        ]
+      },
+      {
+        "path": "gfui/build/msvc-x64/CMakeFiles/ShowIncludes/foo.h",
+        "bytes": 2,
+        "lines": 1,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfui/build/msvc-x64/CMakeFiles/ShowIncludes/main.c",
+        "bytes": 33,
+        "lines": 2,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 1,
+        "funcs_sample": [
+          "main"
+        ]
+      },
+      {
+        "path": "gfui/include/gfui/font_config.hpp",
+        "bytes": 564,
+        "lines": 26,
+        "cpp_types_count": 2,
+        "cpp_types_sample": [
+          "FontOptions",
+          "FontSpec"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfui/include/gfui/ui_parser.hpp",
+        "bytes": 327,
+        "lines": 14,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfui/include/gfui/ui_renderer.hpp",
+        "bytes": 1078,
+        "lines": 31,
+        "cpp_types_count": 1,
+        "cpp_types_sample": [
+          "UiRenderOptions"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfui/include/gfui/ui_types.hpp",
+        "bytes": 3353,
+        "lines": 117,
+        "cpp_types_count": 5,
+        "cpp_types_sample": [
+          "CtrlType",
+          "UiControl",
+          "UiLayout",
+          "UiOffset",
+          "UiRect"
+        ],
+        "funcs_count": 0,
+        "funcs_sample": []
+      },
+      {
+        "path": "gfui/src/font_config.cpp",
+        "bytes": 3143,
+        "lines": 78,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 4,
+        "funcs_sample": [
+          "parse_font_ini",
+          "parse_font_ini_file",
+          "parse_i32",
+          "trim_sv"
+        ]
+      },
+      {
+        "path": "gfui/src/ui_parser.cpp",
+        "bytes": 14299,
+        "lines": 359,
+        "cpp_types_count": 2,
+        "cpp_types_sample": [
+          "XmlAttr",
+          "XmlToken"
+        ],
+        "funcs_count": 9,
+        "funcs_sample": [
+          "ctrl_type_name",
+          "decode_ctrl_type",
+          "find_by_id",
+          "parse_ui_xml",
+          "parse_ui_xml_file",
+          "to_i32",
+          "to_u32",
+          "tokenize_xml",
+          "unescape_xml"
+        ]
+      },
+      {
+        "path": "gfui/src/ui_renderer.cpp",
+        "bytes": 11951,
+        "lines": 307,
+        "cpp_types_count": 2,
+        "cpp_types_sample": [
+          "DecodedTex",
+          "DrawItem"
+        ],
+        "funcs_count": 11,
+        "funcs_sample": [
+          "adler32_calc",
+          "blend_pixel",
+          "crc32_update",
+          "draw_rect_outline",
+          "load_tex_cached",
+          "render_ui_to_png",
+          "render_ui_to_rgba",
+          "to_lower",
+          "write_be32",
+          "write_png_chunk",
+          "write_png_rgba"
+        ]
+      },
+      {
+        "path": "gfui/tools/uidump.cpp",
+        "bytes": 4776,
+        "lines": 131,
+        "cpp_types_count": 0,
+        "cpp_types_sample": [],
+        "funcs_count": 4,
+        "funcs_sample": [
+          "cmd_batch",
+          "main",
+          "print_tree",
+          "print_usage"
+        ]
+      }
+    ],
+    "total_bytes": 4953084,
+    "total_lines": 119403,
+    "cpp_types": [
+      "Acc",
+      "AccessorDesc",
+      "AnimChannelDesc",
+      "AnimSamplerDesc",
+      "AnimationClip",
+      "AnimationClipSource",
+      "AnimationDesc",
+      "AnimationTrack",
+      "AreaFile",
+      "AudioEngine",
+      "BigUint",
+      "BinReader",
+      "BinWriter",
+      "BinaryReader",
+      "BoneData",
+      "BoneVertWeight",
+      "BufferViewDesc",
+      "Bv",
+      "ChannelConnection",
+      "Color3",
+      "Color4",
+      "ControlledBlock",
+      "CtrlType",
+      "DdsFormat",
+      "DdsImage",
+      "DdsMipLevel",
+      "DecodedAudio",
+      "DecodedTex",
+      "DrawItem",
+      "FontOptions",
+      "FontSpec",
+      "FsmCell",
+      "FsmFile",
+      "FsmHeightMap",
+      "FsmObjectPlacement",
+      "FsmTextureEntry",
+      "FsmTextureLayer",
+      "GameDatabase",
+      "GltfExportOptions",
+      "GltfNodeDesc",
+      "Impl",
+      "ItemRecord",
+      "Key",
+      "KeyGroup",
+      "KfmAnimation",
+      "KfmFile",
+      "KfmIntermediateAnim",
+      "KfmTransition",
+      "LODRange",
+      "LoginClient",
+      "LoginOpcode",
+      "LoginState",
+      "MapGltfOptions",
+      "Mat",
+      "Mat3",
+      "Mat4",
+      "MaterialDesc",
+      "MaterialEntry",
+      "Mesh",
+      "MeshDesc",
+      "MonsterRecord",
+      "MorphTarget",
+      "MorphWeight",
+      "NiAVObject",
+      "NiAlphaController",
+      "NiAlphaProperty",
+      "NiAmbientLight",
+      "NiBSplineBasisData",
+      "NiBSplineCompFloatInterpolator",
+      "NiBSplineCompPoint3Interpolator",
+      "NiBSplineCompTransformInterpolator",
+      "NiBSplineData",
+      "NiBSplineInterpolator",
+      "NiBillboardNode",
+      "NiBoolData",
+      "NiBoolInterpolator",
+      "NiBooleanExtraData",
+      "NiBound",
+      "NiCamera",
+      "NiColorData",
+      "NiColorExtraData",
+      "NiControllerSequence",
+      "NiDirectionalLight",
+      "NiDitherProperty",
+      "NiDynamicEffect",
+      "NiExtraData",
+      "NiFlipController",
+      "NiFloatData",
+      "NiFloatExtraData",
+      "NiFloatInterpolator",
+      "NiGeomMorpherController",
+      "NiGeometry",
+      "NiGeometryData",
+      "NiIntegerExtraData",
+      "NiIntegersExtraData",
+      "NiInterpolator",
+      "NiLODNode",
+      "NiLight",
+      "NiMaterialColorController",
+      "NiMaterialProperty",
+      "NiMeshParticleSystem",
+      "NiMorphData",
+      "NiMultiTargetTransformController",
+      "NiNode",
+      "NiObject",
+      "NiObjectNET",
+      "NiPSysData",
+      "NiPSysModifier",
+      "NiPSysModifierCtlr",
+      "NiParticleSystem",
+      "NiPathInterpolator",
+      "NiPoint3Interpolator",
+      "NiPortal",
+      "NiPosData",
+      "NiProperty",
+      "NiQuatTransform",
+      "NiRangeLODData",
+      "NiRoom",
+      "NiRoomGroup",
+      "NiShadeProperty",
+      "NiSkinData",
+      "NiSkinInstance",
+      "NiSkinPartition",
+      "NiSortAdjustNode",
+      "NiSourceTexture",
+      "NiSpecularProperty",
+      "NiStencilProperty",
+      "NiStringExtraData",
+      "NiStringPalette",
+      "NiTextKeyExtraData",
+      "NiTextureTransformController",
+      "NiTexturingProperty",
+      "NiTimeController",
+      "NiTransform",
+      "NiTransformController",
+      "NiTransformData",
+      "NiTransformInterpolator",
+      "NiTriShape",
+      "NiTriShapeData",
+      "NiTriStrips",
+      "NiTriStripsData",
+      "NiUnknownBlock",
+      "NiVertexColorProperty",
+      "NiVisController",
+      "NiZBufferProperty",
+      "NifFile",
+      "NifHeader",
+      "NifVersion",
+      "Node",
+      "NodeRecord",
+      "NpcRecord",
+      "Packet",
+      "PacketFramer",
+      "PipeTable",
+      "PoseSample",
+      "Prim",
+      "PrimitiveDesc",
+      "Quat",
+      "QuatKey",
+      "Rc4Cipher",
+      "RsaHandshakeClient",
+      "RsaPublicKey",
+      "STBVorbisError",
+      "SampledTransform",
+      "SceneAreaLink",
+      "SceneData",
+      "SceneEnvSound",
+      "SceneEventArea",
+      "SceneEventScript",
+      "SceneGlobeData",
+      "SceneMonsterSpawn",
+      "SceneNpcSpawn",
+      "ScenePatrol",
+      "ScenePatrolWaypoint",
+      "ShaderTexDesc",
+      "SkinDesc",
+      "SkinPartitionData",
+      "SmpFile",
+      "StringEntry",
+      "StringTable",
+      "TexDesc",
+      "TextKey",
+      "Triangle",
+      "UiControl",
+      "UiLayout",
+      "UiOffset",
+      "UiRect",
+      "UiRenderOptions",
+      "Vec2",
+      "Vec3",
+      "Vec4",
+      "WorldCharacterInfo",
+      "WorldClient",
+      "WorldEntry",
+      "WorldOpcodeMap",
+      "WsaGuard",
+      "XmlAttr",
+      "XmlToken",
+      "ZoneChatMessage",
+      "ZoneClient",
+      "ZoneCombatResult",
+      "ZoneDuelRequest",
+      "ZoneDuelState",
+      "ZoneEntitySpawn",
+      "ZoneHandoffInfo",
+      "ZoneInstanceInfo",
+      "ZoneMonsterHp",
+      "ZoneMoveEvent",
+      "ZoneOpcodeMap",
+      "ZonePkState",
+      "ZonePlayerAppear",
+      "ZonePong",
+      "ZonePvpDamage",
+      "ZoneSkillCast",
+      "audio_swpar",
+      "ma_IActivateAudioInterfaceAsyncOperation",
+      "ma_IAudioCaptureClient",
+      "ma_IAudioClient",
+      "ma_IAudioClient2",
+      "ma_IAudioClient3",
+      "ma_IAudioRenderClient",
+      "ma_IDirectSound",
+      "ma_IDirectSoundBuffer",
+      "ma_IDirectSoundCapture",
+      "ma_IDirectSoundCaptureBuffer",
+      "ma_IDirectSoundNotify",
+      "ma_IMMDevice",
+      "ma_IMMDeviceCollection",
+      "ma_IMMDeviceEnumerator",
+      "ma_IPropertyStore",
+      "ma_IUnknown",
+      "ma_backend_callbacks",
+      "ma_completion_handler_uwp",
+      "ma_context",
+      "ma_context_config",
+      "ma_decoder",
+      "ma_device",
+      "ma_device_config",
+      "ma_encoder",
+      "ma_engine",
+      "ma_job",
+      "ma_node_base",
+      "ma_node_graph",
+      "ma_node_input_bus",
+      "ma_node_output_bus",
+      "ma_paged_audio_buffer_page",
+      "ma_resampler_config",
+      "ma_resource_manager",
+      "ma_resource_manager_data_buffer",
+      "ma_resource_manager_data_buffer_node",
+      "ma_resource_manager_data_source",
+      "ma_resource_manager_data_stream",
+      "ma_sio_cap",
+      "ma_sio_conf",
+      "ma_sio_enc",
+      "ma_sio_hdl",
+      "ma_sio_par",
+      "ma_sound",
+      "ma_sound_inlined",
+      "my_data_source",
+      "pollfd",
+      "sched_param",
+      "stat",
+      "stb_vorbis",
+      "tagWAVEHDR",
+      "timespec",
+      "timeval"
+    ],
+    "hlsl_types": [],
+    "opcodes_seen_16bit": [
+      "0x0000",
+      "0x0001",
+      "0x0002",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0007",
+      "0x0008",
+      "0x0009",
+      "0x000e",
+      "0x001a",
+      "0x001e",
+      "0x002a",
+      "0x002b",
+      "0x002c",
+      "0x0046",
+      "0x004f",
+      "0x0050",
+      "0x0053",
+      "0x00cf",
+      "0x00ff",
+      "0x011b",
+      "0x01e4",
+      "0x01ed",
+      "0x0259",
+      "0x025a",
+      "0x025b",
+      "0x025c",
+      "0x025d",
+      "0x025e",
+      "0x025f",
+      "0x0260",
+      "0x0261",
+      "0x0262",
+      "0x0263",
+      "0x0264",
+      "0x0265",
+      "0x0266",
+      "0x0267",
+      "0x0268",
+      "0x0269",
+      "0x026a",
+      "0x026b",
+      "0x1234",
+      "0x5100",
+      "0xffff"
+    ]
+  }
 }

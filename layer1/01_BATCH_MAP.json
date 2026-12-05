@@ -30,10 +30,13 @@
     "max_addr": "0x00403440",
     "total_code_bytes": 6444,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 39,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVbad_alloc@std@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -58,10 +61,14 @@
     "max_addr": "0x00403b30",
     "total_code_bytes": 1130,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 22,
+      "game_or_engine": 18
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVMallocExtension@@",
+      ".?AVTCMallocImplementation@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -82,11 +89,15 @@
     "max_addr": "0x00404770",
     "total_code_bytes": 2711,
     "categories": {
-      "game_or_engine": 38,
+      "game_or_engine": 35,
+      "rtti_vtable_method": 3,
       "named_symbol": 2
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVMallocExtension@@",
+      ".?AVSysAllocator@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -167,10 +178,13 @@
     "max_addr": "0x00408c80",
     "total_code_bytes": 4780,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 26,
+      "rtti_vtable_method": 14
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVTCMallocImplementation@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -195,10 +209,17 @@
     "max_addr": "0x0040a770",
     "total_code_bytes": 6258,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 37,
+      "rtti_vtable_method": 3
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVTCMallocImplementation@@",
+      ".?AVfailure@ios_base@std@@",
+      ".?AVlength_error@std@@",
+      ".?AVlogic_error@std@@",
+      ".?AVout_of_range@std@@"
+    ],
     "opcode_count": 5,
     "opcode_sample": [
       "ZONE:0x0008(C2S).ctor",
@@ -229,11 +250,14 @@
     "max_addr": "0x0040b910",
     "total_code_bytes": 4160,
     "categories": {
-      "game_or_engine": 39,
-      "named_symbol": 1
+      "game_or_engine": 37,
+      "named_symbol": 1,
+      "rtti_vtable_method": 2
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVVirtualSysAllocator@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -484,10 +508,17 @@
     "max_addr": "0x0041c040",
     "total_code_bytes": 4395,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 39,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 449,
+    "rtti_sample": [
+      ".?AVCAchievementMonsterInfoWnd@@",
+      ".?AVCAchievementWnd@@",
+      ".?AVCActivitiesWnd@@",
+      ".?AVCAddCharNumWnd@@",
+      ".?AVCAddDlg@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -534,10 +565,17 @@
     "max_addr": "0x0041fe10",
     "total_code_bytes": 5579,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 39,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AVCCaptchaReturnEvent@@",
+      ".?AVCCountdownMsgEvent@@",
+      ".?AVCElfGamesWndCloseEvent@@",
+      ".?AVCRaceTeamInviteEvent@@",
+      ".?AVCRainbowRoadDlgEvent@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -1003,11 +1041,14 @@
     "max_addr": "0x0043c450",
     "total_code_bytes": 7527,
     "categories": {
-      "game_or_engine": 39,
-      "named_symbol": 1
+      "game_or_engine": 38,
+      "named_symbol": 1,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -1111,10 +1152,17 @@
     "max_addr": "0x0044f6b0",
     "total_code_bytes": 14036,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 39,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 407,
+    "rtti_sample": [
+      ".?AUSCreateParam@CSceneEffect@@",
+      ".?AVCAchievementMonsterInfoWnd@@",
+      ".?AVCAchievementWnd@@",
+      ".?AVCActivitiesWnd@@",
+      ".?AVCAddCharNumWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -1184,10 +1232,16 @@
     "max_addr": "0x004575a0",
     "total_code_bytes": 3812,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 39,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AV?$NiTPointerList@PAUSChannelText@CChannelWnd@@@@",
+      ".?AV?$NiTPointerList@PAUSTreasureInfo@@@@",
+      ".?AV?$NiTPointerListBase@V?$NiTPointerAllocator@I@@PAUSChannelText@CChannelWnd@@@@",
+      ".?AV?$NiTPointerListBase@V?$NiTPointerAllocator@I@@PAUSTreasureInfo@@@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -1236,10 +1290,17 @@
     "max_addr": "0x0045ac90",
     "total_code_bytes": 3922,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 31,
+      "rtti_vtable_method": 9
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 14,
+    "rtti_sample": [
+      ".?AUSBeastsTowerMember@CBeastsTowerRegisterWnd@@",
+      ".?AUSFamilyMember@CFamilyWnd@@",
+      ".?AUSFindMember@CSearchTeamWnd@@",
+      ".?AUSFindMember@CSearchWnd@@",
+      ".?AUSFriendMember@CFriendsWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -1261,10 +1322,16 @@
     "max_addr": "0x0045c070",
     "total_code_bytes": 4616,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 38,
+      "rtti_vtable_method": 2
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCBotSlotWnd@@",
+      ".?AVNiAlphaProperty@@",
+      ".?AVNiVertexColorProperty@@",
+      ".?AVNiZBufferProperty@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -1396,10 +1463,15 @@
     "max_addr": "0x00464790",
     "total_code_bytes": 4477,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 39,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVNiAlphaProperty@@",
+      ".?AVNiVertexColorProperty@@",
+      ".?AVNiZBufferProperty@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -1546,10 +1618,16 @@
     "max_addr": "0x0046d0a0",
     "total_code_bytes": 3191,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 37,
+      "rtti_vtable_method": 3
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCDX9RendererHC@@",
+      ".?AVNiAlphaProperty@@",
+      ".?AVNiVertexColorProperty@@",
+      ".?AVNiZBufferProperty@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -1571,10 +1649,13 @@
     "max_addr": "0x0046e190",
     "total_code_bytes": 4151,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 38,
+      "rtti_vtable_method": 2
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCDX9RendererHC@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -1649,10 +1730,13 @@
     "max_addr": "0x004734d0",
     "total_code_bytes": 7055,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 35,
+      "rtti_vtable_method": 5
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVNiZBufferProperty@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -1677,11 +1761,16 @@
     "max_addr": "0x00474440",
     "total_code_bytes": 3294,
     "categories": {
-      "game_or_engine": 39,
+      "game_or_engine": 30,
+      "rtti_vtable_method": 9,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVNiAlphaProperty@@",
+      ".?AVNiVertexColorProperty@@",
+      ".?AVNiZBufferProperty@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -1978,10 +2067,13 @@
     "max_addr": "0x00487080",
     "total_code_bytes": 6302,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 33,
+      "rtti_vtable_method": 7
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVNiAlphaProperty@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -2146,10 +2238,17 @@
     "max_addr": "0x004b81e0",
     "total_code_bytes": 32497,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 39,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 264,
+    "rtti_sample": [
+      ".?AVCAchievementMonsterInfoWnd@@",
+      ".?AVCAchievementWnd@@",
+      ".?AVCActivitiesWnd@@",
+      ".?AVCAddressBookWnd@@",
+      ".?AVCArenaScoreWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -2227,10 +2326,13 @@
     "max_addr": "0x004bbdf0",
     "total_code_bytes": 2032,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 39,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCDX9RendererHC@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -2824,11 +2926,18 @@
     "total_code_bytes": 3265,
     "categories": {
       "named_symbol": 17,
-      "game_or_engine": 10,
-      "crt_stl": 13
+      "game_or_engine": 8,
+      "crt_stl": 13,
+      "rtti_vtable_method": 2
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AV__non_rtti_object@std@@",
+      ".?AVbad_alloc@std@@",
+      ".?AVbad_cast@std@@",
+      ".?AVbad_exception@std@@",
+      ".?AVbad_typeid@std@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -2849,19 +2958,21 @@
     "max_addr": "0x004ddc2d",
     "total_code_bytes": 3414,
     "categories": {
-      "game_or_engine": 22,
+      "rtti_vtable_method": 3,
       "named_symbol": 9,
-      "crt_stl": 9
+      "crt_stl": 9,
+      "game_or_engine": 19
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
-    "opcode_count": 4,
-    "opcode_sample": [
-      "WORLD:0x001e(C2S).t_deser",
-      "WORLD:0x001e(C2S).t_exec",
-      "ZONE:0x003f(C2S).t_deser",
-      "ZONE:0x003f(C2S).t_exec"
+    "rtti_count": 26,
+    "rtti_sample": [
+      ".?AUINetCommand@lapis@@",
+      ".?AUIUIBridge@@",
+      ".?AV?$CNetCommand@VCNC_CW_ServerCharPassword@lapis@@@lapis@@",
+      ".?AV?$CNetCommand@VCNC_CW_ServerFortuneBagItemQuery@lapis@@@lapis@@",
+      ".?AV?$CNetCommand@VCNC_CZ_ZoneServerFamilyFarmOp@lapis@@@lapis@@"
     ],
+    "opcode_count": 0,
+    "opcode_sample": [],
     "top_funcs": [
       "FUN_004dd294(16B,14898xr)",
       "__purecall(42B,2035xr)",
@@ -2932,10 +3043,13 @@
     "categories": {
       "crt_stl": 19,
       "named_symbol": 8,
-      "crt_range_candidate": 13
+      "crt_range_candidate": 12,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVbad_exception@std@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -3208,10 +3322,13 @@
     "categories": {
       "crt_stl": 14,
       "named_symbol": 2,
-      "crt_range_candidate": 24
+      "crt_range_candidate": 23,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVout_of_range@std@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -3236,11 +3353,14 @@
     "max_addr": "0x004fba20",
     "total_code_bytes": 6808,
     "categories": {
-      "crt_range_candidate": 38,
-      "named_symbol": 2
+      "crt_range_candidate": 37,
+      "named_symbol": 2,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVNiActionData@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -3265,11 +3385,15 @@
     "max_addr": "0x004fd5d0",
     "total_code_bytes": 7158,
     "categories": {
-      "crt_range_candidate": 39,
-      "named_symbol": 1
+      "crt_range_candidate": 38,
+      "named_symbol": 1,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AV?$NiTArray@V?$NiPointer@VNiScreenElements@@@@V?$NiTNewInterface@V?$NiPointer@VNiScreenElements@@@@@@@@",
+      ".?AV?$NiTObjectArray@V?$NiPointer@VNiScreenElements@@@@@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -3590,10 +3714,13 @@
     "max_addr": "0x00542280",
     "total_code_bytes": 5106,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 34,
+      "rtti_vtable_method": 6
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCDX9RendererHC@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -3616,10 +3743,13 @@
     "max_addr": "0x00544a80",
     "total_code_bytes": 8099,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 32,
+      "rtti_vtable_method": 8
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCDX9RendererHC@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -3644,10 +3774,13 @@
     "max_addr": "0x00547100",
     "total_code_bytes": 9982,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 10,
+      "game_or_engine": 30
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCDX9RendererHC@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -3670,10 +3803,13 @@
     "max_addr": "0x0054bcd0",
     "total_code_bytes": 18763,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 29,
+      "rtti_vtable_method": 11
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCDX9RendererHC@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -3698,10 +3834,13 @@
     "max_addr": "0x0054d8e0",
     "total_code_bytes": 6778,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 7,
+      "game_or_engine": 33
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCDX9RendererHC@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -4004,11 +4143,17 @@
     "max_addr": "0x00566670",
     "total_code_bytes": 7804,
     "categories": {
-      "game_or_engine": 39,
+      "rtti_vtable_method": 1,
+      "game_or_engine": 38,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AV?$NiTPointerList@PAUSChannelText@CChannelWnd@@@@",
+      ".?AV?$NiTPointerList@PAUSTreasureInfo@@@@",
+      ".?AV?$NiTPointerListBase@V?$NiTPointerAllocator@I@@PAUSChannelText@CChannelWnd@@@@",
+      ".?AV?$NiTPointerListBase@V?$NiTPointerAllocator@I@@PAUSTreasureInfo@@@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -4209,10 +4354,13 @@
     "max_addr": "0x00578d10",
     "total_code_bytes": 10801,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 39,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AV?$NiTFixedStringMap@V?$NiPointer@VNiTexturingProperty@@@@@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -4841,11 +4989,18 @@
     "max_addr": "0x005e3210",
     "total_code_bytes": 3275,
     "categories": {
-      "game_or_engine": 35,
-      "named_symbol": 5
+      "game_or_engine": 26,
+      "named_symbol": 5,
+      "rtti_vtable_method": 9
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 9,
+    "rtti_sample": [
+      ".?AV?$List@K@@",
+      ".?AV?$List@PAUIllegalPluginAddrInfo@@@@",
+      ".?AV?$List@PAUdefNode@?$TinyMap@PAX@@@@",
+      ".?AV?$List@PAVdefTable@?$TinyMap@PAX@@@@",
+      ".?AV?$List@PAVdefTable@?$TinyVMap@PAX@@@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -4867,11 +5022,16 @@
     "max_addr": "0x005e4a40",
     "total_code_bytes": 5561,
     "categories": {
-      "game_or_engine": 26,
-      "named_symbol": 14
+      "game_or_engine": 23,
+      "named_symbol": 14,
+      "rtti_vtable_method": 3
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AV?$List@PAVPkgFileInfo@@@@",
+      ".?AV?$List@PAVdefTable@?$TinyMap@VTinystr@@@@@@",
+      ".?AVCThread@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -4896,11 +5056,18 @@
     "max_addr": "0x005e60f0",
     "total_code_bytes": 5513,
     "categories": {
-      "game_or_engine": 32,
+      "rtti_vtable_method": 8,
+      "game_or_engine": 24,
       "named_symbol": 8
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 8,
+    "rtti_sample": [
+      ".?AV?$List@PAUPkgPtrTmp@PackCtrl@@@@",
+      ".?AV?$List@PAUdefNode@?$TinyMap@PAVPkgFileInfo@@@@@@",
+      ".?AV?$List@PAVPkgSplitInfo@@@@",
+      ".?AV?$List@PAVdefTable@?$TinyMap@PAD@@@@",
+      ".?AV?$List@PAVdefTable@?$TinyMap@PAVPkgFileInfo@@@@@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -4925,11 +5092,17 @@
     "max_addr": "0x005e7ab0",
     "total_code_bytes": 6310,
     "categories": {
-      "game_or_engine": 36,
+      "rtti_vtable_method": 4,
+      "game_or_engine": 32,
       "named_symbol": 4
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AV?$List@PAX@@",
+      ".?AVCCrc32@@",
+      ".?AVPackCtrl@@",
+      ".?AVdefTable@?$TinyMap@PAVPkgFileInfo@@@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -4954,11 +5127,18 @@
     "max_addr": "0x005e9050",
     "total_code_bytes": 5062,
     "categories": {
-      "game_or_engine": 32,
-      "named_symbol": 8
+      "game_or_engine": 25,
+      "named_symbol": 8,
+      "rtti_vtable_method": 7
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AV?$List@PAUSFileInfo@@@@",
+      ".?AV?$List@PAUSdirLayer@@@@",
+      ".?AV?$List@PAUdefNode@?$TinyMap@PAUSFileInfo@@@@@@",
+      ".?AV?$List@PAUdefNode@?$TinyMap@PAUSdirLayer@@@@@@",
+      ".?AV?$List@PAUdefNode@?$TinyMap@VTinystr@@@@@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -4984,10 +5164,17 @@
     "total_code_bytes": 7807,
     "categories": {
       "named_symbol": 5,
-      "game_or_engine": 35
+      "game_or_engine": 30,
+      "rtti_vtable_method": 5
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AV?$TinyMap@PAUSFileInfo@@@@",
+      ".?AV?$TinyMap@PAUSdirLayer@@@@",
+      ".?AVdefTable@?$TinyMap@PAUSFileInfo@@@@",
+      ".?AVdefTable@?$TinyMap@PAUSdirLayer@@@@",
+      ".?AVdefTable@?$TinyMap@VTinystr@@@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -5009,11 +5196,14 @@
     "max_addr": "0x005ec9b0",
     "total_code_bytes": 5981,
     "categories": {
-      "game_or_engine": 36,
+      "rtti_vtable_method": 1,
+      "game_or_engine": 35,
       "named_symbol": 4
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVFileMgr@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -5202,10 +5392,13 @@
     "total_code_bytes": 4598,
     "categories": {
       "named_symbol": 3,
-      "game_or_engine": 37
+      "game_or_engine": 36,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCNE_CZ_ClientDisplayChar@lapis@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -5511,10 +5704,14 @@
     "max_addr": "0x006112c0",
     "total_code_bytes": 6645,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 38,
+      "rtti_vtable_method": 2
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AUINetCommand@lapis@@",
+      ".?AVICursorStrategy@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -5767,10 +5964,17 @@
     "max_addr": "0x00621970",
     "total_code_bytes": 2726,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 33,
+      "rtti_vtable_method": 7
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 9,
+    "rtti_sample": [
+      ".?AV?$NiTFixedStringMap@V?$NiPointer@VNiTexturingProperty@@@@@@",
+      ".?AV?$NiTFixedStringMapBase@V?$DFALL@V?$NiPointer@VNiTexturingProperty@@@@@@V?$NiPointer@VNiTexturingProperty@@@@@@",
+      ".?AVCCaptchaReturnEvent@@",
+      ".?AVCCountdownMsgEvent@@",
+      ".?AVCElfGamesWndCloseEvent@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -5959,10 +6163,14 @@
     "max_addr": "0x0062ec90",
     "total_code_bytes": 5945,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 36,
+      "rtti_vtable_method": 4
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AUSBaseAttrib@@",
+      ".?AUSCharAttrib@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -5987,10 +6195,17 @@
     "max_addr": "0x00631e30",
     "total_code_bytes": 12136,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 33,
+      "rtti_vtable_method": 7
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCFamilyCrop@@",
+      ".?AVCFishGround@@",
+      ".?AVCIsleCattle@@",
+      ".?AVCIsleMineral@@",
+      ".?AVCIslePlant@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -6514,10 +6729,16 @@
     "max_addr": "0x00645ba0",
     "total_code_bytes": 2931,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 30,
+      "rtti_vtable_method": 10
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AV?$CNetCommand@VCNC_CW_ServerCharPassword@lapis@@@lapis@@",
+      ".?AV?$CNetCommand@VCNC_CW_ServerFortuneBagItemQuery@lapis@@@lapis@@",
+      ".?AV?$CNetCommand@VCNC_CZ_ZoneServerFamilyFarmOp@lapis@@@lapis@@",
+      ".?AV?$CNetCommand@VCNC_CZ_ZoneServerWhoIs@lapis@@@lapis@@"
+    ],
     "opcode_count": 15,
     "opcode_sample": [
       "ZONE:0x0022(BOTH).ctor",
@@ -6682,10 +6903,16 @@
     "max_addr": "0x0064de30",
     "total_code_bytes": 4206,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 39,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCNC_CW_ServerCharPassword@lapis@@",
+      ".?AVCNC_CW_ServerFortuneBagItemQuery@lapis@@",
+      ".?AVCNC_CZ_ZoneServerFamilyFarmOp@lapis@@",
+      ".?AVCNC_CZ_ZoneServerWhoIs@lapis@@"
+    ],
     "opcode_count": 16,
     "opcode_sample": [
       "ZONE:0x0002(C2S).ctor",
@@ -6710,10 +6937,17 @@
     "max_addr": "0x0064f320",
     "total_code_bytes": 3874,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 38,
+      "rtti_vtable_method": 2
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 24,
+    "rtti_sample": [
+      ".?AUSCreateParam@CSceneEffect@@",
+      ".?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@",
+      ".?AV?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@",
+      ".?AVCDX9RendererHC@@",
+      ".?AVCEvent@lapis@@"
+    ],
     "opcode_count": 264,
     "opcode_sample": [
       "LOGIN:0x0000(C2S).t_exec",
@@ -6738,10 +6972,14 @@
     "max_addr": "0x00650460",
     "total_code_bytes": 3182,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 34,
+      "rtti_vtable_method": 6
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCNC_CW_ServerFortuneBagItemQuery@lapis@@",
+      ".?AVCNC_CZ_ZoneServerFamilyFarmOp@lapis@@"
+    ],
     "opcode_count": 15,
     "opcode_sample": [
       "ZONE:0x002c(C2S).t_ser",
@@ -6822,10 +7060,13 @@
     "max_addr": "0x00654120",
     "total_code_bytes": 2819,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 35,
+      "rtti_vtable_method": 5
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCNC_CW_ServerFortuneBagItemQuery@lapis@@"
+    ],
     "opcode_count": 8,
     "opcode_sample": [
       "WORLD:0x001f(C2S).ctor",
@@ -7158,10 +7399,13 @@
     "max_addr": "0x00660820",
     "total_code_bytes": 5412,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 35,
+      "rtti_vtable_method": 5
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCNC_CW_ServerCharPassword@lapis@@"
+    ],
     "opcode_count": 7,
     "opcode_sample": [
       "WORLD:0x0002(C2S).t_ser",
@@ -7455,10 +7699,17 @@
     "max_addr": "0x0067cac0",
     "total_code_bytes": 16326,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 34,
+      "rtti_vtable_method": 6
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AV?$CNetCommand@VCNC_CZ_ZoneServerWhoIs@lapis@@@lapis@@",
+      ".?AVCFamilyCrop@@",
+      ".?AVCFishGround@@",
+      ".?AVCIsleCattle@@",
+      ".?AVCIsleMineral@@"
+    ],
     "opcode_count": 1,
     "opcode_sample": [
       "ZONE:0x003f(C2S).c2s_send"
@@ -7485,10 +7736,14 @@
     "max_addr": "0x0067dbb0",
     "total_code_bytes": 4247,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 6,
+      "game_or_engine": 34
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AV?$CNetCommand@VCNC_CZ_ZoneServerWhoIs@lapis@@@lapis@@",
+      ".?AVCNC_CZ_ZoneServerWhoIs@lapis@@"
+    ],
     "opcode_count": 2,
     "opcode_sample": [
       "ZONE:0x003f(C2S).ctor",
@@ -7579,10 +7834,17 @@
     "max_addr": "0x006874c0",
     "total_code_bytes": 17530,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 27,
+      "rtti_vtable_method": 13
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCFamilyCrop@@",
+      ".?AVCFishGround@@",
+      ".?AVCIsleCattle@@",
+      ".?AVCIsleMineral@@",
+      ".?AVCIslePlant@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -7607,10 +7869,17 @@
     "max_addr": "0x0068aa40",
     "total_code_bytes": 10656,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 34,
+      "rtti_vtable_method": 6
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCFamilyCrop@@",
+      ".?AVCFishGround@@",
+      ".?AVCIsleCattle@@",
+      ".?AVCIsleMineral@@",
+      ".?AVCIslePlant@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -7940,11 +8209,14 @@
     "max_addr": "0x006aef40",
     "total_code_bytes": 8505,
     "categories": {
-      "game_or_engine": 36,
-      "named_symbol": 4
+      "game_or_engine": 35,
+      "named_symbol": 4,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AUSCreateParam@CSceneEffect@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8019,10 +8291,17 @@
     "max_addr": "0x006b5460",
     "total_code_bytes": 3573,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 39,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 198,
+    "rtti_sample": [
+      ".?AUSCreateParam@CSceneEffect@@",
+      ".?AVCAddCharNumWnd@@",
+      ".?AVCAddDlg@@",
+      ".?AVCAddElfWnd@@",
+      ".?AVCApplyCheckDlg@CRaceTeamRecordWnd@@"
+    ],
     "opcode_count": 1,
     "opcode_sample": [
       "ZONE:0x01fd(S2C).t_exec"
@@ -8046,11 +8325,18 @@
     "max_addr": "0x006b6e80",
     "total_code_bytes": 5539,
     "categories": {
-      "game_or_engine": 38,
-      "named_symbol": 2
+      "game_or_engine": 37,
+      "named_symbol": 2,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCFamilyCrop@@",
+      ".?AVCFishGround@@",
+      ".?AVCIsleCattle@@",
+      ".?AVCIsleMineral@@",
+      ".?AVCIslePlant@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8075,10 +8361,17 @@
     "max_addr": "0x006b9fa0",
     "total_code_bytes": 12903,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 37,
+      "rtti_vtable_method": 3
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCFamilyCrop@@",
+      ".?AVCFishGround@@",
+      ".?AVCIsleCattle@@",
+      ".?AVCIsleMineral@@",
+      ".?AVCIslePlant@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8179,10 +8472,17 @@
     "max_addr": "0x006c3190",
     "total_code_bytes": 6632,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 39,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 451,
+    "rtti_sample": [
+      ".?AVCAchievementMonsterInfoWnd@@",
+      ".?AVCAchievementWnd@@",
+      ".?AVCActivitiesWnd@@",
+      ".?AVCAddCharNumWnd@@",
+      ".?AVCAddDlg@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8260,10 +8560,13 @@
     "max_addr": "0x006c80c0",
     "total_code_bytes": 5318,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 38,
+      "rtti_vtable_method": 2
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCSceneEffectDieEvent@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8317,10 +8620,17 @@
     "max_addr": "0x006ca5b0",
     "total_code_bytes": 3348,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 22,
+      "rtti_vtable_method": 18
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AUIUIBridge@@",
+      ".?AVCCursorRepair@@",
+      ".?AVCCursorShop@@",
+      ".?AVCCursorUseItemToItem@@",
+      ".?AVCDX9RendererHC@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8342,10 +8652,16 @@
     "max_addr": "0x006cb460",
     "total_code_bytes": 3696,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 40
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AVCCursorUseItemToElf@@",
+      ".?AVCCursorUseItemToFamilyFarm@@",
+      ".?AVCCursorUseItemToIsleScene@@",
+      ".?AVCCursorUseItemToIsleStatue@@",
+      ".?AVCCursorUseItemToItem@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8364,10 +8680,17 @@
     "max_addr": "0x006cc760",
     "total_code_bytes": 4877,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 37,
+      "game_or_engine": 3
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 8,
+    "rtti_sample": [
+      ".?AVCCursorRepair@@",
+      ".?AVCCursorUseItemToBiology@@",
+      ".?AVCCursorUseItemToElfSpellShortcut@@",
+      ".?AVCCursorUseItemToFamilyFarm@@",
+      ".?AVCCursorUseItemToIsleStatue@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8386,10 +8709,17 @@
     "max_addr": "0x006ce7f0",
     "total_code_bytes": 8036,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 2,
+      "rtti_vtable_method": 38
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 11,
+    "rtti_sample": [
+      ".?AVCCursorRepair@@",
+      ".?AVCCursorShop@@",
+      ".?AVCCursorUseItemToBiology@@",
+      ".?AVCCursorUseItemToElf@@",
+      ".?AVCCursorUseItemToFamilyFarm@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8408,10 +8738,16 @@
     "max_addr": "0x006cfe10",
     "total_code_bytes": 4708,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 19,
+      "game_or_engine": 21
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCCursorMgr@@",
+      ".?AVCCursorUseItemToSpellAA@@",
+      ".?AVCCursorUseSpellToLE@@",
+      ".?AVIICursorMgr@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8464,10 +8800,17 @@
     "max_addr": "0x006d6f90",
     "total_code_bytes": 9344,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 29,
+      "rtti_vtable_method": 11
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 450,
+    "rtti_sample": [
+      ".?AVCAchievementMonsterInfoWnd@@",
+      ".?AVCAchievementWnd@@",
+      ".?AVCActivitiesWnd@@",
+      ".?AVCAddCharNumWnd@@",
+      ".?AVCAddDlg@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8492,10 +8835,17 @@
     "max_addr": "0x006d8100",
     "total_code_bytes": 3917,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 13,
+      "game_or_engine": 27
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 9,
+    "rtti_sample": [
+      ".?AVCCheckToUseBindDlg@@",
+      ".?AVCDropAnswerWnd@@",
+      ".?AVCHIDUIWnd@@",
+      ".?AVCInventoryUI@@",
+      ".?AVCRentEquipWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8520,10 +8870,17 @@
     "max_addr": "0x006d9e80",
     "total_code_bytes": 7030,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 30,
+      "rtti_vtable_method": 10
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 9,
+    "rtti_sample": [
+      ".?AVCAddCharNumWnd@@",
+      ".?AVCAddElfWnd@@",
+      ".?AVCDivideItemWnd@@",
+      ".?AVCDropAnswerWnd@@",
+      ".?AVCGetExpiredDailyAwardWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8548,10 +8905,17 @@
     "max_addr": "0x006de580",
     "total_code_bytes": 17803,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 30,
+      "rtti_vtable_method": 10
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 9,
+    "rtti_sample": [
+      ".?AVCAddCharNumWnd@@",
+      ".?AVCAddElfWnd@@",
+      ".?AVCDivideItemWnd@@",
+      ".?AVCGetExpiredDailyAwardWnd@@",
+      ".?AVCInventoryUI@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8576,10 +8940,17 @@
     "max_addr": "0x006e40e0",
     "total_code_bytes": 22268,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 23,
+      "rtti_vtable_method": 17
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 10,
+    "rtti_sample": [
+      ".?AVCAddCharNumWnd@@",
+      ".?AVCAddElfWnd@@",
+      ".?AVCDropAnswerWnd@@",
+      ".?AVCGetExpiredDailyAwardWnd@@",
+      ".?AVCInventoryUI@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8604,10 +8975,17 @@
     "max_addr": "0x006e5030",
     "total_code_bytes": 3132,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 27,
+      "rtti_vtable_method": 13
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 13,
+    "rtti_sample": [
+      ".?AVCCheckToUseBindDlg@@",
+      ".?AVCCursorUseItemToBiology@@",
+      ".?AVCCursorUseItemToElfSpellShortcut@@",
+      ".?AVCCursorUseItemToFamilyFarm@@",
+      ".?AVCCursorUseItemToIsleScene@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8626,10 +9004,14 @@
     "max_addr": "0x006eaea0",
     "total_code_bytes": 23888,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 30,
+      "rtti_vtable_method": 10
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCCheckToUseItemToElfBindDlg@@",
+      ".?AVCFunctionWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8654,10 +9036,16 @@
     "max_addr": "0x006ef700",
     "total_code_bytes": 17424,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 29,
+      "rtti_vtable_method": 11
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCCheckToUseItemToElfBindDlg@@",
+      ".?AVCCursorUseItemToElf@@",
+      ".?AVCFunctionWnd@@",
+      ".?AVCSpellViewWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8682,10 +9070,16 @@
     "max_addr": "0x006f2c80",
     "total_code_bytes": 12859,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 21,
+      "game_or_engine": 19
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCCursorUseSpellAtGround@@",
+      ".?AVCCursorUseSpellToLE@@",
+      ".?AVCGameUIManager@@",
+      ".?AVCSpellViewWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8710,11 +9104,14 @@
     "max_addr": "0x006fc1e0",
     "total_code_bytes": 36498,
     "categories": {
-      "game_or_engine": 37,
+      "rtti_vtable_method": 18,
+      "game_or_engine": 19,
       "named_symbol": 3
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCGameUIManager@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8739,11 +9136,17 @@
     "max_addr": "0x007001f0",
     "total_code_bytes": 15800,
     "categories": {
-      "game_or_engine": 38,
+      "rtti_vtable_method": 12,
+      "game_or_engine": 26,
       "named_symbol": 2
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCChannelWnd@@",
+      ".?AVCGameUIManager@@",
+      ".?AVCIsEnterIsleWnd@@",
+      ".?AVCPopupMenu@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8762,10 +9165,15 @@
     "max_addr": "0x00703140",
     "total_code_bytes": 11183,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 33,
+      "rtti_vtable_method": 7
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCChannelList@@",
+      ".?AVCChannelWnd@@",
+      ".?AVCJoinTeamDlg@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8790,10 +9198,17 @@
     "max_addr": "0x0070b660",
     "total_code_bytes": 32627,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 30,
+      "rtti_vtable_method": 10
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AV?$NiTListBase@V?$NiTPointerAllocator@I@@PAUSChannelText@CChannelWnd@@@@",
+      ".?AV?$NiTPointerList@PAUSChannelText@CChannelWnd@@@@",
+      ".?AV?$NiTPointerListBase@V?$NiTPointerAllocator@I@@PAUSChannelText@CChannelWnd@@@@",
+      ".?AVCChannelGroup@@",
+      ".?AVCChannelWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8818,10 +9233,17 @@
     "max_addr": "0x0070d090",
     "total_code_bytes": 7172,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 34,
+      "rtti_vtable_method": 6
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 15,
+    "rtti_sample": [
+      ".?AUSDETAIL_TIPS@@",
+      ".?AUSDETAIL_TIPS_ABILITY_TYPE@@",
+      ".?AUSDETAIL_TIPS_APPELLATION_TYPE@@",
+      ".?AUSDETAIL_TIPS_FAMILYTREE_TYPE@@",
+      ".?AUSDETAIL_TIPS_ITEM@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8846,10 +9268,17 @@
     "max_addr": "0x00716b00",
     "total_code_bytes": 37486,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 22,
+      "rtti_vtable_method": 18
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCAuctionBuyConfirmWnd@@",
+      ".?AVCAuctionBuyList@CAuctionBuyWnd@@",
+      ".?AVCAuctionBuyWnd@@",
+      ".?AVCAuctionSellList@CAuctionSellWnd@@",
+      ".?AVCAuctionSellWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8874,10 +9303,17 @@
     "max_addr": "0x00719230",
     "total_code_bytes": 9833,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 17,
+      "game_or_engine": 23
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AUSTxAuction@@",
+      ".?AVCAuctionBuyConfirmWnd@@",
+      ".?AVCAuctionBuyWnd@@",
+      ".?AVCAuctionSellConfirmWnd@@",
+      ".?AVCAuctionSellWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8902,10 +9338,17 @@
     "max_addr": "0x0071d550",
     "total_code_bytes": 16124,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 14,
+      "game_or_engine": 26
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCConfirmWnd@@",
+      ".?AVCElfItemBindWnd@@",
+      ".?AVCElfUIWnd@@",
+      ".?AVCEquItemBindWnd@@",
+      ".?AVCEquipmentUI@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8930,10 +9373,15 @@
     "max_addr": "0x00726630",
     "total_code_bytes": 36428,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 32,
+      "rtti_vtable_method": 8
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCConfirmWnd@@",
+      ".?AVCElfItemBindWnd@@",
+      ".?AVCElfUIWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8958,10 +9406,17 @@
     "max_addr": "0x0072a630",
     "total_code_bytes": 16488,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 21,
+      "rtti_vtable_method": 19
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCConfirmWnd@@",
+      ".?AVCElfAttackWnd@@",
+      ".?AVCElfEquipWnd@@",
+      ".?AVCElfItemBindWnd@@",
+      ".?AVCElfUIWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -8986,10 +9441,17 @@
     "max_addr": "0x0072d550",
     "total_code_bytes": 10536,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 18,
+      "game_or_engine": 22
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AVCElfAttackWnd@@",
+      ".?AVCElfDropAnswerWnd@@",
+      ".?AVCElfEquipWnd@@",
+      ".?AVCElfINVItemBindWnd@@",
+      ".?AVCElfInventoryWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9014,10 +9476,16 @@
     "max_addr": "0x007304b0",
     "total_code_bytes": 11644,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 32,
+      "rtti_vtable_method": 8
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCElfDivideItemWnd@@",
+      ".?AVCElfDropAnswerWnd@@",
+      ".?AVCElfINVItemBindWnd@@",
+      ".?AVCElfInventoryWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9042,10 +9510,17 @@
     "max_addr": "0x00733e70",
     "total_code_bytes": 14012,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 25,
+      "rtti_vtable_method": 15
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 8,
+    "rtti_sample": [
+      ".?AVCElfDivideItemWnd@@",
+      ".?AVCElfDropAnswerWnd@@",
+      ".?AVCElfINVItemBindWnd@@",
+      ".?AVCElfInventoryWnd@@",
+      ".?AVCElfSellCheckWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9070,10 +9545,17 @@
     "max_addr": "0x00736ee0",
     "total_code_bytes": 12063,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 19,
+      "game_or_engine": 21
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCIsleStorageWnd@@",
+      ".?AVCStoDropAnswerWnd@@",
+      ".?AVCStoDropAnswerWnd@CIsleStorageWnd@@",
+      ".?AVCStoItemBindWnd@CIsleStorageWnd@@",
+      ".?AVCStorageUI@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9098,10 +9580,16 @@
     "max_addr": "0x00738fa0",
     "total_code_bytes": 8262,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 15,
+      "game_or_engine": 25
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCStoDivideItemWnd@@",
+      ".?AVCStoDropAnswerWnd@@",
+      ".?AVCStoItemBindWnd@@",
+      ".?AVCStorageUI@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9126,10 +9614,17 @@
     "max_addr": "0x0073cf40",
     "total_code_bytes": 15131,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 21,
+      "rtti_vtable_method": 19
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCFamilyStorageWnd@@",
+      ".?AVCStoDivideItemWnd@@",
+      ".?AVCStoDropAnswerWnd@@",
+      ".?AVCStoItemBindWnd@@",
+      ".?AVCStorageUI@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9154,10 +9649,17 @@
     "max_addr": "0x0073ff90",
     "total_code_bytes": 18055,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 18,
+      "game_or_engine": 22
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCCheckBuyAmountDlg@@",
+      ".?AVCCheckBuyNewDlg@@",
+      ".?AVCItemMallMailWnd@@",
+      ".?AVCItemMallNewDetailWnd@@",
+      ".?AVCItemMallNewWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9182,10 +9684,17 @@
     "max_addr": "0x00745ca0",
     "total_code_bytes": 16900,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 29,
+      "rtti_vtable_method": 11
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCCheckBuyAmountDlg@@",
+      ".?AVCCheckBuyNewDlg@@",
+      ".?AVCItemMallMailWnd@@",
+      ".?AVCItemMallNewDetailWnd@@",
+      ".?AVCItemMallNewWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9210,11 +9719,18 @@
     "max_addr": "0x00747ac0",
     "total_code_bytes": 7289,
     "categories": {
-      "game_or_engine": 38,
+      "rtti_vtable_method": 9,
+      "game_or_engine": 29,
       "named_symbol": 2
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCCheckBuyDlg@@",
+      ".?AVCCursorShop@@",
+      ".?AVCItemMallNewDetailWnd@@",
+      ".?AVCItemMallNewWnd@@",
+      ".?AVCItemMallWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9239,11 +9755,17 @@
     "max_addr": "0x0074aff0",
     "total_code_bytes": 13831,
     "categories": {
-      "game_or_engine": 39,
+      "game_or_engine": 27,
+      "rtti_vtable_method": 12,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCCheckBuyDlg@@",
+      ".?AVCElfDecomposeWnd@@",
+      ".?AVCItemMallWnd@@",
+      ".?AVCSerialNumberWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9268,11 +9790,17 @@
     "max_addr": "0x0074d330",
     "total_code_bytes": 7332,
     "categories": {
-      "game_or_engine": 39,
+      "rtti_vtable_method": 17,
+      "game_or_engine": 22,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCElfDecomposeWnd@@",
+      ".?AVCGetCODMailConfirmWnd@@",
+      ".?AVCMailReadWnd@@",
+      ".?AVCMailSendWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9297,10 +9825,16 @@
     "max_addr": "0x00753800",
     "total_code_bytes": 25816,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 15,
+      "game_or_engine": 25
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCMailListWnd@@",
+      ".?AVCMailReadWnd@@",
+      ".?AVCMailSendConfirmWnd@@",
+      ".?AVCMailSendWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9325,10 +9859,17 @@
     "max_addr": "0x00756830",
     "total_code_bytes": 11460,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 26,
+      "rtti_vtable_method": 14
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AVCGetCODMailConfirmWnd@@",
+      ".?AVCMailListWnd@@",
+      ".?AVCMailReadWnd@@",
+      ".?AVCMailSendConfirmWnd@@",
+      ".?AVCMailSendWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9353,10 +9894,15 @@
     "max_addr": "0x00759f70",
     "total_code_bytes": 13577,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 29,
+      "rtti_vtable_method": 11
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCSpellCardWnd@@",
+      ".?AVCTradeRequestDlg@@",
+      ".?AVCTradeUI@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9381,11 +9927,14 @@
     "max_addr": "0x00760990",
     "total_code_bytes": 26019,
     "categories": {
-      "game_or_engine": 38,
+      "rtti_vtable_method": 7,
+      "game_or_engine": 31,
       "named_symbol": 2
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCSpellCardWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9410,11 +9959,15 @@
     "max_addr": "0x00761e60",
     "total_code_bytes": 5156,
     "categories": {
-      "game_or_engine": 37,
-      "named_symbol": 3
+      "game_or_engine": 32,
+      "named_symbol": 3,
+      "rtti_vtable_method": 5
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCCaptchaWnd@@",
+      ".?AVCSpellCardWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9438,10 +9991,17 @@
     "max_addr": "0x00765470",
     "total_code_bytes": 12912,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 23,
+      "rtti_vtable_method": 17
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCCaptchaWnd@@",
+      ".?AVCChangeElfNameDlg@@",
+      ".?AVCItemMallItemWnd@@",
+      ".?AVCShortcutWnd@@",
+      ".?AVCSpellNormalWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9466,10 +10026,13 @@
     "max_addr": "0x0076b860",
     "total_code_bytes": 26080,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 10,
+      "game_or_engine": 30
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCShortcutWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9494,10 +10057,17 @@
     "max_addr": "0x0076dad0",
     "total_code_bytes": 7394,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 20,
+      "game_or_engine": 20
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 9,
+    "rtti_sample": [
+      ".?AVCLoverChallengeDlg@@",
+      ".?AVCLoverDivorceDlg@@",
+      ".?AVCLoverDivorceRecheckDlg@@",
+      ".?AVCLoverLoverBreakDlg@@",
+      ".?AVCLoverMarryDlg@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9522,10 +10092,17 @@
     "max_addr": "0x00771980",
     "total_code_bytes": 14738,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 26,
+      "rtti_vtable_method": 14
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 11,
+    "rtti_sample": [
+      ".?AV?$NiTListBase@V?$NiTPointerAllocator@I@@PAUSTreasureInfo@@@@",
+      ".?AV?$NiTPointerList@PAUSTreasureInfo@@@@",
+      ".?AV?$NiTPointerListBase@V?$NiTPointerAllocator@I@@PAUSTreasureInfo@@@@",
+      ".?AVCCoolDownInfo@@",
+      ".?AVCLoverChallengeDlg@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9550,10 +10127,17 @@
     "max_addr": "0x00774530",
     "total_code_bytes": 10883,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 27,
+      "rtti_vtable_method": 13
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCCancelEnchantDlg@@",
+      ".?AVCElfPickSettingWnd@@",
+      ".?AVCEnchantListWnd@@",
+      ".?AVCProgramInfoWndWnd@@",
+      ".?AVCTreasureInfoWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9578,10 +10162,16 @@
     "max_addr": "0x007778e0",
     "total_code_bytes": 12574,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 24,
+      "rtti_vtable_method": 16
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCCancelEnchantDlg@@",
+      ".?AVCEnchantListPopupBuff@@",
+      ".?AVCEnchantListWnd@@",
+      ".?AVCTinyClock@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9606,10 +10196,15 @@
     "max_addr": "0x0077a5a0",
     "total_code_bytes": 10666,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 15,
+      "game_or_engine": 25
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCCollectionPointAbilityWnd@@",
+      ".?AVCStarAvenueWnd@@",
+      ".?AVCTinyClock@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9634,11 +10229,18 @@
     "max_addr": "0x0077c4b0",
     "total_code_bytes": 9991,
     "categories": {
-      "game_or_engine": 36,
-      "named_symbol": 4
+      "game_or_engine": 26,
+      "named_symbol": 4,
+      "rtti_vtable_method": 10
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCCollectionPointAbilityWnd@@",
+      ".?AVCCreateEqTDlg@CUIEquipTrainWnd@@",
+      ".?AVCEqTType1Menu@CUIEquipTrainWnd@@",
+      ".?AVCEqTType2Menu@CUIEquipTrainWnd@@",
+      ".?AVCUIEquipTrainWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9663,11 +10265,17 @@
     "max_addr": "0x0077f880",
     "total_code_bytes": 10341,
     "categories": {
-      "game_or_engine": 36,
+      "game_or_engine": 25,
+      "rtti_vtable_method": 11,
       "named_symbol": 4
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCAutoAcceptMissionWnd@@",
+      ".?AVCChangeEqTDlg@CUIEquipTrainWnd@@",
+      ".?AVCCreateEqTDlg@CUIEquipTrainWnd@@",
+      ".?AVCUIEquipTrainWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9692,10 +10300,15 @@
     "max_addr": "0x00783a10",
     "total_code_bytes": 16209,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 21,
+      "game_or_engine": 19
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCAutoAcceptMissionWnd@@",
+      ".?AVCIsleInfoWnd@@",
+      ".?AVCIsleStatueWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9720,10 +10333,16 @@
     "max_addr": "0x007884d0",
     "total_code_bytes": 18396,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 12,
+      "rtti_vtable_method": 28
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCIsleAltarWnd@@",
+      ".?AVCIsleElfWorkWnd@@",
+      ".?AVCIsleStatueWnd@@",
+      ".?AVCSetWorkElfDlg@CIsleElfWorkWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9748,11 +10367,18 @@
     "max_addr": "0x0078d380",
     "total_code_bytes": 18800,
     "categories": {
-      "game_or_engine": 38,
+      "rtti_vtable_method": 23,
+      "game_or_engine": 15,
       "named_symbol": 2
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 9,
+    "rtti_sample": [
+      ".?AVCCreateIsleDlg@CIsleWnd@@",
+      ".?AVCIsReNameWnd@CIsleWnd@@",
+      ".?AVCIsleAltarWnd@@",
+      ".?AVCIsleElfWorkWnd@@",
+      ".?AVCIsleMenu@CIsleWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9777,11 +10403,15 @@
     "max_addr": "0x0078e6a0",
     "total_code_bytes": 4708,
     "categories": {
-      "game_or_engine": 35,
+      "game_or_engine": 33,
+      "rtti_vtable_method": 2,
       "named_symbol": 5
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCIsReNameWnd@CIsleWnd@@",
+      ".?AVCIsleRecordWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9800,11 +10430,17 @@
     "max_addr": "0x00790fe0",
     "total_code_bytes": 10462,
     "categories": {
-      "game_or_engine": 38,
+      "game_or_engine": 28,
+      "rtti_vtable_method": 10,
       "named_symbol": 2
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCCropPopupBuff@@",
+      ".?AVCFamilyCropWnd@@",
+      ".?AVCFamilyReapCropWnd@@",
+      ".?AVCIsleWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9829,10 +10465,17 @@
     "max_addr": "0x00793960",
     "total_code_bytes": 9902,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 30,
+      "game_or_engine": 10
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 9,
+    "rtti_sample": [
+      ".?AVCBotBackWnd@@",
+      ".?AVCBotBattleWnd@@",
+      ".?AVCBotDrinkWnd@@",
+      ".?AVCBotNormalWnd@@",
+      ".?AVCBotOtherWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9857,10 +10500,17 @@
     "max_addr": "0x00798bb0",
     "total_code_bytes": 20284,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 16,
+      "rtti_vtable_method": 24
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 8,
+    "rtti_sample": [
+      ".?AVCBotBackWnd@@",
+      ".?AVCBotBattleWnd@@",
+      ".?AVCBotDrinkWnd@@",
+      ".?AVCBotNormalWnd@@",
+      ".?AVCBotOtherWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9885,11 +10535,17 @@
     "max_addr": "0x0079af90",
     "total_code_bytes": 9166,
     "categories": {
-      "game_or_engine": 37,
+      "game_or_engine": 28,
+      "rtti_vtable_method": 9,
       "named_symbol": 3
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCFamilyTreeDlg@@",
+      ".?AVCFamilyTreeItemViewWnd@@",
+      ".?AVCFamilyTreeWnd@@",
+      ".?AVCRecruitPlayerWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9914,11 +10570,17 @@
     "max_addr": "0x0079f490",
     "total_code_bytes": 17118,
     "categories": {
-      "game_or_engine": 39,
+      "game_or_engine": 19,
+      "rtti_vtable_method": 20,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCDailyAwardsWnd@@",
+      ".?AVCFamilyTreeDlg@@",
+      ".?AVCFamilyTreeItemViewWnd@@",
+      ".?AVCFamilyTreeWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9943,10 +10605,17 @@
     "max_addr": "0x007a07c0",
     "total_code_bytes": 3930,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 14,
+      "game_or_engine": 26
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 11,
+    "rtti_sample": [
+      ".?AVCApplyCheckDlg@CRaceTeamRecordWnd@@",
+      ".?AVCBeInviteDlg@CRaceWnd@@",
+      ".?AVCCancelCheckDlg@CRaceTeamRecordWnd@@",
+      ".?AVCCreateCheckDlg@CRaceWnd@@",
+      ".?AVCDailyAwardsWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9971,10 +10640,17 @@
     "max_addr": "0x007a4860",
     "total_code_bytes": 16322,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 28,
+      "rtti_vtable_method": 12
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AVCMemberOP@CRaceWnd@@",
+      ".?AVCRaceCommentWnd@@",
+      ".?AVCRaceFilterWnd@@",
+      ".?AVCRaceRankWnd@@",
+      ".?AVCRaceResultWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -9999,10 +10675,17 @@
     "max_addr": "0x007abad0",
     "total_code_bytes": 28679,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 21,
+      "rtti_vtable_method": 19
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 9,
+    "rtti_sample": [
+      ".?AVCCreateDlg@CRaceWnd@@",
+      ".?AVCInviteDlg@CRaceWnd@@",
+      ".?AVCRaceFilterWnd@@",
+      ".?AVCRaceRankWnd@@",
+      ".?AVCRaceResultWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10027,10 +10710,17 @@
     "max_addr": "0x007b01e0",
     "total_code_bytes": 17086,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 23,
+      "rtti_vtable_method": 17
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 13,
+    "rtti_sample": [
+      ".?AVCApplyCheckDlg@CRaceTeamRecordWnd@@",
+      ".?AVCBeInviteDlg@CRaceWnd@@",
+      ".?AVCCancelCheckDlg@CRaceTeamRecordWnd@@",
+      ".?AVCCreateCheckDlg@CRaceWnd@@",
+      ".?AVCCreateDlg@CRaceWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10056,10 +10746,17 @@
     "total_code_bytes": 5190,
     "categories": {
       "named_symbol": 1,
-      "game_or_engine": 39
+      "rtti_vtable_method": 12,
+      "game_or_engine": 27
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AVCCheckWnd@COptimizeRecommendedEventsWnd@@",
+      ".?AVCCheckWnd@CREStarRewardListWnd@@",
+      ".?AVCConvertCheckWnd@CREStarRewardListWnd@@",
+      ".?AVCOptimizeRecommendedEventsWnd@@",
+      ".?AVCREStarRewardListWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10084,10 +10781,16 @@
     "max_addr": "0x007b7dc0",
     "total_code_bytes": 27121,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 31,
+      "rtti_vtable_method": 9
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCOptimizeRecommendedEventsWnd@@",
+      ".?AVCREStarRewardListWnd@@",
+      ".?AVCREStarShopWnd@@",
+      ".?AVCWeekSelectMenu@COptimizeRecommendedEventsWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10112,11 +10815,18 @@
     "max_addr": "0x007ba9e0",
     "total_code_bytes": 8903,
     "categories": {
-      "game_or_engine": 37,
+      "game_or_engine": 27,
+      "rtti_vtable_method": 10,
       "named_symbol": 3
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 8,
+    "rtti_sample": [
+      ".?AVCCheckWnd@COptimizeRecommendedEventsWnd@@",
+      ".?AVCCheckWnd@CREStarRewardListWnd@@",
+      ".?AVCConvertCheckWnd@CREStarRewardListWnd@@",
+      ".?AVCOptimizeRecommendedEventsWnd@@",
+      ".?AVCREStarRewardListWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10187,10 +10897,15 @@
     "total_code_bytes": 16894,
     "categories": {
       "named_symbol": 2,
-      "game_or_engine": 38
+      "rtti_vtable_method": 7,
+      "game_or_engine": 31
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCNewRecommendedEventsWnd@@",
+      ".?AVCOptimizeRecommendedEventsWnd@@",
+      ".?AVCWeekSelectMenu@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10215,10 +10930,15 @@
     "max_addr": "0x007c3bf0",
     "total_code_bytes": 10777,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 29,
+      "rtti_vtable_method": 11
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCNewRecommendedEventsWnd@@",
+      ".?AVCRecommendedEventsWnd@@",
+      ".?AVCWeekSelectMenu@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10243,10 +10963,14 @@
     "max_addr": "0x007c9870",
     "total_code_bytes": 24243,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 32,
+      "rtti_vtable_method": 8
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCQuestTraceWnd@@",
+      ".?AVCRecommendedEventsWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10271,10 +10995,14 @@
     "max_addr": "0x007d0580",
     "total_code_bytes": 25417,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 33,
+      "rtti_vtable_method": 7
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCLuckyBarElfWnd@@",
+      ".?AVCQuestTraceWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10299,10 +11027,15 @@
     "max_addr": "0x007d42d0",
     "total_code_bytes": 14780,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 30,
+      "rtti_vtable_method": 10
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCLuckyBarElfWnd@@",
+      ".?AVCLuckyBarWnd@@",
+      ".?AVCLuckyStarConfirmDlg@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10327,10 +11060,15 @@
     "max_addr": "0x007da420",
     "total_code_bytes": 24649,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 13,
+      "game_or_engine": 27
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCCustomKeyWnd@@",
+      ".?AVCLuckyStarConfirmDlg@@",
+      ".?AVCLuckyStarWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10355,11 +11093,16 @@
     "max_addr": "0x007dd1f0",
     "total_code_bytes": 9883,
     "categories": {
-      "game_or_engine": 39,
+      "game_or_engine": 29,
+      "rtti_vtable_method": 10,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCCheckRecruitJoinDlg@@",
+      ".?AVCCustomKeyWnd@@",
+      ".?AVCFamilyRecruitWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10384,10 +11127,14 @@
     "max_addr": "0x007e70c0",
     "total_code_bytes": 39843,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 31,
+      "rtti_vtable_method": 9
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCRankInfoWnd@@",
+      ".?AVCSelectClassRankInfoWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10413,10 +11160,14 @@
     "total_code_bytes": 6252,
     "categories": {
       "named_symbol": 7,
-      "game_or_engine": 33
+      "game_or_engine": 27,
+      "rtti_vtable_method": 6
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCChannelItemTipsWnd@@",
+      ".?AVCRankInfoWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10441,10 +11192,16 @@
     "max_addr": "0x007ecdf0",
     "total_code_bytes": 16277,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 28,
+      "game_or_engine": 12
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCBotBackWnd@@",
+      ".?AVCBotBattleWnd@@",
+      ".?AVCBotOtherWnd@@",
+      ".?AVCChannelItemTipsWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10469,10 +11226,15 @@
     "max_addr": "0x007f1d40",
     "total_code_bytes": 19703,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 9,
+      "game_or_engine": 31
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCBeInviteDlg@@",
+      ".?AVCFamilyBattleScheduleWnd@@",
+      ".?AVCInviteDlg@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10497,11 +11259,16 @@
     "max_addr": "0x007f34d0",
     "total_code_bytes": 5353,
     "categories": {
-      "game_or_engine": 35,
+      "game_or_engine": 32,
+      "rtti_vtable_method": 3,
       "named_symbol": 5
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCBeInviteDlg@@",
+      ".?AVCFamilyBattleScheduleWnd@@",
+      ".?AVCInviteDlg@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10523,11 +11290,18 @@
     "max_addr": "0x007f8eb0",
     "total_code_bytes": 22801,
     "categories": {
-      "game_or_engine": 39,
+      "game_or_engine": 32,
+      "rtti_vtable_method": 7,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCAchievementMonsterInfoWnd@@",
+      ".?AVCDressRoomWnd@@",
+      ".?AVCElfFaceChangeWnd@@",
+      ".?AVCFaceChangeWnd@@",
+      ".?AVCFullDressRoomWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10551,10 +11325,17 @@
     "max_addr": "0x007fd650",
     "total_code_bytes": 18259,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 28,
+      "rtti_vtable_method": 12
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCAchievementMonsterInfoWnd@@",
+      ".?AVCDressRoomWnd@@",
+      ".?AVCElfFaceChangeWnd@@",
+      ".?AVCFaceChangeWnd@@",
+      ".?AVCFamilyAchievementWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10579,10 +11360,15 @@
     "max_addr": "0x00801a20",
     "total_code_bytes": 15612,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 27,
+      "rtti_vtable_method": 13
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCAchievement@@",
+      ".?AVCAchievementWnd@@",
+      ".?AVCFamilyAchievementWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10607,11 +11393,15 @@
     "max_addr": "0x00802d20",
     "total_code_bytes": 4565,
     "categories": {
-      "game_or_engine": 33,
-      "named_symbol": 7
+      "game_or_engine": 29,
+      "named_symbol": 7,
+      "rtti_vtable_method": 4
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCAchievementWnd@@",
+      ".?AVCCollectionWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10634,10 +11424,14 @@
     "max_addr": "0x00808e80",
     "total_code_bytes": 24271,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 24,
+      "rtti_vtable_method": 16
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCCollectionWnd@@",
+      ".?AVCElfLotteryListWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10662,10 +11456,17 @@
     "max_addr": "0x0080bae0",
     "total_code_bytes": 11109,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 30,
+      "rtti_vtable_method": 10
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCCheckSetAADlg@@",
+      ".?AVCElfLotteryListWnd@@",
+      ".?AVCElfSendWnd@@",
+      ".?AVCSetRateDlg@@",
+      ".?AVCSpellAAWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10690,11 +11491,18 @@
     "max_addr": "0x0080ff20",
     "total_code_bytes": 15479,
     "categories": {
-      "game_or_engine": 36,
+      "rtti_vtable_method": 14,
+      "game_or_engine": 22,
       "named_symbol": 4
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AVCArenaCheckDlg@@",
+      ".?AVCBFInsCheckDlg@@",
+      ".?AVCCheckSetAADlg@@",
+      ".?AVCSetRateDlg@@",
+      ".?AVCSpellAAWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10719,10 +11527,17 @@
     "max_addr": "0x00812fb0",
     "total_code_bytes": 12497,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 14,
+      "game_or_engine": 26
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCActivitiesWnd@@",
+      ".?AVCArenaCheckDlg@@",
+      ".?AVCBFInsCheckDlg@@",
+      ".?AVCBFTeamJoinDlg@@",
+      ".?AVCBattlefieldListWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10747,10 +11562,15 @@
     "max_addr": "0x00816310",
     "total_code_bytes": 12294,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 29,
+      "rtti_vtable_method": 11
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCActivitiesWnd@@",
+      ".?AVCGameHelpWnd@@",
+      ".?AVCWebBrowserWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10775,10 +11595,15 @@
     "max_addr": "0x00819700",
     "total_code_bytes": 12630,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 32,
+      "rtti_vtable_method": 8
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCElfCollectWnd@@",
+      ".?AVCGameHelpWnd@@",
+      ".?AVCTutorialWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10803,11 +11628,15 @@
     "max_addr": "0x0081ce60",
     "total_code_bytes": 13685,
     "categories": {
-      "game_or_engine": 39,
+      "game_or_engine": 31,
+      "rtti_vtable_method": 8,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCElfCollectWnd@@",
+      ".?AVCElfTrainWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10832,10 +11661,13 @@
     "max_addr": "0x008210f0",
     "total_code_bytes": 16383,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 33,
+      "rtti_vtable_method": 7
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCElfTrainWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10860,10 +11692,14 @@
     "max_addr": "0x008249b0",
     "total_code_bytes": 14033,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 34,
+      "rtti_vtable_method": 6
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCCheckElfWorkDlg@@",
+      ".?AVCElfWorkWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10888,10 +11724,17 @@
     "max_addr": "0x0082a000",
     "total_code_bytes": 20704,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 25,
+      "rtti_vtable_method": 15
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCAddressBookWnd@@",
+      ".?AVCCheckElfWorkDlg@@",
+      ".?AVCElfWorkWnd@@",
+      ".?AVCNameList@CAddressBookWnd@@",
+      ".?AVCSearchListMgr@CSearchWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10916,10 +11759,16 @@
     "max_addr": "0x0082e2f0",
     "total_code_bytes": 16640,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 26,
+      "rtti_vtable_method": 14
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCAddressBookWnd@@",
+      ".?AVCFamilyAffairWnd@@",
+      ".?AVCSetCadreWnd@@",
+      ".?AVCSetPrivilegeWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10944,10 +11793,17 @@
     "max_addr": "0x00831380",
     "total_code_bytes": 11756,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 17,
+      "game_or_engine": 23
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCCastingBarWnd@@",
+      ".?AVCFamilyAffairWnd@@",
+      ".?AVCSetCadreWnd@@",
+      ".?AVCSystemWnd@@",
+      ".?AVCUIOption@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -10972,10 +11828,17 @@
     "max_addr": "0x00834690",
     "total_code_bytes": 12319,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 20,
+      "rtti_vtable_method": 20
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCCheckTransportDlg@@",
+      ".?AVCResurrectDlg@@",
+      ".?AVCReviveWnd@@",
+      ".?AVCSystemWnd@@",
+      ".?AVCTransportMenu@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11000,10 +11863,16 @@
     "max_addr": "0x00838ee0",
     "total_code_bytes": 18031,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 27,
+      "rtti_vtable_method": 13
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCNPCTalkConfirmWnd@@",
+      ".?AVCNPCTalkWnd@@",
+      ".?AVCNotifyWnd@@",
+      ".?AVCTransportWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11028,10 +11897,16 @@
     "max_addr": "0x0083b630",
     "total_code_bytes": 9353,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 13,
+      "game_or_engine": 27
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCNotifyWnd@@",
+      ".?AVCTPCheckWnd@@",
+      ".?AVCZoneMapFrameWnd@@",
+      ".?AVCZoneMapOptionWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11056,10 +11931,15 @@
     "max_addr": "0x008454c0",
     "total_code_bytes": 37790,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 27,
+      "rtti_vtable_method": 13
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCTPCheckWnd@@",
+      ".?AVCZoneMapFrameMenu@@",
+      ".?AVCZoneMapFrameWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11084,11 +11964,18 @@
     "max_addr": "0x00846841",
     "total_code_bytes": 4640,
     "categories": {
-      "game_or_engine": 33,
-      "named_symbol": 7
+      "game_or_engine": 30,
+      "named_symbol": 7,
+      "rtti_vtable_method": 3
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AV?$NiTArray@PAUSINFO_ELEMENT@CZoneMapInfo@CZoneMapFrameWnd@@V?$NiTMallocInterface@PAUSINFO_ELEMENT@CZoneMapInfo@CZoneMapFrameWnd@@@@@@",
+      ".?AV?$NiTArray@PAUSScenePoint@CZoneMapFrameWnd@@V?$NiTMallocInterface@PAUSScenePoint@CZoneMapFrameWnd@@@@@@",
+      ".?AV?$NiTPrimitiveArray@PAUSINFO_ELEMENT@CZoneMapInfo@CZoneMapFrameWnd@@@@",
+      ".?AV?$NiTPrimitiveArray@PAUSScenePoint@CZoneMapFrameWnd@@@@",
+      ".?AVCZoneMapFrameMenu@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11109,11 +11996,15 @@
     "max_addr": "0x00848590",
     "total_code_bytes": 6933,
     "categories": {
-      "game_or_engine": 36,
-      "named_symbol": 4
+      "game_or_engine": 34,
+      "named_symbol": 4,
+      "rtti_vtable_method": 2
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCPrestigeWnd@@",
+      ".?AVCZoneMapFrameWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11135,10 +12026,14 @@
     "max_addr": "0x0084c990",
     "total_code_bytes": 16662,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 32,
+      "rtti_vtable_method": 8
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCPrestigeWnd@@",
+      ".?AVCQuestLogWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11163,10 +12058,15 @@
     "max_addr": "0x00850ae0",
     "total_code_bytes": 16290,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 6,
+      "game_or_engine": 34
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCMessageDlg@@",
+      ".?AVCMissionGotoDlg@@",
+      ".?AVCQuestLogWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11191,10 +12091,16 @@
     "max_addr": "0x00855310",
     "total_code_bytes": 17721,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 31,
+      "rtti_vtable_method": 9
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCFamilyWnd@@",
+      ".?AVCMessageDlg@@",
+      ".?AVCMissionGotoDlg@@",
+      ".?AVCQuestLogWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11219,10 +12125,17 @@
     "max_addr": "0x0085a3e0",
     "total_code_bytes": 19343,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 27,
+      "rtti_vtable_method": 13
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AUSFamilyMember@CFamilyWnd@@",
+      ".?AVCFamilyDlg@@",
+      ".?AVCFamilyWnd@@",
+      ".?AVCList@CFamilyWnd@@",
+      ".?AVCNE_CW_ClientUpdateFamilyMember@lapis@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11247,10 +12160,17 @@
     "max_addr": "0x0085da00",
     "total_code_bytes": 13240,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 16,
+      "game_or_engine": 24
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCAddDlg@@",
+      ".?AVCFriendsWnd@@",
+      ".?AVCInviteeDlg@@",
+      ".?AVCListMgr@CFriendsWnd@@",
+      ".?AVCQuestAutoNotifyWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11275,10 +12195,14 @@
     "max_addr": "0x008604c0",
     "total_code_bytes": 10526,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 9,
+      "game_or_engine": 31
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCQuestAutoNotifyWnd@@",
+      ".?AVCRadarWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11303,10 +12227,17 @@
     "max_addr": "0x00866b10",
     "total_code_bytes": 24581,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 31,
+      "rtti_vtable_method": 9
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AV?$NiTArray@PAUSINFO_ELEMENT@CMapInfo@CRadarWnd@@V?$NiTMallocInterface@PAUSINFO_ELEMENT@CMapInfo@CRadarWnd@@@@@@",
+      ".?AV?$NiTArray@PAUSScenePoint@CRadarWnd@@V?$NiTMallocInterface@PAUSScenePoint@CRadarWnd@@@@@@",
+      ".?AV?$NiTPrimitiveArray@PAUSINFO_ELEMENT@CMapInfo@CRadarWnd@@@@",
+      ".?AV?$NiTPrimitiveArray@PAUSScenePoint@CRadarWnd@@@@",
+      ".?AVCRadarWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11331,10 +12262,17 @@
     "max_addr": "0x0086a490",
     "total_code_bytes": 14179,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 25,
+      "rtti_vtable_method": 15
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCCancelBuffDlg@@",
+      ".?AVCMiniInfo@@",
+      ".?AVCMiniInfoPopupBuff@@",
+      ".?AVCRebirthCheckDlg@@",
+      ".?AVCTargetWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11359,10 +12297,17 @@
     "max_addr": "0x0086dd40",
     "total_code_bytes": 14052,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 15,
+      "game_or_engine": 25
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AV?$basic_ios@DU?$char_traits@D@std@@@std@@",
+      ".?AV?$num_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@",
+      ".?AVCOptionalLuckyBagConfirmWnd@@",
+      ".?AVCTargetWnd@@",
+      ".?AVfacet@locale@std@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11387,10 +12332,17 @@
     "max_addr": "0x0086ef00",
     "total_code_bytes": 4159,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 16,
+      "rtti_vtable_method": 24
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 8,
+    "rtti_sample": [
+      ".?AV?$basic_iostream@DU?$char_traits@D@std@@@std@@",
+      ".?AV?$basic_istream@DU?$char_traits@D@std@@@std@@",
+      ".?AV?$basic_ostream@DU?$char_traits@D@std@@@std@@",
+      ".?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@",
+      ".?AV?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11411,11 +12363,15 @@
     "max_addr": "0x0086fec0",
     "total_code_bytes": 3781,
     "categories": {
-      "game_or_engine": 39,
+      "rtti_vtable_method": 13,
+      "game_or_engine": 26,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AV?$ctype@D@std@@",
+      ".?AV?$numpunct@D@std@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11441,10 +12397,15 @@
     "total_code_bytes": 10644,
     "categories": {
       "named_symbol": 2,
-      "game_or_engine": 36
+      "rtti_vtable_method": 15,
+      "game_or_engine": 21
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AV?$num_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@",
+      ".?AVCElfCardConfirmDlg@@",
+      ".?AVCOptionalLuckyBagWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11469,10 +12430,17 @@
     "max_addr": "0x00876260",
     "total_code_bytes": 14029,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 16,
+      "game_or_engine": 24
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCConfirmDlg@@",
+      ".?AVCElfCardConfirmDlg@@",
+      ".?AVCElfCardModifyWnd@@",
+      ".?AVCElfSkillModifyWnd@@",
+      ".?AVCOtherEquipmentUI@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11497,10 +12465,17 @@
     "max_addr": "0x0087acb0",
     "total_code_bytes": 17733,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 19,
+      "game_or_engine": 21
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCCheckDeleteDlg@@",
+      ".?AVCCheckWriteDlg@@",
+      ".?AVCMessageBoardWnd@@",
+      ".?AVCMessageReadWnd@@",
+      ".?AVCMessageWriteWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11525,11 +12500,16 @@
     "max_addr": "0x0087cf40",
     "total_code_bytes": 7963,
     "categories": {
-      "game_or_engine": 39,
+      "game_or_engine": 30,
+      "rtti_vtable_method": 9,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCAchievementMonsterInfoWnd@@",
+      ".?AVCMessageBoardWnd@@",
+      ".?AVCSearchOptWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11554,11 +12534,14 @@
     "max_addr": "0x0087f1e0",
     "total_code_bytes": 8315,
     "categories": {
-      "game_or_engine": 35,
+      "game_or_engine": 30,
+      "rtti_vtable_method": 5,
       "named_symbol": 5
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCAchievementMonsterInfoWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11579,11 +12562,15 @@
     "max_addr": "0x00882350",
     "total_code_bytes": 12270,
     "categories": {
-      "game_or_engine": 36,
-      "named_symbol": 4
+      "game_or_engine": 29,
+      "named_symbol": 4,
+      "rtti_vtable_method": 7
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCAchievementMonsterInfoWnd@@",
+      ".?AVCBuyBackListWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11608,10 +12595,15 @@
     "max_addr": "0x00885c00",
     "total_code_bytes": 14850,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 9,
+      "game_or_engine": 31
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCBuyBackListWnd@@",
+      ".?AVCSearchListMgr@CSearchTeamWnd@@",
+      ".?AVCSearchTeamWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11634,11 +12626,17 @@
     "max_addr": "0x00888080",
     "total_code_bytes": 7902,
     "categories": {
-      "game_or_engine": 37,
+      "rtti_vtable_method": 4,
+      "game_or_engine": 33,
       "named_symbol": 3
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AUSFindMember@CSearchTeamWnd@@",
+      ".?AUSFriendMember@CFriendsWnd@@",
+      ".?AVCSearchTeamWnd@@",
+      ".?AVCTeamKindList@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11662,10 +12660,17 @@
     "max_addr": "0x0088c050",
     "total_code_bytes": 15835,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 23,
+      "rtti_vtable_method": 17
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCSearchTeamWnd@@",
+      ".?AVCShopSpellWnd@@",
+      ".?AVCSpellListWnd@@",
+      ".?AVCSpellOverviewWnd@@",
+      ".?AVCSpellSTWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11690,11 +12695,16 @@
     "max_addr": "0x00894710",
     "total_code_bytes": 25467,
     "categories": {
-      "game_or_engine": 36,
+      "rtti_vtable_method": 10,
+      "game_or_engine": 26,
       "named_symbol": 4
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCShopSpellWnd@@",
+      ".?AVCSpellListWnd@@",
+      ".?AVCSpellOverviewWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11719,11 +12729,16 @@
     "max_addr": "0x00897d30",
     "total_code_bytes": 13088,
     "categories": {
-      "game_or_engine": 38,
-      "named_symbol": 2
+      "game_or_engine": 22,
+      "named_symbol": 2,
+      "rtti_vtable_method": 16
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCElfTrainSendWnd@@",
+      ".?AVCUpanishadListWnd@@",
+      ".?AVCUpanishadWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11748,10 +12763,17 @@
     "max_addr": "0x0089b020",
     "total_code_bytes": 12507,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 19,
+      "game_or_engine": 21
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCMentorshipDlg@@",
+      ".?AVCMentorshipLVRewardWnd@@",
+      ".?AVCMentorshipWnd@@",
+      ".?AVCStudentListMgr@CMentorshipWnd@@",
+      ".?AVCUpanishadListWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11776,10 +12798,17 @@
     "max_addr": "0x0089eda0",
     "total_code_bytes": 15446,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 22,
+      "rtti_vtable_method": 18
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AUSFindMember@CSearchWnd@@",
+      ".?AUSStudentMember@CMentorshipWnd@@",
+      ".?AVCMentorshipDlg@@",
+      ".?AVCMentorshipWnd@@",
+      ".?AVCPartBreakingDropWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11804,10 +12833,16 @@
     "max_addr": "0x008a1120",
     "total_code_bytes": 8273,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 21,
+      "game_or_engine": 19
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCFamilyWishingWellWnd@@",
+      ".?AVCPostCardWnd@@",
+      ".?AVCRainbowRoadGameWnd@@",
+      ".?AVCTinyClockSetting@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11832,11 +12867,15 @@
     "max_addr": "0x008a26b0",
     "total_code_bytes": 5012,
     "categories": {
-      "game_or_engine": 36,
+      "game_or_engine": 30,
+      "rtti_vtable_method": 6,
       "named_symbol": 4
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCCommonInviteWnd@@",
+      ".?AVCRainbowRoadGameWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11858,10 +12897,14 @@
     "max_addr": "0x008a3a80",
     "total_code_bytes": 4928,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 12,
+      "game_or_engine": 28
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCCommonInviteWnd@@",
+      ".?AVCRainbowRoadTypeWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11886,10 +12929,15 @@
     "max_addr": "0x008a7fb0",
     "total_code_bytes": 16652,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 28,
+      "rtti_vtable_method": 12
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCLotteryGoSpecialWnd@@",
+      ".?AVCRainbowRoadDlg@@",
+      ".?AVCRainbowRoadTypeWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11914,10 +12962,15 @@
     "max_addr": "0x008ab3d0",
     "total_code_bytes": 13012,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 18,
+      "game_or_engine": 22
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCAutoAwakeWnd@@",
+      ".?AVCLotteryGoSpecialWnd@@",
+      ".?AVCStarComboWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11942,10 +12995,17 @@
     "max_addr": "0x008b0440",
     "total_code_bytes": 19691,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 20,
+      "game_or_engine": 20
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCAutoAwakeWnd@@",
+      ".?AVCAwakeWnd@@",
+      ".?AVCCheckToAwakeBindDlg@@",
+      ".?AVCCheckToAwakeDlg@@",
+      ".?AVCFullDressRoomWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11970,10 +13030,15 @@
     "max_addr": "0x008b3710",
     "total_code_bytes": 12522,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 26,
+      "rtti_vtable_method": 14
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCChairCombineWnd@@",
+      ".?AVCCheckChairCombineDlg@@",
+      ".?AVCFullDressRoomWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -11998,10 +13063,16 @@
     "max_addr": "0x008b7580",
     "total_code_bytes": 15736,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 25,
+      "rtti_vtable_method": 15
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCChairCombineWnd@@",
+      ".?AVCCheckChairCombineDlg@@",
+      ".?AVCWorldMapMenu@@",
+      ".?AVCWorldMapWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12026,10 +13097,16 @@
     "max_addr": "0x008baca0",
     "total_code_bytes": 12861,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 10,
+      "game_or_engine": 30
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCIEConfirmWnd@@",
+      ".?AVCItemExchangeWnd@@",
+      ".?AVCWorldMapMenu@@",
+      ".?AVCWorldMapWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12054,11 +13131,16 @@
     "max_addr": "0x008be2e0",
     "total_code_bytes": 13376,
     "categories": {
-      "game_or_engine": 39,
+      "game_or_engine": 24,
+      "rtti_vtable_method": 15,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCBeastsTowerRegisterDlg@@",
+      ".?AVCBeastsTowerRegisterWnd@@",
+      ".?AVCItemExchangeWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12083,10 +13165,17 @@
     "max_addr": "0x008c1f30",
     "total_code_bytes": 15072,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 25,
+      "rtti_vtable_method": 15
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AUSBeastsTowerMember@CBeastsTowerRegisterWnd@@",
+      ".?AVCBeastsTowerInfoWnd@@",
+      ".?AVCBeastsTowerListMgr@CBeastsTowerRegisterWnd@@",
+      ".?AVCBeastsTowerRegisterWnd@@",
+      ".?AVCElfRacingBuyCoinWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12111,10 +13200,16 @@
     "max_addr": "0x008c4540",
     "total_code_bytes": 9087,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 27,
+      "rtti_vtable_method": 13
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCElfRacingBuyCoinWnd@@",
+      ".?AVCElfRacingDlg@@",
+      ".?AVCElfRacingRewardWnd@@",
+      ".?AVCElfRacingWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12139,10 +13234,13 @@
     "max_addr": "0x008c98c0",
     "total_code_bytes": 20652,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 34,
+      "rtti_vtable_method": 6
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCElfRacingWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12190,10 +13288,17 @@
     "max_addr": "0x008cdb40",
     "total_code_bytes": 11496,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 18,
+      "rtti_vtable_method": 22
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCElfRacingWnd@@",
+      ".?AVCReturnCheckDlg@CSpellReturnWnd@@",
+      ".?AVCReturnSpellListWnd@@",
+      ".?AVCSpellReturnWnd@@",
+      ".?AVCSpellStorageWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12218,11 +13323,18 @@
     "max_addr": "0x008cfd60",
     "total_code_bytes": 8308,
     "categories": {
-      "game_or_engine": 36,
+      "game_or_engine": 25,
+      "rtti_vtable_method": 11,
       "named_symbol": 4
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AVCAskFamilyTransformDlg@@",
+      ".?AVCFBDeepfathomWnd@@",
+      ".?AVCReturnCheckDlg@CSpellReturnWnd@@",
+      ".?AVCReturnSpellListWnd@@",
+      ".?AVCSpellReturnWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12247,11 +13359,15 @@
     "max_addr": "0x008d1b30",
     "total_code_bytes": 7131,
     "categories": {
-      "game_or_engine": 38,
+      "game_or_engine": 34,
+      "rtti_vtable_method": 4,
       "named_symbol": 2
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCAskFamilyTransformDlg@@",
+      ".?AVCFamilyTransformWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12275,11 +13391,16 @@
     "max_addr": "0x008d4130",
     "total_code_bytes": 10327,
     "categories": {
-      "game_or_engine": 38,
-      "named_symbol": 2
+      "game_or_engine": 30,
+      "named_symbol": 2,
+      "rtti_vtable_method": 8
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCCheckRideCombineDlg@@",
+      ".?AVCFamilyTransformWnd@@",
+      ".?AVCRideCombineWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12304,10 +13425,17 @@
     "max_addr": "0x008d8460",
     "total_code_bytes": 16244,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 20,
+      "rtti_vtable_method": 20
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCArenaScoreWnd@@",
+      ".?AVCCheckRideCombineDlg@@",
+      ".?AVCNewArenaRewardWnd@@",
+      ".?AVCNewArenaScoreWnd@@",
+      ".?AVCRideCombineWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12332,10 +13460,17 @@
     "max_addr": "0x008db640",
     "total_code_bytes": 12237,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 19,
+      "game_or_engine": 21
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCArenaScoreWnd@@",
+      ".?AVCElfFightKingWnd@@",
+      ".?AVCIsleSummonWnd@@",
+      ".?AVCNewArenaRewardWnd@@",
+      ".?AVCNewArenaScoreWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12360,10 +13495,17 @@
     "max_addr": "0x008e2150",
     "total_code_bytes": 26253,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 28,
+      "rtti_vtable_method": 12
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCDecomposeCheckWnd@CElfSkillWnd@@",
+      ".?AVCElfFightKingWnd@@",
+      ".?AVCElfSkillWnd@@",
+      ".?AVCOblivionDlg@CElfSkillWnd@@",
+      ".?AVCRentShortcutWnd@CElfSkillWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12388,10 +13530,17 @@
     "max_addr": "0x008e58c0",
     "total_code_bytes": 13420,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 21,
+      "game_or_engine": 19
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 9,
+    "rtti_sample": [
+      ".?AVCCheckWnd@CRideTrainWnd@@",
+      ".?AVCDecomposeCheckWnd@CElfSkillWnd@@",
+      ".?AVCElfGladiatorWnd@@",
+      ".?AVCElfSkillWnd@@",
+      ".?AVCLevelUpDlg@CElfSkillWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12416,10 +13565,16 @@
     "max_addr": "0x008ead70",
     "total_code_bytes": 22222,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 17,
+      "game_or_engine": 23
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCCheckWnd@CRideTrainWnd@@",
+      ".?AVCDynamicEventWnd@@",
+      ".?AVCRideTrainWnd@@",
+      ".?AVCTypeListWnd@CRideTrainWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12444,11 +13599,15 @@
     "max_addr": "0x008ed720",
     "total_code_bytes": 10102,
     "categories": {
-      "game_or_engine": 36,
+      "game_or_engine": 31,
+      "rtti_vtable_method": 5,
       "named_symbol": 4
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCDynamicEventWnd@@",
+      ".?AVCElfSchoolResultWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12473,11 +13632,14 @@
     "max_addr": "0x008f0ff0",
     "total_code_bytes": 12940,
     "categories": {
-      "game_or_engine": 36,
+      "game_or_engine": 34,
+      "rtti_vtable_method": 2,
       "named_symbol": 4
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCElfSchoolResultWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12498,11 +13660,15 @@
     "max_addr": "0x008f3d63",
     "total_code_bytes": 10852,
     "categories": {
-      "game_or_engine": 36,
-      "named_symbol": 4
+      "game_or_engine": 30,
+      "named_symbol": 4,
+      "rtti_vtable_method": 6
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCElfSchoolResultWnd@@",
+      ".?AVCElfSchoolWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12527,11 +13693,14 @@
     "max_addr": "0x008f5740",
     "total_code_bytes": 6076,
     "categories": {
-      "game_or_engine": 32,
-      "named_symbol": 8
+      "game_or_engine": 31,
+      "named_symbol": 8,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCElfSchoolWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12553,10 +13722,17 @@
     "max_addr": "0x008f7d50",
     "total_code_bytes": 9489,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 19,
+      "rtti_vtable_method": 21
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCCheckToStrengthenTransferBindDlg@@",
+      ".?AVCCheckToStrengthenTransferDlg@@",
+      ".?AVCGameTimerWnd@@",
+      ".?AVCLotteryGoWnd@@",
+      ".?AVCStrengthenTransferWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12581,10 +13757,15 @@
     "max_addr": "0x008fb8b0",
     "total_code_bytes": 14198,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 28,
+      "rtti_vtable_method": 12
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCKusoCombineWnd@@",
+      ".?AVCLotteryGoWnd@@",
+      ".?AVCProgressWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12609,10 +13790,17 @@
     "max_addr": "0x008feac0",
     "total_code_bytes": 12013,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 18,
+      "rtti_vtable_method": 22
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AVCCheckToKusoCombineDlg@@",
+      ".?AVCIsleFishWnd@@",
+      ".?AVCIsleMineralWnd@@",
+      ".?AVCKusoCombineWnd@@",
+      ".?AVCPKPalaceWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12637,10 +13825,17 @@
     "max_addr": "0x00901d60",
     "total_code_bytes": 12863,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 16,
+      "game_or_engine": 24
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCIsleCattleWnd@@",
+      ".?AVCIsleFishWnd@@",
+      ".?AVCIsleMineralWnd@@",
+      ".?AVCIslePlantWnd@@",
+      ".?AVCReapWnd@CIsleCattleWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12665,10 +13860,17 @@
     "max_addr": "0x00906e40",
     "total_code_bytes": 20269,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 27,
+      "game_or_engine": 13
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AVCEnchantWnd@CIsleCattleWnd@@",
+      ".?AVCEnchantWnd@CIslePlantWnd@@",
+      ".?AVCIsleCattleWnd@@",
+      ".?AVCIsleFishWnd@@",
+      ".?AVCIsleMineralWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12693,10 +13895,17 @@
     "max_addr": "0x00907d60",
     "total_code_bytes": 3265,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 38,
+      "game_or_engine": 2
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 21,
+    "rtti_sample": [
+      ".?AVCCattle@CIslePasturageWnd@@",
+      ".?AVCFamilyCrop@@",
+      ".?AVCFish@CIsleFishGroundWnd@@",
+      ".?AVCFishGround@@",
+      ".?AVCIsleCattle@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12720,10 +13929,17 @@
     "max_addr": "0x0090cbc0",
     "total_code_bytes": 20904,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 34,
+      "game_or_engine": 6
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AVCFish@CIsleFishGroundWnd@@",
+      ".?AVCIsleFarmWnd@@",
+      ".?AVCIsleFishGroundWnd@@",
+      ".?AVCIslePasturageWnd@@",
+      ".?AVCIslePitWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12748,10 +13964,17 @@
     "max_addr": "0x0090f010",
     "total_code_bytes": 7993,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 19,
+      "game_or_engine": 21
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 11,
+    "rtti_sample": [
+      ".?AVCCattle@CIslePasturageWnd@@",
+      ".?AVCFish@CIsleFishGroundWnd@@",
+      ".?AVCIsleFarmWnd@@",
+      ".?AVCIsleFishGroundWnd@@",
+      ".?AVCIsleMatchWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12776,10 +13999,14 @@
     "max_addr": "0x00913de0",
     "total_code_bytes": 22095,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 24,
+      "rtti_vtable_method": 16
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCIsleCookWnd@@",
+      ".?AVCIsleMatchWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12804,11 +14031,17 @@
     "max_addr": "0x00917450",
     "total_code_bytes": 10803,
     "categories": {
-      "game_or_engine": 39,
+      "game_or_engine": 23,
+      "rtti_vtable_method": 16,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCIsleAutoFishingWnd@@",
+      ".?AVCIsleCookWnd@@",
+      ".?AVCIsleElfViewWnd@@",
+      ".?AVCIsleFishingWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12833,10 +14066,17 @@
     "max_addr": "0x0091a9c0",
     "total_code_bytes": 13919,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 24,
+      "game_or_engine": 16
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCFamilyFarmWnd@@",
+      ".?AVCFamilyHiredWnd@@",
+      ".?AVCIsleBulletinWnd@@",
+      ".?AVCIsleElfViewWnd@@",
+      ".?AVCSpecialBattlefieldWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12861,10 +14101,17 @@
     "max_addr": "0x0091e2d0",
     "total_code_bytes": 15352,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 21,
+      "rtti_vtable_method": 19
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 8,
+    "rtti_sample": [
+      ".?AVCBFTypeMenu@CSpecialBattlefieldWnd@@",
+      ".?AVCLvLimitMenu@CSpecialBattlefieldWnd@@",
+      ".?AVCOpList@CSBFSetWnd@@",
+      ".?AVCSBFInviteWnd@@",
+      ".?AVCSBFSGroupMenu@CSBFSetWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12889,11 +14136,18 @@
     "max_addr": "0x00920270",
     "total_code_bytes": 5429,
     "categories": {
-      "game_or_engine": 36,
+      "game_or_engine": 29,
+      "rtti_vtable_method": 7,
       "named_symbol": 4
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 31,
+    "rtti_sample": [
+      ".?AVCAudioSetWndPopUpMenu@@",
+      ".?AVCBFTypeMenu@CSpecialBattlefieldWnd@@",
+      ".?AVCBotPopElfMoodMenu@@",
+      ".?AVCChannelGroup@@",
+      ".?AVCChannelList@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12918,10 +14172,15 @@
     "max_addr": "0x009244c0",
     "total_code_bytes": 16270,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 12,
+      "game_or_engine": 28
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCDoubleCheckDlg@@",
+      ".?AVCFamilyElfAlterWnd@@",
+      ".?AVCTerritoryWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12947,10 +14206,15 @@
     "total_code_bytes": 9334,
     "categories": {
       "named_symbol": 4,
-      "game_or_engine": 36
+      "game_or_engine": 22,
+      "rtti_vtable_method": 14
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCElfBetWnd@@",
+      ".?AVCElfSearchWnd@@",
+      ".?AVCTerritoryWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -12975,10 +14239,16 @@
     "max_addr": "0x00929840",
     "total_code_bytes": 11169,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 22,
+      "rtti_vtable_method": 18
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCCoSitChairDlg@@",
+      ".?AVCElfBetWnd@@",
+      ".?AVCKickCoSitChairWnd@@",
+      ".?AVCRollWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13003,10 +14273,17 @@
     "max_addr": "0x0092c430",
     "total_code_bytes": 10529,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 14,
+      "game_or_engine": 26
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 32,
+    "rtti_sample": [
+      ".?AVCBattlefieldJoinWnd@@",
+      ".?AVCBattlefieldRewardWnd@@",
+      ".?AVCBeastsTowerInfoWnd@@",
+      ".?AVCChannelGroupContentWnd@@",
+      ".?AVCCoRideDlg@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13031,10 +14308,15 @@
     "max_addr": "0x00930030",
     "total_code_bytes": 15000,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 11,
+      "game_or_engine": 29
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCElfBoxingScheduleWnd@@",
+      ".?AVCElfBoxingWnd@@",
+      ".?AVCMissionBookWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13059,11 +14341,16 @@
     "max_addr": "0x00936cb0",
     "total_code_bytes": 26781,
     "categories": {
-      "game_or_engine": 39,
+      "rtti_vtable_method": 12,
+      "game_or_engine": 27,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCCharPasswordWnd@@",
+      ".?AVCElfBoxingWnd@@",
+      ".?AVCUseCharPasswordDlg@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13088,10 +14375,16 @@
     "max_addr": "0x0093a820",
     "total_code_bytes": 14553,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 32,
+      "rtti_vtable_method": 8
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCCharPasswordWnd@@",
+      ".?AVCElfTeamFightPlusLeaveWnd@@",
+      ".?AVCElfTeamFightPlusWnd@@",
+      ".?AVCUseCharPasswordDlg@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13116,10 +14409,16 @@
     "max_addr": "0x00944a60",
     "total_code_bytes": 42168,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 28,
+      "rtti_vtable_method": 12
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCElfTeamFightPlusJoinWnd@@",
+      ".?AVCElfTeamFightPlusReplyWnd@@",
+      ".?AVCElfTeamFightPlusWnd@@",
+      ".?AVCElfTypeMune@CElfTeamFightPlusWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13144,11 +14443,18 @@
     "max_addr": "0x009463c0",
     "total_code_bytes": 4298,
     "categories": {
-      "game_or_engine": 39,
+      "game_or_engine": 30,
+      "rtti_vtable_method": 9,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AVCElfTeamFightLeaveWnd@@",
+      ".?AVCElfTeamFightPlusJoinWnd@@",
+      ".?AVCElfTeamFightPlusLeaveWnd@@",
+      ".?AVCElfTeamFightPlusReplyWnd@@",
+      ".?AVCElfTeamFightPlusWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13173,10 +14479,15 @@
     "max_addr": "0x00951170",
     "total_code_bytes": 45056,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 31,
+      "rtti_vtable_method": 9
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCElfTeamFightJoinWnd@@",
+      ".?AVCElfTeamFightReplyWnd@@",
+      ".?AVCElfTeamFightWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13201,11 +14512,18 @@
     "max_addr": "0x00955860",
     "total_code_bytes": 15920,
     "categories": {
-      "game_or_engine": 39,
+      "rtti_vtable_method": 18,
+      "game_or_engine": 21,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 9,
+    "rtti_sample": [
+      ".?AVCElfTeamFightJoinWnd@@",
+      ".?AVCElfTeamFightLeaveWnd@@",
+      ".?AVCElfTeamFightReplyWnd@@",
+      ".?AVCElfTeamFightWnd@@",
+      ".?AVCElfUIWnd_Game@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13230,10 +14548,15 @@
     "max_addr": "0x00959360",
     "total_code_bytes": 14925,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 29,
+      "rtti_vtable_method": 11
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCElfDuelWnd@@",
+      ".?AVCElfUIWnd_Game@@",
+      ".?AVCLootRuleWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13258,10 +14581,17 @@
     "max_addr": "0x0095e380",
     "total_code_bytes": 20080,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 25,
+      "rtti_vtable_method": 15
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCElfDuelWnd@@",
+      ".?AVCFamilyFlagDlg@@",
+      ".?AVCFamilyFlagWnd@@",
+      ".?AVCRaidRequest@@",
+      ".?AVCRaidWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13286,10 +14616,16 @@
     "max_addr": "0x00962fe0",
     "total_code_bytes": 18035,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 30,
+      "rtti_vtable_method": 10
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCItemLockCheckWnd@@",
+      ".?AVCRaidRequest@@",
+      ".?AVCRaidWnd@@",
+      ".?AVCVirtualKBWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13314,10 +14650,17 @@
     "max_addr": "0x00965770",
     "total_code_bytes": 9485,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 22,
+      "rtti_vtable_method": 18
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCElfFaceChangeDecideWnd@@",
+      ".?AVCElfFaceChangeWnd@@",
+      ".?AVCFaceChangeDecideWnd@@",
+      ".?AVCFaceChangeWnd@@",
+      ".?AVCItemLockCheckWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13342,10 +14685,17 @@
     "max_addr": "0x00968b40",
     "total_code_bytes": 12875,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 17,
+      "game_or_engine": 23
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCBattlefieldJoinWnd@@",
+      ".?AVCBattlefieldResultWnd@@",
+      ".?AVCBattlefieldRewardWnd@@",
+      ".?AVCCheckRuneRemoveDlg@@",
+      ".?AVCFamilyCommentWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13370,10 +14720,17 @@
     "max_addr": "0x0096c8c0",
     "total_code_bytes": 14660,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 22,
+      "rtti_vtable_method": 18
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCBattlefieldDlg@@",
+      ".?AVCBattlefieldResultWnd@@",
+      ".?AVCBattlefieldWnd@@",
+      ".?AVCDuelDlg@@",
+      ".?AVCDuelWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13398,10 +14755,16 @@
     "max_addr": "0x00970200",
     "total_code_bytes": 14516,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 20,
+      "rtti_vtable_method": 20
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCCheckElfReturnDlg@@",
+      ".?AVCCombineWnd@@",
+      ".?AVCElfReturnWnd@@",
+      ".?AVCFamilyEditScheduleMsgWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13426,10 +14789,17 @@
     "max_addr": "0x00972f10",
     "total_code_bytes": 10720,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 24,
+      "game_or_engine": 16
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AVCCheckToCombineBindDlg@@",
+      ".?AVCCheckToStrengthenBindDlg@@",
+      ".?AVCCheckToStrengthenDlg@@",
+      ".?AVCCombineWnd@@",
+      ".?AVCCreateCharacterWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13454,10 +14824,15 @@
     "max_addr": "0x00976330",
     "total_code_bytes": 12974,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 32,
+      "rtti_vtable_method": 8
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCCreateCharacterWnd@@",
+      ".?AVCDeleteCharDlg@@",
+      ".?AVCSelectCharacterWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13482,11 +14857,18 @@
     "max_addr": "0x009797d0",
     "total_code_bytes": 12659,
     "categories": {
-      "game_or_engine": 39,
+      "game_or_engine": 26,
+      "rtti_vtable_method": 13,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCDeleteCharDlg@@",
+      ".?AVCRenameDlg@@",
+      ".?AVCSelectCharDlg@@",
+      ".?AVCSelectCharacterWnd@@",
+      ".?AVCWorldServerListWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13511,10 +14893,17 @@
     "max_addr": "0x0097cdb0",
     "total_code_bytes": 12959,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 28,
+      "rtti_vtable_method": 12
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AUSWorldServerList@@",
+      ".?AUSWorldStreamList@@",
+      ".?AVCListMgr@CWorldServerListWnd@@",
+      ".?AVCLoginDlg@@",
+      ".?AVCLoginWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13539,10 +14928,16 @@
     "max_addr": "0x009819b0",
     "total_code_bytes": 18752,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 21,
+      "rtti_vtable_method": 19
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCLoginDlg@@",
+      ".?AVCLoginWnd@@",
+      ".?AVCSetCadreWnd@@",
+      ".?AVCSetPrivilegeWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13567,10 +14962,16 @@
     "max_addr": "0x009857b0",
     "total_code_bytes": 15450,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 23,
+      "rtti_vtable_method": 17
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCLogoutDlg@@",
+      ".?AVCQuestWnd@@",
+      ".?AVCSetCadreWnd@@",
+      ".?AVCSpellLearnWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13595,10 +14996,15 @@
     "max_addr": "0x00988920",
     "total_code_bytes": 14044,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 13,
+      "game_or_engine": 27
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCInviteRequest@@",
+      ".?AVCQuestWnd@@",
+      ".?AVCTeamWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13623,10 +15029,16 @@
     "max_addr": "0x0098ccc0",
     "total_code_bytes": 14794,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 31,
+      "rtti_vtable_method": 9
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCInvitByNameDlg@@",
+      ".?AVCInviteRequest@@",
+      ".?AVCShopWnd@@",
+      ".?AVCTeamWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13651,10 +15063,17 @@
     "max_addr": "0x009912a0",
     "total_code_bytes": 17120,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 25,
+      "rtti_vtable_method": 15
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCCursorRepair@@",
+      ".?AVCSetPVPWnd@@",
+      ".?AVCShopBuyConfirmWnd@@",
+      ".?AVCShopCheckConformWnd@@",
+      ".?AVCShopWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13679,10 +15098,17 @@
     "max_addr": "0x009937f0",
     "total_code_bytes": 9243,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 31,
+      "rtti_vtable_method": 9
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 35,
+    "rtti_sample": [
+      ".?AVCAudioSetWndPopUpMenu@@",
+      ".?AVCBFTypeMenu@CSpecialBattlefieldWnd@@",
+      ".?AVCBotPopElfMoodMenu@@",
+      ".?AVCChannelGroup@@",
+      ".?AVCChannelGroupContentWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13707,10 +15133,17 @@
     "max_addr": "0x00995960",
     "total_code_bytes": 7966,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 28,
+      "rtti_vtable_method": 12
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 15,
+    "rtti_sample": [
+      ".?AVCAuctionBuyList@CAuctionBuyWnd@@",
+      ".?AVCAuctionSellList@CAuctionSellWnd@@",
+      ".?AVCBeastsTowerListMgr@CBeastsTowerRegisterWnd@@",
+      ".?AVCElfGamesWnd@@",
+      ".?AVCList@CFamilyWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13735,10 +15168,17 @@
     "max_addr": "0x009997f0",
     "total_code_bytes": 15500,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 10,
+      "rtti_vtable_method": 30
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCAutoAcceptMissionWnd@@",
+      ".?AVCQuest@@",
+      ".?AVCQuestLogWnd@@",
+      ".?AVCQuestTraceWnd@@",
+      ".?AVCQuestWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13763,10 +15203,17 @@
     "max_addr": "0x0099ce00",
     "total_code_bytes": 12399,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 12,
+      "game_or_engine": 28
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 15,
+    "rtti_sample": [
+      ".?AVCAutoAcceptMissionWnd@@",
+      ".?AVCElfBoxingScheduleWnd@@",
+      ".?AVCElfBoxingWnd@@",
+      ".?AVCElfDuelWnd@@",
+      ".?AVCElfTeamFightPlusWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13791,10 +15238,13 @@
     "max_addr": "0x009a7390",
     "total_code_bytes": 39682,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 39,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCGameTipDetail@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13819,10 +15269,14 @@
     "max_addr": "0x009b4840",
     "total_code_bytes": 20634,
     "categories": {
-      "game_or_engine": 39
+      "game_or_engine": 33,
+      "rtti_vtable_method": 6
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCGameTipDetail@@",
+      ".?AVCTipWindow@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13847,10 +15301,17 @@
     "max_addr": "0x009b7940",
     "total_code_bytes": 10929,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 16,
+      "rtti_vtable_method": 24
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AVCAchievement@@",
+      ".?AVCAchievementWnd@@",
+      ".?AVCFamilyAchievementWnd@@",
+      ".?AVCTipWindow@@",
+      ".?AVCUISetingWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13875,10 +15336,17 @@
     "max_addr": "0x009b9650",
     "total_code_bytes": 7014,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 18,
+      "game_or_engine": 22
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 5,
+    "rtti_sample": [
+      ".?AVCAudioSetWnd@@",
+      ".?AVCAudioSetWndPopUpMenu@@",
+      ".?AVCUISetingWnd@@",
+      ".?AVCVideoSetWnd@@",
+      ".?AVITabEvent@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13902,10 +15370,14 @@
     "max_addr": "0x009bb900",
     "total_code_bytes": 7930,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 9,
+      "game_or_engine": 31
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCPopUpMenu@@",
+      ".?AVCVideoSetWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13930,11 +15402,14 @@
     "max_addr": "0x009bde20",
     "total_code_bytes": 8989,
     "categories": {
-      "game_or_engine": 37,
-      "named_symbol": 3
+      "game_or_engine": 36,
+      "named_symbol": 3,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCUIMgr@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13959,10 +15434,17 @@
     "max_addr": "0x009bf490",
     "total_code_bytes": 5407,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 35,
+      "rtti_vtable_method": 5
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 448,
+    "rtti_sample": [
+      ".?AV?$TSingleton@VCDragManager@@@@",
+      ".?AVCAchievementMonsterInfoWnd@@",
+      ".?AVCAchievementWnd@@",
+      ".?AVCActivitiesWnd@@",
+      ".?AVCAddCharNumWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -13987,10 +15469,17 @@
     "max_addr": "0x009c0c40",
     "total_code_bytes": 5803,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 21,
+      "rtti_vtable_method": 19
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 461,
+    "rtti_sample": [
+      ".?AVCAchievementMonsterInfoWnd@@",
+      ".?AVCAchievementWnd@@",
+      ".?AVCActivitiesWnd@@",
+      ".?AVCAddCharNumWnd@@",
+      ".?AVCAddDlg@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -14015,10 +15504,15 @@
     "max_addr": "0x009c1c40",
     "total_code_bytes": 4028,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 23,
+      "rtti_vtable_method": 17
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCButton@@",
+      ".?AVCContainerWnd@@",
+      ".?AVCSlot@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -14043,10 +15537,17 @@
     "max_addr": "0x009c41d0",
     "total_code_bytes": 8850,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 11,
+      "game_or_engine": 29
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 14,
+    "rtti_sample": [
+      ".?AVCButton@@",
+      ".?AVCContainerWnd@@",
+      ".?AVCEdit@@",
+      ".?AVCNineWnd@@",
+      ".?AVCPicture@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -14071,10 +15572,17 @@
     "max_addr": "0x009c5a90",
     "total_code_bytes": 6861,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 17,
+      "game_or_engine": 23
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 14,
+    "rtti_sample": [
+      ".?AVCButton@@",
+      ".?AVCContainerWnd@@",
+      ".?AVCEdit@@",
+      ".?AVCNineWnd@@",
+      ".?AVCPicture@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -14097,10 +15605,13 @@
     "max_addr": "0x009c9c20",
     "total_code_bytes": 15748,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 37,
+      "rtti_vtable_method": 3
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCEdit@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -14125,11 +15636,15 @@
     "max_addr": "0x009cbc20",
     "total_code_bytes": 7536,
     "categories": {
-      "game_or_engine": 36,
-      "named_symbol": 4
+      "game_or_engine": 33,
+      "named_symbol": 4,
+      "rtti_vtable_method": 3
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCEdit@@",
+      ".?AVCText@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -14152,11 +15667,15 @@
     "max_addr": "0x009cdba0",
     "total_code_bytes": 7971,
     "categories": {
-      "game_or_engine": 39,
+      "game_or_engine": 25,
+      "rtti_vtable_method": 14,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCProgressBar@@",
+      ".?AVCText@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -14181,10 +15700,17 @@
     "max_addr": "0x009d0810",
     "total_code_bytes": 10669,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 27,
+      "rtti_vtable_method": 13
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 164,
+    "rtti_sample": [
+      ".?AVCAddCharNumWnd@@",
+      ".?AVCAddDlg@@",
+      ".?AVCAddElfWnd@@",
+      ".?AVCApplyCheckDlg@CRaceTeamRecordWnd@@",
+      ".?AVCArenaCheckDlg@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -14209,10 +15735,15 @@
     "max_addr": "0x009d2b30",
     "total_code_bytes": 8251,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 31,
+      "rtti_vtable_method": 9
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCIME@@",
+      ".?AVCPicture@@",
+      ".?AVCScreenFrameWnd@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -14237,10 +15768,14 @@
     "max_addr": "0x009d4690",
     "total_code_bytes": 6865,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 32,
+      "rtti_vtable_method": 8
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCTextCursor@@",
+      ".?AVCTrackBar@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -14264,10 +15799,16 @@
     "max_addr": "0x009d5aa0",
     "total_code_bytes": 4366,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 13,
+      "game_or_engine": 27
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCGameTipDetail@@",
+      ".?AVCTab@@",
+      ".?AVCTipInfoDetail@@",
+      ".?AVCTrackBar@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -14292,10 +15833,17 @@
     "max_addr": "0x009d7930",
     "total_code_bytes": 7292,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 27,
+      "rtti_vtable_method": 13
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AUSDETAIL_TIPS_ENCHANT@@",
+      ".?AUSDETAIL_TIPS_UI@@",
+      ".?AVCNineWnd@@",
+      ".?AVCTipInfoDetail@@",
+      ".?AVCTipInfoMini@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -14320,10 +15868,17 @@
     "max_addr": "0x009d9050",
     "total_code_bytes": 5514,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 25,
+      "rtti_vtable_method": 15
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 14,
+    "rtti_sample": [
+      ".?AVCButtonAttribute@@",
+      ".?AVCContainerAttribute@@",
+      ".?AVCControlAttribute@@",
+      ".?AVCEditAttribute@@",
+      ".?AVCEditBoxAttribute@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -14348,10 +15903,17 @@
     "max_addr": "0x009da5b0",
     "total_code_bytes": 4950,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 14,
+      "game_or_engine": 26
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 10,
+    "rtti_sample": [
+      ".?AVCContainerAttribute@@",
+      ".?AVCControlAttribute@@",
+      ".?AVCWndRootAttribute@@",
+      ".?AVTiXmlComment@@",
+      ".?AVTiXmlDeclaration@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -14376,10 +15938,16 @@
     "max_addr": "0x009db5c0",
     "total_code_bytes": 3630,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 35,
+      "rtti_vtable_method": 5
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVTiXmlComment@@",
+      ".?AVTiXmlDocument@@",
+      ".?AVTiXmlElement@@",
+      ".?AVTiXmlUnknown@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -14402,10 +15970,17 @@
     "max_addr": "0x009dcf40",
     "total_code_bytes": 6184,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 27,
+      "rtti_vtable_method": 13
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVTiXmlComment@@",
+      ".?AVTiXmlDeclaration@@",
+      ".?AVTiXmlDocument@@",
+      ".?AVTiXmlPrinter@@",
+      ".?AVTiXmlText@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -14430,10 +16005,17 @@
     "max_addr": "0x009ddc40",
     "total_code_bytes": 2817,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 29,
+      "rtti_vtable_method": 11
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 8,
+    "rtti_sample": [
+      ".?AVTiXmlAttribute@@",
+      ".?AVTiXmlBase@@",
+      ".?AVTiXmlComment@@",
+      ".?AVTiXmlDeclaration@@",
+      ".?AVTiXmlElement@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -14452,11 +16034,18 @@
     "max_addr": "0x009e07d0",
     "total_code_bytes": 10673,
     "categories": {
-      "game_or_engine": 39,
+      "rtti_vtable_method": 17,
+      "game_or_engine": 22,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 9,
+    "rtti_sample": [
+      ".?AVCEditAttribute@@",
+      ".?AVTiXmlAttribute@@",
+      ".?AVTiXmlComment@@",
+      ".?AVTiXmlDeclaration@@",
+      ".?AVTiXmlDocument@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -14481,11 +16070,16 @@
     "max_addr": "0x009e2030",
     "total_code_bytes": 6156,
     "categories": {
-      "game_or_engine": 38,
-      "named_symbol": 2
+      "game_or_engine": 32,
+      "named_symbol": 2,
+      "rtti_vtable_method": 6
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCEditBoxAttribute@@",
+      ".?AVCSingleLineEditAttribute@@",
+      ".?AVCTrackBarAttribute@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -15287,10 +16881,15 @@
     "max_addr": "0x00a29810",
     "total_code_bytes": 10524,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 37,
+      "rtti_vtable_method": 3
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCBinStream@lapis@@",
+      ".?AVCInBinStream@lapis@@",
+      ".?AVCOutBinStream@lapis@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -15419,11 +17018,14 @@
     "total_code_bytes": 2439,
     "categories": {
       "named_symbol": 10,
-      "game_or_engine": 29,
+      "game_or_engine": 28,
+      "rtti_vtable_method": 1,
       "crt_stl": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AV_Locimp@locale@std@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -15802,11 +17404,15 @@
     "max_addr": "0x00a48407",
     "total_code_bytes": 6606,
     "categories": {
-      "game_or_engine": 39,
-      "named_symbol": 1
+      "game_or_engine": 33,
+      "named_symbol": 1,
+      "rtti_vtable_method": 6
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCNetworkCloseEvent@lapis@@",
+      ".?AVCTCPSecureConnection@lapis@@"
+    ],
     "opcode_count": 6,
     "opcode_sample": [
       "LOGIN:0x0003(S2C).t_exec",
@@ -15837,10 +17443,14 @@
     "max_addr": "0x00a494b0",
     "total_code_bytes": 3705,
     "categories": {
-      "game_or_engine": 40
+      "rtti_vtable_method": 7,
+      "game_or_engine": 33
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVCNetworkLostEvent@lapis@@",
+      ".?AVCTCPSecureConnection@lapis@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -15862,11 +17472,16 @@
     "max_addr": "0x00a4a4e0",
     "total_code_bytes": 4714,
     "categories": {
-      "game_or_engine": 39,
+      "game_or_engine": 34,
+      "rtti_vtable_method": 5,
       "named_symbol": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCNetChannel@lapis@@",
+      ".?AVCNetworkCloseEvent@lapis@@",
+      ".?AVCTCPSecureConnection@lapis@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -15889,10 +17504,13 @@
     "max_addr": "0x00a4b820",
     "total_code_bytes": 3639,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 24,
+      "rtti_vtable_method": 16
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCNetChannel@lapis@@"
+    ],
     "opcode_count": 11,
     "opcode_sample": [
       "ZONE:0x0000(C2S).ctor",
@@ -17233,10 +18851,17 @@
     "max_addr": "0x00a77cc0",
     "total_code_bytes": 2198,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 39,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 347,
+    "rtti_sample": [
+      ".?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@",
+      ".?AV?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@",
+      ".?AVCAchievementWnd@@",
+      ".?AVCActivitiesWnd@@",
+      ".?AVCAddCharNumWnd@@"
+    ],
     "opcode_count": 600,
     "opcode_sample": [
       "LOGIN:0x0000(C2S).t_deser",
@@ -17681,10 +19306,13 @@
     "max_addr": "0x00a85a30",
     "total_code_bytes": 3037,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 36,
+      "rtti_vtable_method": 4
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCNetChannel@lapis@@"
+    ],
     "opcode_count": 8,
     "opcode_sample": [
       "ZONE:0x0104(S2C).t_ser",
@@ -17709,10 +19337,13 @@
     "max_addr": "0x00a87ab0",
     "total_code_bytes": 7328,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 35,
+      "rtti_vtable_method": 5
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCNetChannel@lapis@@"
+    ],
     "opcode_count": 6,
     "opcode_sample": [
       "ZONE:0x0156(S2C).ctor",
@@ -17966,10 +19597,13 @@
     "max_addr": "0x00aa0a50",
     "total_code_bytes": 6314,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 39,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCNetChannel@lapis@@"
+    ],
     "opcode_count": 5,
     "opcode_sample": [
       "ZONE:0x023a(S2C).ctor",
@@ -18166,11 +19800,18 @@
     "max_addr": "0x00ad0470",
     "total_code_bytes": 11120,
     "categories": {
-      "game_or_engine": 36,
-      "named_symbol": 4
+      "game_or_engine": 35,
+      "named_symbol": 4,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCCaptchaReturnEvent@@",
+      ".?AVCCountdownMsgEvent@@",
+      ".?AVCElfGamesWndCloseEvent@@",
+      ".?AVCRaceTeamInviteEvent@@",
+      ".?AVCRainbowRoadDlgEvent@@"
+    ],
     "opcode_count": 4,
     "opcode_sample": [
       "ZONE:0x0195(S2C).t_deser",
@@ -18194,10 +19835,17 @@
     "max_addr": "0x00ad1600",
     "total_code_bytes": 3063,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 39,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AUSCreateParam@CSceneEffect@@",
+      ".?AVCCountdownMsgEvent@@",
+      ".?AVCNE_CW_ClientUpdateFamilyMember@lapis@@",
+      ".?AVCNE_CZ_ClientDisplayChar@lapis@@",
+      ".?AVCNE_CZ_ClientSeeMob@lapis@@"
+    ],
     "opcode_count": 27,
     "opcode_sample": [
       "ZONE:0x00fe(S2C).t_exec",
@@ -18615,11 +20263,14 @@
     "max_addr": "0x00afa710",
     "total_code_bytes": 22319,
     "categories": {
-      "game_or_engine": 38,
-      "named_symbol": 2
+      "game_or_engine": 37,
+      "named_symbol": 2,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCNE_CZ_ClientDisplayChar@lapis@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -19082,10 +20733,13 @@
     "total_code_bytes": 10622,
     "categories": {
       "named_symbol": 2,
-      "game_or_engine": 38
+      "game_or_engine": 37,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCNE_CW_ClientUpdateFamilyMember@lapis@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -19548,10 +21202,14 @@
     "max_addr": "0x00b3ce20",
     "total_code_bytes": 9120,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 39,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 2,
+    "rtti_sample": [
+      ".?AVfailure@ios_base@std@@",
+      ".?AVruntime_error@std@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -20149,11 +21807,14 @@
     "max_addr": "0x00b87670",
     "total_code_bytes": 8343,
     "categories": {
-      "game_or_engine": 39,
-      "named_symbol": 1
+      "game_or_engine": 38,
+      "named_symbol": 1,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCCaptchaReturnEvent@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -20200,10 +21861,13 @@
     "max_addr": "0x00b8d000",
     "total_code_bytes": 19759,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 39,
+      "rtti_vtable_method": 1
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 1,
+    "rtti_sample": [
+      ".?AVCNE_CZ_ClientSeeMob@lapis@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -20228,10 +21892,17 @@
     "max_addr": "0x00b8f990",
     "total_code_bytes": 9143,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 38,
+      "rtti_vtable_method": 2
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 6,
+    "rtti_sample": [
+      ".?AVCFamilyCrop@@",
+      ".?AVCFishGround@@",
+      ".?AVCIsleCattle@@",
+      ".?AVCIsleMineral@@",
+      ".?AVCIslePlant@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -20256,10 +21927,16 @@
     "max_addr": "0x00b92330",
     "total_code_bytes": 10007,
     "categories": {
-      "game_or_engine": 40
+      "game_or_engine": 36,
+      "rtti_vtable_method": 4
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 4,
+    "rtti_sample": [
+      ".?AVCCountdownMsgEvent@@",
+      ".?AVCElfGamesWndCloseEvent@@",
+      ".?AVCRainbowRoadDlgEvent@@",
+      ".?AVCRollItemReturnEvent@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -20363,11 +22040,16 @@
     "max_addr": "0x00ba07a0",
     "total_code_bytes": 4522,
     "categories": {
-      "game_or_engine": 37,
+      "game_or_engine": 36,
+      "rtti_vtable_method": 1,
       "named_symbol": 3
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 3,
+    "rtti_sample": [
+      ".?AVCEvent@lapis@@",
+      ".?AVCNetEvent@lapis@@",
+      ".?AVCSceneEffectDieEvent@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [
@@ -20637,12 +22319,19 @@
     "max_addr": "0x00bb856a",
     "total_code_bytes": 5978,
     "categories": {
-      "game_or_engine": 31,
+      "game_or_engine": 27,
       "named_symbol": 3,
+      "rtti_vtable_method": 4,
       "crt_stl": 6
     },
-    "rtti_count": 0,
-    "rtti_sample": [],
+    "rtti_count": 7,
+    "rtti_sample": [
+      ".?AVCLogger@lapis@@",
+      ".?AVTiXmlComment@@",
+      ".?AVTiXmlDeclaration@@",
+      ".?AVTiXmlDocument@@",
+      ".?AVTiXmlElement@@"
+    ],
     "opcode_count": 0,
     "opcode_sample": [],
     "top_funcs": [

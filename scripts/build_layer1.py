@@ -1,39 +1,64 @@
 #!/usr/bin/env python3
 """
 build_layer1.py — Deterministic, zero-rounding Layer 1 extractor for GrandFantasia.exe (32-bit)
-decompiled codebase + client64 parity cross-reference.
-
-Produces structured Markdown, JSON, and CSV artifacts under <OUT_DIR>/layer1/
-and a GitHub Pages index (index.html, README.md, llms.txt) for Web AI consumption.
+decompiled codebase + client64 (src + libs) parity cross-reference.
 """
 
 import csv
 import json
 import os
 import re
-import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
 GF_ROOT = Path(r"E:\GAMES\074\gf_decompiled")
-CLIENT64_SRC = Path(r"E:\GAMES\074\re-project\client64\src")
+CLIENT64_ROOT = Path(r"E:\GAMES\074\re-project\client64")
+CLIENT64_SRC = CLIENT64_ROOT / "src"
+CLIENT64_LIBS = CLIENT64_ROOT / "libs"
 OUT_ROOT = Path(r"E:\GAMES\074\gf-decompiled-atlas")
 LAYER1_DIR = OUT_ROOT / "layer1"
 
 BATCH_HEADER_RE = re.compile(r"^// --- (.+?) @ ([0-9a-fA-F]+) \((\d+) bytes\) ---$")
 CALL_RE = re.compile(r"\b((?:FUN_|LAB_|thunk_FUN_|__)[0-9a-zA-Z_]+)\s*\(")
 HEX_CONST_RE = re.compile(r"\b0x[0-9a-fA-F]{3,8}\b")
+STRING_LIT_RE = re.compile(r'"(?:\\.|[^"\\])*"')
+RAW_STRING_RE = re.compile(r'R"([A-Za-z0-9_]*)\(.*?\)\1"', re.DOTALL)
 FLOAT_CONST_RE = re.compile(r"(?<![\w.])\d+\.\d+(?:[eE][+-]?\d+)?[fF]?\b")
-CLIENT64_OPCODE_RE = re.compile(r"\b0x[0-9a-fA-F]{2,4}\b")
-CLIENT64_FUNC_RE = re.compile(r"^(?:static\s+|inline\s+|virtual\s+)?[\w:*&<>\s]+\b([A-Za-z_]\w*(?:::[A-Za-z_]\w*)?)\s*\([^;]*\)\s*(?:const\s*)?\{", re.MULTILINE)
-CLIENT64_TYPE_RE = re.compile(r"^\s*(?:struct|class|enum(?:\s+class)?)\s+([A-Za-z_]\w*)", re.MULTILINE)
+CLIENT64_OPCODE_RE = re.compile(r"\b0x[0-9a-fA-F]{4}\b")
+CLIENT64_FUNC_RE = re.compile(
+    r"^(?:static\s+|inline\s+|virtual\s+|constexpr\s+)*"
+    r"(?:const\s+)?[A-Za-z_][\w:<>,\s*&]*\b([A-Za-z_]\w*(?:::[A-Za-z_]\w*)?)\s*\([^;{}]*\)\s*(?:const\s*)?(?:noexcept\s*)?(?:override\s*)?\{",
+    re.MULTILINE,
+)
+CLIENT64_TYPE_RE = re.compile(
+    r"^\s*(?:struct|class|enum(?:\s+class)?)\s+(?:alignas\([^)]*\)\s+)?([A-Za-z_]\w*)\b",
+    re.MULTILINE,
+)
+CPP_KEYWORDS = {
+    "if", "else", "for", "while", "switch", "case", "catch", "try", "do",
+    "return", "sizeof", "alignof", "alignas", "decltype", "static_assert",
+    "constexpr", "consteval", "constinit", "register", "namespace", "using",
+    "typedef", "struct", "class", "enum", "union", "template", "typename",
+    "public", "private", "protected", "operator", "new", "delete", "throw",
+}
+HLSL_STRUCT_NAMES = {"VSIn", "VSOut", "PSIn", "PSOut"}
 
 
 def classify_function(name: str, addr_int: int, rtti_funcs: set) -> str:
     if name.startswith("thunk_"):
         return "thunk"
-    if any(name.startswith(p) for p in ("__crt", "_crt", "__security", "_RTC", "__SEH", "_SEH", "__alloca", "_chkstk", "__ftol", "_ftol", "__aulldiv", "__alldiv", "__allmul", "__aullrem", "__allrem", "_memcpy", "_memset", "_memmove", "_malloc", "_free", "_realloc", "_printf", "_sprintf", "_fopen", "_fclose", "_fread", "_fwrite", "_strlen", "_strcmp", "_strcpy", "_strcat", "_atoi", "_strtol", "___", "__")):
+    if any(
+        name.startswith(p)
+        for p in (
+            "__crt", "_crt", "__security", "_RTC", "__SEH", "_SEH", "__alloca",
+            "_chkstk", "__ftol", "_ftol", "__aulldiv", "__alldiv", "__allmul",
+            "__aullrem", "__allrem", "_memcpy", "_memset", "_memmove", "_malloc",
+            "_free", "_realloc", "_printf", "_sprintf", "_fopen", "_fclose",
+            "_fread", "_fwrite", "_strlen", "_strcmp", "_strcpy", "_strcat",
+            "_atoi", "_strtol", "___", "__",
+        )
+    ):
         return "crt_stl"
     if not name.startswith("FUN_"):
         if "Ni" in name or "Gamebryo" in name:
@@ -41,32 +66,47 @@ def classify_function(name: str, addr_int: int, rtti_funcs: set) -> str:
         return "named_symbol"
     if addr_int in rtti_funcs:
         return "rtti_vtable_method"
-    # Typical MSVC binary layout heuristics (kept purely as tag, exact addr always preserved)
     if 0x004E0000 <= addr_int <= 0x00520000:
         return "crt_range_candidate"
     return "game_or_engine"
 
 
 def classify_rtti_class(mangled: str) -> str:
-    if "@std@@" in mangled:
+    # 1. Stdlib & runtime memory allocators first
+    if "@std@@" in mangled or "bad_alloc" in mangled or ".?AVexception@" in mangled or ".?AVtype_info@" in mangled:
         return "stdlib"
-    if "Ni" in mangled and (".?AVNi" in mangled or ".?AUNi" in mangled or "NiT" in mangled):
+    if any(k in mangled for k in ("TCMalloc", "MallocExtension", "SysAllocator", "VirtualSysAllocator", "PageHeap")):
+        return "memory_runtime"
+    # 2. Network protocol (lapis, CNC_*, CNE_*) BEFORE ui_wnd/world_scene/entity_actor
+    if any(k in mangled for k in ("@lapis@@", "INetCommand", "CNC_", "CNE_", "NetEvent", "BinStream", "Socket", "Protocol", "Packet", "NetSession")):
+        if "CLogger@lapis" not in mangled:
+            return "network"
+    # 3. VFS / Storage / XML / Logging / Anti-cheat containers
+    if any(k in mangled for k in ("PackCtrl", "PkgFileInfo", "PkgSplitInfo", "TinyMap", "TinyVMap", "CCrc32", "TiXml", "CLogger", "IllegalPlugin", "?$List@")):
+        return "vfs_storage_infra"
+    # 4. Gamebryo engine classes
+    if ".?AVNi" in mangled or ".?AUNi" in mangled or "NiT" in mangled:
         return "gamebryo_ni"
-    if "Wnd" in mangled or "UI" in mangled or "Dialog" in mangled or "Button" in mangled or "List" in mangled or "Edit" in mangled or "Frame" in mangled:
+    # 5. UI windows & controls
+    if any(k in mangled for k in ("Wnd", "UI@", "Dialog", "Dlg@", "Button", "Edit@", "Frame", "Cursor")):
         return "ui_wnd"
-    if "Net" in mangled or "Packet" in mangled or "Msg" in mangled or "Socket" in mangled or "Session" in mangled or "Protocol" in mangled:
-        return "network"
-    if "Scene" in mangled or "Map" in mangled or "Terrain" in mangled or "World" in mangled or "Zone" in mangled or "Camera" in mangled or "Light" in mangled:
-        return "world_scene"
-    if "Char" in mangled or "Actor" in mangled or "Player" in mangled or "Npc" in mangled or "Mob" in mangled or "Monster" in mangled or "Pet" in mangled or "Elf" in mangled or "Sprite" in mangled:
-        return "entity_actor"
-    if "Item" in mangled or "Skill" in mangled or "Quest" in mangled or "Buff" in mangled or "Guild" in mangled or "Trade" in mangled or "Shop" in mangled or "Auction" in mangled:
-        return "gameplay_systems"
-    if "Sound" in mangled or "Audio" in mangled or "Music" in mangled or "Miles" in mangled:
+    # 6. Audio
+    if any(k in mangled for k in ("Sound", "Audio", "Music", "Miles")):
         return "audio"
-    if "Effect" in mangled or "Particle" in mangled or "Shader" in mangled or "Render" in mangled or "Texture" in mangled or "Mesh" in mangled:
+    # 7. World / Scene / Map
+    if any(k in mangled for k in ("Scene", "Map", "Terrain", "World", "Zone", "Camera", "Light")):
+        return "world_scene"
+    # 8. Entities / Actors
+    if any(k in mangled for k in ("Char", "Actor", "Player", "Npc", "Mob", "Monster", "Pet", "Elf", "Sprite", "LifeEntity", "GameObj")):
+        return "entity_actor"
+    # 9. Gameplay systems
+    if any(k in mangled for k in ("Item", "Skill", "Quest", "Buff", "Guild", "Family", "Trade", "Shop", "Auction", "Isle", "Race", "Battlefield")):
+        return "gameplay_systems"
+    # 10. Graphics / FX
+    if any(k in mangled for k in ("Effect", "Particle", "Shader", "Render", "Texture", "Mesh")):
         return "graphics_fx"
-    if "Manager" in mangled or "Mgr" in mangled or "System" in mangled or "Factory" in mangled:
+    # 11. Managers / Core
+    if any(k in mangled for k in ("Manager", "Mgr", "System", "Factory")):
         return "managers_core"
     return "other_game"
 
@@ -75,7 +115,6 @@ def load_metadata():
     meta_dir = GF_ROOT / "metadata"
     meta = {}
 
-    # functions.csv
     funcs_meta = {}
     with open(meta_dir / "functions.csv", "r", encoding="utf-8", errors="replace", newline="") as f:
         for row in csv.DictReader(f):
@@ -83,35 +122,15 @@ def load_metadata():
             funcs_meta[addr] = row
     meta["functions"] = funcs_meta
 
-    # imports.csv
-    imports = []
-    with open(meta_dir / "imports.csv", "r", encoding="utf-8", errors="replace", newline="") as f:
-        for row in csv.DictReader(f):
-            imports.append(row)
-    meta["imports"] = imports
+    for key, fname in (
+        ("imports", "imports.csv"),
+        ("strings", "strings.csv"),
+        ("opcodes_v3", "opcodes_v3.csv"),
+        ("opcodes_detailed", "opcodes_detailed.csv"),
+    ):
+        with open(meta_dir / fname, "r", encoding="utf-8", errors="replace", newline="") as f:
+            meta[key] = list(csv.DictReader(f))
 
-    # strings.csv
-    strings = []
-    with open(meta_dir / "strings.csv", "r", encoding="utf-8", errors="replace", newline="") as f:
-        for row in csv.DictReader(f):
-            strings.append(row)
-    meta["strings"] = strings
-
-    # opcodes_v3.csv
-    opcodes_v3 = []
-    with open(meta_dir / "opcodes_v3.csv", "r", encoding="utf-8", errors="replace", newline="") as f:
-        for row in csv.DictReader(f):
-            opcodes_v3.append(row)
-    meta["opcodes_v3"] = opcodes_v3
-
-    # opcodes_detailed.csv
-    opcodes_detailed = []
-    with open(meta_dir / "opcodes_detailed.csv", "r", encoding="utf-8", errors="replace", newline="") as f:
-        for row in csv.DictReader(f):
-            opcodes_detailed.append(row)
-    meta["opcodes_detailed"] = opcodes_detailed
-
-    # rtti_vtables_full.json
     with open(meta_dir / "rtti_vtables_full.json", "r", encoding="utf-8", errors="replace") as f:
         meta["rtti"] = json.load(f)
 
@@ -122,14 +141,15 @@ def parse_all_batches(meta):
     batches_dir = GF_ROOT / "all_batches"
     c_files = sorted(batches_dir.glob("*.c"))
 
-    # Build quick lookup maps from metadata
+    # Correct schema: vt["vtable"] and vt["vfuncs"]
     rtti_funcs = set()
     rtti_func_to_class = defaultdict(list)
     for entry in meta["rtti"]:
         mangled = entry.get("mangled", "")
         for vt in entry.get("vtables", []):
-            for m in vt.get("methods", []):
-                va = m.get("va") if isinstance(m, dict) else m
+            if not isinstance(vt, dict):
+                continue
+            for va in vt.get("vfuncs", []):
                 if isinstance(va, str):
                     try:
                         v_int = int(va, 16)
@@ -143,7 +163,7 @@ def parse_all_batches(meta):
         tag = f"{op.get('channel')}:{op.get('opcode_hex')}({op.get('dir')})"
         for col in ("ctor", "t_ser", "t_deser", "t_exec", "c2s_send"):
             v = (op.get(col) or "").strip().lower().replace("0x", "")
-            if v:
+            if v and v != "004dd140":  # skip __purecall
                 opcode_func_map[v.zfill(8)].append(f"{tag}.{col}")
 
     string_func_map = defaultdict(list)
@@ -160,7 +180,6 @@ def parse_all_batches(meta):
             if len(string_func_map[addr_part]) < 5:
                 string_func_map[addr_part].append(val)
 
-    # Index CSV
     index_rows = 0
     idx_path = batches_dir / "ALL_FUNCTIONS_INDEX.csv"
     if idx_path.exists():
@@ -173,8 +192,11 @@ def parse_all_batches(meta):
     float_counter = Counter()
     hex_examples = defaultdict(list)
     float_examples = defaultdict(list)
+    total_c_text_bytes = 0
 
     for c_file in c_files:
+        f_sz = c_file.stat().st_size
+        total_c_text_bytes += f_sz
         text = c_file.read_text(encoding="utf-8", errors="replace")
         lines = text.splitlines()
         batch_name = c_file.stem
@@ -190,26 +212,34 @@ def parse_all_batches(meta):
             if not cur:
                 return
             body = "\n".join(cur["lines"])
+            body_no_str = STRING_LIT_RE.sub('""', body)
             addr_hex = cur["addr"].lower().zfill(8)
             addr_int = int(addr_hex, 16)
             fmeta = meta["functions"].get(addr_hex, {})
             cat = classify_function(cur["name"], addr_int, rtti_funcs)
-            callees = sorted(set(CALL_RE.findall(body)) - {cur["name"]})
-            hex_consts = set(HEX_CONST_RE.findall(body))
-            float_consts = set(FLOAT_CONST_RE.findall(body))
+            callees = sorted(set(CALL_RE.findall(body_no_str)) - {cur["name"]})
+            hex_consts = set(HEX_CONST_RE.findall(body_no_str))
+            float_consts = set(FLOAT_CONST_RE.findall(body_no_str))
 
             for hc in hex_consts:
                 val = int(hc, 16)
-                # Skip tiny/trivial masks and raw code/data pointers in .text/.rdata/.data
                 if 0x100 <= val <= 0x003FFFFF or val >= 0x01000000:
                     hex_counter[hc.lower()] += 1
                     if len(hex_examples[hc.lower()]) < 5:
                         hex_examples[hc.lower()].append(f"{cur['name']}@{batch_name}")
             for fc in float_consts:
-                if fc not in ("0.0", "1.0", "0.0f", "1.0f", "2.0", "2.0f"):
-                    float_counter[fc] += 1
-                    if len(float_examples[fc]) < 5:
-                        float_examples[fc].append(f"{cur['name']}@{batch_name}")
+                if fc in ("0.0", "1.0", "0.0f", "1.0f", "2.0", "2.0f"):
+                    continue
+                try:
+                    fval = float(fc.rstrip("fF"))
+                except ValueError:
+                    continue
+                # Filter IEEE-754 subnormals produced by Ghidra integer reinterpretation
+                if 0.0 < abs(fval) < 1e-37:
+                    continue
+                float_counter[fc] += 1
+                if len(float_examples[fc]) < 5:
+                    float_examples[fc].append(f"{cur['name']}@{batch_name}")
 
             rtti_hits = rtti_func_to_class.get(addr_int, [])
             for r in rtti_hits:
@@ -222,7 +252,6 @@ def parse_all_batches(meta):
                 if len(batch_strings) < 12:
                     batch_strings.append(sh)
 
-            # Extract first non-empty signature line
             sig_line = ""
             for ln in cur["lines"]:
                 s = ln.strip()
@@ -274,7 +303,7 @@ def parse_all_batches(meta):
             batch_summaries.append({
                 "batch": batch_name,
                 "file": c_file.name,
-                "file_bytes": c_file.stat().st_size,
+                "file_bytes": f_sz,
                 "func_count": len(batch_funcs),
                 "min_addr": f"0x{min_a:08x}",
                 "max_addr": f"0x{max_a:08x}",
@@ -290,6 +319,7 @@ def parse_all_batches(meta):
 
     return {
         "c_file_count": len(c_files),
+        "total_c_text_bytes": total_c_text_bytes,
         "index_rows": index_rows,
         "all_funcs": all_funcs,
         "batch_summaries": batch_summaries,
@@ -300,55 +330,67 @@ def parse_all_batches(meta):
     }
 
 
-def scan_client64():
-    if not CLIENT64_SRC.exists():
-        return {"files": [], "total_bytes": 0, "total_lines": 0, "types": [], "opcodes_seen": []}
+def scan_cpp_tree(base_dir: Path, label: str):
+    if not base_dir.exists():
+        return {"label": label, "files": [], "total_bytes": 0, "total_lines": 0, "cpp_types": [], "hlsl_types": [], "opcodes_seen_16bit": []}
     files_info = []
-    all_types = set()
+    all_cpp_types = set()
+    all_hlsl_types = set()
     all_opcodes = set()
     total_bytes = 0
     total_lines = 0
-    for fp in sorted(CLIENT64_SRC.rglob("*")):
-        if not fp.is_file():
+    for fp in sorted(base_dir.rglob("*")):
+        if not fp.is_file() or fp.suffix.lower() not in (".cpp", ".hpp", ".h", ".c", ".cc"):
             continue
-        rel = fp.relative_to(CLIENT64_SRC).as_posix()
+        rel = fp.relative_to(base_dir).as_posix()
         txt = fp.read_text(encoding="utf-8", errors="replace")
         lines = txt.splitlines()
         sz = fp.stat().st_size
         total_bytes += sz
         total_lines += len(lines)
-        types = sorted(set(CLIENT64_TYPE_RE.findall(txt)))
-        funcs = sorted(set(CLIENT64_FUNC_RE.findall(txt)))
-        ops = sorted(set(x.lower() for x in CLIENT64_OPCODE_RE.findall(txt)))
-        all_types.update(types)
-        all_opcodes.update(ops)
+
+        # Strip raw string literals (inline HLSL shaders) before C++ parsing
+        txt_no_raw = RAW_STRING_RE.sub('""', txt)
+        raw_types = [t for t in CLIENT64_TYPE_RE.findall(txt_no_raw) if t not in CPP_KEYWORDS]
+        cpp_types = sorted(set(t for t in raw_types if t not in HLSL_STRUCT_NAMES))
+        hlsl_in_file = sorted(set(t for t in CLIENT64_TYPE_RE.findall(txt) if t in HLSL_STRUCT_NAMES))
+        funcs = sorted(set(f for f in CLIENT64_FUNC_RE.findall(txt_no_raw) if f.split("::")[-1] not in CPP_KEYWORDS))
+
+        # Only scan 16-bit hex opcodes in network-related files
+        if "net" in rel.lower() or "protocol" in rel.lower() or "session" in rel.lower():
+            ops = sorted(set(x.lower() for x in CLIENT64_OPCODE_RE.findall(txt_no_raw)))
+            all_opcodes.update(ops)
+
+        all_cpp_types.update(cpp_types)
+        all_hlsl_types.update(hlsl_in_file)
         files_info.append({
             "path": rel,
             "bytes": sz,
             "lines": len(lines),
-            "types_count": len(types),
-            "types_sample": types[:12],
+            "cpp_types_count": len(cpp_types),
+            "cpp_types_sample": cpp_types[:12],
             "funcs_count": len(funcs),
             "funcs_sample": funcs[:12],
         })
     return {
+        "label": label,
         "files": files_info,
         "total_bytes": total_bytes,
         "total_lines": total_lines,
-        "types": sorted(all_types),
-        "opcodes_seen": sorted(all_opcodes),
+        "cpp_types": sorted(all_cpp_types),
+        "hlsl_types": sorted(all_hlsl_types),
+        "opcodes_seen_16bit": sorted(all_opcodes),
     }
 
 
-def write_outputs(meta, parsed, c64):
+def write_outputs(meta, parsed, c64_src, c64_libs):
     LAYER1_DIR.mkdir(parents=True, exist_ok=True)
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     all_funcs = parsed["all_funcs"]
     cat_counts = Counter(f["category"] for f in all_funcs)
-    total_code_bytes = sum(f["size_bytes"] for f in all_funcs)
-    named_files = list((GF_ROOT / "named").rglob("*"))
-    named_file_count = sum(1 for p in named_files if p.is_file())
+    total_x86_bytes = sum(f["size_bytes"] for f in all_funcs)
+    named_file_count = sum(1 for p in (GF_ROOT / "named").rglob("*") if p.is_file())
 
     # 00_MASTER_METRICS
     metrics = {
@@ -366,10 +408,14 @@ def write_outputs(meta, parsed, c64):
             "metadata_opcodes_v3_rows": len(meta["opcodes_v3"]),
             "metadata_opcodes_detailed_rows": len(meta["opcodes_detailed"]),
             "metadata_rtti_classes": len(meta["rtti"]),
-            "total_decompiled_code_bytes": total_code_bytes,
-            "client64_src_files": len(c64["files"]),
-            "client64_src_lines": c64["total_lines"],
-            "client64_src_bytes": c64["total_bytes"],
+            "total_decompiled_x86_code_bytes": total_x86_bytes,
+            "total_decompiled_c_text_bytes": parsed["total_c_text_bytes"],
+            "client64_src_files": len(c64_src["files"]),
+            "client64_src_lines": c64_src["total_lines"],
+            "client64_src_bytes": c64_src["total_bytes"],
+            "client64_libs_files": len(c64_libs["files"]),
+            "client64_libs_lines": c64_libs["total_lines"],
+            "client64_libs_bytes": c64_libs["total_bytes"],
         },
         "function_categories": dict(cat_counts),
         "address_bounds": {
@@ -412,12 +458,7 @@ def write_outputs(meta, parsed, c64):
     ]
     for k, v in metrics["exact_counts"].items():
         md0.append(f"| `{k}` | `{v}` |")
-    md0 += [
-        "",
-        "## Function Categories",
-        "| Category | Count |",
-        "|---|---:|",
-    ]
+    md0 += ["", "## Function Categories", "| Category | Count |", "|---|---:|"]
     for k, v in sorted(cat_counts.items(), key=lambda x: -x[1]):
         md0.append(f"| `{k}` | `{v}` |")
     md0 += [
@@ -438,12 +479,12 @@ def write_outputs(meta, parsed, c64):
         md0.append(f"| {i} | `{f['address']}` | `{f['name']}` | `{f['batch']}` | `{f['xrefs_count']}` | `{f['callers_count']}` | `{f['size_bytes']}` |")
     (LAYER1_DIR / "00_MASTER_METRICS.md").write_text("\n".join(md0) + "\n", encoding="utf-8")
 
-    # 01_BATCH_MAP (JSON + MD)
+    # 01_BATCH_MAP
     (LAYER1_DIR / "01_BATCH_MAP.json").write_text(json.dumps(parsed["batch_summaries"], indent=2), encoding="utf-8")
     md1 = [
         "# Batch Map (All 1,306 `.c` Batches — Zero-Rounding)",
         "",
-        "| Batch | Addr Range | Funcs | Code Bytes | File Bytes | RTTI | Opcodes | Top Functions |",
+        "| Batch | Addr Range | Funcs | x86 Bytes | C Text Bytes | RTTI | Opcodes | Top Functions |",
         "|---|---|---:|---:|---:|---:|---:|---|",
     ]
     for b in parsed["batch_summaries"]:
@@ -457,7 +498,7 @@ def write_outputs(meta, parsed, c64):
     cols = [
         "batch", "address", "name", "size_bytes", "line_count", "category",
         "callers_count", "callees_count", "xrefs_count", "is_thunk",
-        "calling_convention", "direct_calls_count", "rtti_classes", "opcodes", "signature"
+        "calling_convention", "direct_calls_count", "rtti_classes", "opcodes", "signature",
     ]
     with open(LAYER1_DIR / "02_FUNCTIONS_CATALOG.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
@@ -465,14 +506,18 @@ def write_outputs(meta, parsed, c64):
         for rec in all_funcs:
             w.writerow(rec)
 
-    # 03_RTTI_VTABLES_SUMMARY
+    # 03_RTTI_VTABLES_SUMMARY (fixed vtable & vfuncs keys!)
     rtti_by_cat = defaultdict(list)
+    total_vtables = 0
+    total_vfuncs = 0
     for entry in meta["rtti"]:
         mangled = entry.get("mangled", "")
         cat = classify_rtti_class(mangled)
         vts = entry.get("vtables", [])
-        vt_addrs = [v.get("va", "") if isinstance(v, dict) else str(v) for v in vts]
-        method_cnt = sum(len(v.get("methods", [])) for v in vts if isinstance(v, dict))
+        vt_addrs = [v.get("vtable", "") for v in vts if isinstance(v, dict) and v.get("vtable")]
+        method_cnt = sum(len(v.get("vfuncs", [])) for v in vts if isinstance(v, dict))
+        total_vtables += len(vts)
+        total_vfuncs += method_cnt
         rtti_by_cat[cat].append({
             "mangled": mangled,
             "td_va": entry.get("td_va", ""),
@@ -484,22 +529,22 @@ def write_outputs(meta, parsed, c64):
     md3 = [
         "# RTTI & VTables Index (Zero-Rounding)",
         "",
-        f"Total RTTI classes: `{len(meta['rtti'])}`",
+        f"Total RTTI classes: `{len(meta['rtti'])}` | Total VTables: `{total_vtables}` | Total VFunc Slots: `{total_vfuncs}`",
         "",
         "## Summary by Domain",
-        "| Domain | Classes | Total VTables | Total Methods |",
+        "| Domain | Classes | Total VTables | Total VFunc Slots |",
         "|---|---:|---:|---:|",
     ]
     for cat, items in sorted(rtti_by_cat.items(), key=lambda x: -len(x[1])):
         md3.append(f"| `{cat}` | `{len(items)}` | `{sum(i['vtable_count'] for i in items)}` | `{sum(i['method_count'] for i in items)}` |")
     for cat, items in sorted(rtti_by_cat.items(), key=lambda x: -len(x[1])):
-        md3 += ["", f"## Domain: `{cat}` (`{len(items)}` classes)", "| Class (Mangled) | TD VA | VTables | Methods |", "|---|---|---|---:|"]
+        md3 += ["", f"## Domain: `{cat}` (`{len(items)}` classes)", "| Class (Mangled) | TD VA | VTables | VFunc Slots |", "|---|---|---|---:|"]
         for i in sorted(items, key=lambda x: x["mangled"]):
             vts_s = ", ".join(i["vtable_addrs"])
             md3.append(f"| `{i['mangled'].replace('|', '\\|')}` | `{i['td_va']}` | `{vts_s}` | `{i['method_count']}` |")
     (LAYER1_DIR / "03_RTTI_VTABLES_SUMMARY.md").write_text("\n".join(md3) + "\n", encoding="utf-8")
 
-    # 04_NETWORK_OPCODES_COMPLETE.md
+    # 04_NETWORK_OPCODES_COMPLETE.md (exclude __purecall noise)
     by_ch = defaultdict(list)
     for op in meta["opcodes_v3"]:
         by_ch[op.get("channel", "UNKNOWN")].append(op)
@@ -524,7 +569,9 @@ def write_outputs(meta, parsed, c64):
             "|---:|---|---|---:|---|---|---|---|---|---|---|",
         ]
         for o in sorted(ops, key=lambda x: int(x.get("opcode", 0) or 0)):
-            s_val = (o.get("strings") or "").replace("|", "\\|")[:100]
+            is_pure = (o.get("t_deser") == "0x004dd140" or o.get("t_exec") == "0x004dd140")
+            raw_s = "" if is_pure else (o.get("strings") or "")
+            s_val = raw_s.replace("|", "\\|")[:100]
             md4.append(
                 f"| `{o.get('opcode','')}` | `{o.get('opcode_hex','')}` | `{o.get('dir','')}` | `{o.get('alloc_size','')}` | `{o.get('global_op','')}` | `{o.get('ctor','')}` | `{o.get('t_ser','')}` | `{o.get('t_deser','')}` | `{o.get('t_exec','')}` | `{o.get('c2s_send','')}` | {s_val} |"
             )
@@ -556,7 +603,7 @@ def write_outputs(meta, parsed, c64):
     str_domains = {
         "assets_3d_nif_kfm_fsm": re.compile(r"\.(?:nif|kfm|kf|fsm|dds|tga|bmp|png|fx|hlsl)\b", re.I),
         "data_tables_ini_db_pkg": re.compile(r"\.(?:ini|db|pkg|txt|xml|csv|cfg|dat|lua|ui)\b", re.I),
-        "audio_files": re.compile(r"\.(?:wav|mp3|ogg|bik|mp4)\b", re.I),
+        "audio_files": re.compile(r"\.(?:wav|mp3|ogg|ogv|bik|mp4)\b", re.I),
         "network_protocol": re.compile(r"(?:socket|packet|opcode|login|world|zone|connect|disconnect|server|port|http|tcp|udp)", re.I),
         "ui_windows_controls": re.compile(r"(?:Wnd|Dialog|Button|Tooltip|Minimap|Radar|ZoneMap|Inventory|Quest|Skill|Chat|Hud|GUI)", re.I),
         "gamebryo_engine": re.compile(r"(?:Ni[A-Z]\w+|Gamebryo|Direct3D|D3D9|Shader|Render|Camera|Frustum|Collision|Bip01)", re.I),
@@ -587,9 +634,9 @@ def write_outputs(meta, parsed, c64):
             md6.append(f"| `{s.get('address','')}` | `{s.get('xrefs_count','0')}` | `{xf}` | `{v}` |")
     (LAYER1_DIR / "06_STRINGS_INDEX_BY_DOMAIN.md").write_text("\n".join(md6) + "\n", encoding="utf-8")
 
-    # 07_CONSTANTS_AND_MAGIC_NUMBERS.md
+    # 07_CONSTANTS_AND_MAGIC_NUMBERS.md (filtered strings & subnormals)
     md7 = [
-        "# Exact Constants & Magic Numbers (Top 250 Hex & Top 250 Floats)",
+        "# Exact Constants & Magic Numbers (Top 250 Hex & Top 250 Clean Floats)",
         "",
         "## Top 250 Non-Trivial Hex Constants",
         "| Constant | Decimal | Occurrences | Sample Functions |",
@@ -600,7 +647,7 @@ def write_outputs(meta, parsed, c64):
         md7.append(f"| `{hc}` | `{int(hc, 16)}` | `{cnt}` | `{ex}` |")
     md7 += [
         "",
-        "## Top 250 Non-Trivial Float Constants",
+        "## Top 250 Non-Trivial Float Constants (Strings & Subnormals < 1e-37 Excluded)",
         "| Float Literal | Occurrences | Sample Functions |",
         "|---|---:|---|",
     ]
@@ -609,31 +656,42 @@ def write_outputs(meta, parsed, c64):
         md7.append(f"| `{fc}` | `{cnt}` | `{ex}` |")
     (LAYER1_DIR / "07_CONSTANTS_AND_MAGIC_NUMBERS.md").write_text("\n".join(md7) + "\n", encoding="utf-8")
 
-    # 08_CLIENT64_PARITY_INDEX
-    (LAYER1_DIR / "08_CLIENT64_PARITY_INDEX.json").write_text(json.dumps(c64, indent=2), encoding="utf-8")
+    # 08_CLIENT64_PARITY_INDEX (src + libs, clean C++ parser)
+    c64_combined = {"src": c64_src, "libs": c64_libs}
+    (LAYER1_DIR / "08_CLIENT64_PARITY_INDEX.json").write_text(json.dumps(c64_combined, indent=2), encoding="utf-8")
     md8 = [
-        "# `client64` Source Inventory & Parity Baseline",
+        "# `client64` Source & Libs Inventory (Clean C++ Parser)",
         "",
-        f"Total files: `{len(c64['files'])}` | Total lines: `{c64['total_lines']}` | Total bytes: `{c64['total_bytes']}`",
+        f"- `client64/src`: `{len(c64_src['files'])}` files | `{c64_src['total_lines']}` lines | `{c64_src['total_bytes']}` bytes | `{len(c64_src['cpp_types'])}` pure C++ types | `{len(c64_src['hlsl_types'])}` HLSL structs",
+        f"- `client64/libs`: `{len(c64_libs['files'])}` files | `{c64_libs['total_lines']}` lines | `{c64_libs['total_bytes']}` bytes | `{len(c64_libs['cpp_types'])}` pure C++ types",
         "",
-        "## Source Files (`re-project/client64/src`)",
-        "| File | Lines | Bytes | Types | Functions | Sample Types |",
+        "## `re-project/client64/src`",
+        "| File | Lines | Bytes | C++ Types | Functions | Sample Types |",
         "|---|---:|---:|---:|---:|---|",
     ]
-    for f in c64["files"]:
-        ts = ", ".join(f["types_sample"][:6])
-        md8.append(f"| `{f['path']}` | `{f['lines']}` | `{f['bytes']}` | `{f['types_count']}` | `{f['funcs_count']}` | `{ts}` |")
+    for f in c64_src["files"]:
+        ts = ", ".join(f["cpp_types_sample"][:6])
+        md8.append(f"| `{f['path']}` | `{f['lines']}` | `{f['bytes']}` | `{f['cpp_types_count']}` | `{f['funcs_count']}` | `{ts}` |")
+    md8 += [
+        "",
+        "## `re-project/client64/libs`",
+        "| File | Lines | Bytes | C++ Types | Functions | Sample Types |",
+        "|---|---:|---:|---:|---:|---|",
+    ]
+    for f in c64_libs["files"]:
+        ts = ", ".join(f["cpp_types_sample"][:6])
+        md8.append(f"| `{f['path']}` | `{f['lines']}` | `{f['bytes']}` | `{f['cpp_types_count']}` | `{f['funcs_count']}` | `{ts}` |")
     (LAYER1_DIR / "08_CLIENT64_PARITY_INDEX.md").write_text("\n".join(md8) + "\n", encoding="utf-8")
 
-    print(f"Layer 1 generated successfully in {LAYER1_DIR}")
-    print(f"Parsed {len(all_funcs)} functions across {parsed['c_file_count']} batches.")
+    print(f"Layer 1 v2 generated! funcs={len(all_funcs)} rtti_vtables={total_vtables} rtti_vfuncs={total_vfuncs} c64_src_types={len(c64_src['cpp_types'])} c64_libs_files={len(c64_libs['files'])}")
 
 
 def main():
     meta = load_metadata()
     parsed = parse_all_batches(meta)
-    c64 = scan_client64()
-    write_outputs(meta, parsed, c64)
+    c64_src = scan_cpp_tree(CLIENT64_SRC, "client64/src")
+    c64_libs = scan_cpp_tree(CLIENT64_LIBS, "client64/libs")
+    write_outputs(meta, parsed, c64_src, c64_libs)
 
 
 if __name__ == "__main__":

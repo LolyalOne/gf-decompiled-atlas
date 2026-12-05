@@ -7,7 +7,7 @@ Total strings in `decompiled/metadata/strings.csv`: `8237`
 |---|---:|
 | `assets_3d_nif_kfm_fsm` | `350` |
 | `data_tables_ini_db_pkg` | `411` |
-| `audio_files` | `91` |
+| `audio_files` | `92` |
 | `network_protocol` | `375` |
 | `ui_windows_controls` | `799` |
 | `gamebryo_engine` | `799` |
@@ -420,7 +420,7 @@ Total strings in `decompiled/metadata/strings.csv`: `8237`
 | `0x00c96354` | `1` | `0x006f61a0:FUN_006f61a0` | `ElfSchoolWnd.xml` |
 | `0x00c96368` | `1` | `0x006f61a0:FUN_006f61a0` | `StrengthenEx.xml` |
 
-## `audio_files` (top 200 by XRefs out of `91`)
+## `audio_files` (top 200 by XRefs out of `92`)
 | Address | XRefs | XRef Funcs | Value |
 |---|---:|---|---|
 | `0x00c90f4c` | `21` | `0x00639360:FUN_00639360;0x0093f7d0:FUN_0093f7d0;0x0093dda0:FUN_0093dda0;0x00951840:FUN_009` | `%s%s.wav` |
@@ -512,6 +512,7 @@ Total strings in `decompiled/metadata/strings.csv`: `8237`
 | `0x00c9fb68` | `1` | `0x007f4980:FUN_007f4980` | `sound\\%s.wav` |
 | `0x00ca2c80` | `1` | `0x0085fdf0:FUN_0085fdf0` | `sound/map pin.wav` |
 | `0x00cc4df8` | `1` | `0x00ba70c0:FUN_00ba70c0` | `%sUI060.wav` |
+| `0x00c8d7b3` | `0` | `` | `?Movies/Opening.ogv` |
 | `0x00c91c70` | `0` | `` | `magic2miss.wav` |
 | `0x00cc496b` | `0` | `` | `Bpickup.wav` |
 

@@ -1,4 +1,4 @@
-# Exact Constants & Magic Numbers (Top 250 Hex & Top 250 Floats)
+# Exact Constants & Magic Numbers (Top 250 Hex & Top 250 Clean Floats)
 
 ## Top 250 Non-Trivial Hex Constants
 | Constant | Decimal | Occurrences | Sample Functions |
@@ -56,9 +56,9 @@
 | `0x1000` | `4096` | `98` | `FUN_0040acd0@batch_0009, FUN_00490f20@batch_0080, FUN_00499d40@batch_0081, FUN_0049d010@batch_0081, FUN_0049d8c0@batch_0081` |
 | `0x1a8` | `424` | `97` | `FUN_004571e0@batch_0047, FUN_00457270@batch_0047, FUN_00458370@batch_0048, FUN_00545de0@batch_0138, FUN_00549ff0@batch_0139` |
 | `0x10000000` | `268435456` | `97` | `FUN_004975c0@batch_0081, FUN_00499110@batch_0081, FUN_00499d40@batch_0081, FUN_0049cad0@batch_0081, FUN_004f71fe@batch_0121` |
-| `0x3ed` | `1005` | `96` | `FUN_004de2c0@batch_0110, ___libm_error_support@batch_0116, FUN_00584267@batch_0166, FUN_00611cd0@batch_0210, FUN_006e2690@batch_0325` |
 | `0x10000` | `65536` | `95` | `FUN_00406010@batch_0006, FUN_004063e0@batch_0006, FUN_00409d20@batch_0008, FUN_00499110@batch_0081, FUN_00499d40@batch_0081` |
 | `0x3fffffff` | `1073741823` | `95` | `FUN_0047f930@batch_0073, __setargv@batch_0116, FUN_00507100@batch_0129, FUN_00538790@batch_0133, FUN_005413e1@batch_0136` |
+| `0x3ed` | `1005` | `95` | `FUN_004de2c0@batch_0110, ___libm_error_support@batch_0116, FUN_00611cd0@batch_0210, FUN_006e2690@batch_0325, FUN_006e3190@batch_0325` |
 | `0x168` | `360` | `94` | `FUN_00474640@batch_0067, FUN_004749f0@batch_0067, FUN_004fead0@batch_0126, FUN_00553860@batch_0143, FUN_005585e0@batch_0146` |
 | `0x184` | `388` | `94` | `FUN_0047b470@batch_0070, FUN_0057c880@batch_0163, FUN_005d06ba@batch_0180, FUN_00608170@batch_0205, FUN_00609910@batch_0206` |
 | `0x1b0` | `432` | `93` | `FUN_00406ff0@batch_0006, FUN_005490b0@batch_0139, FUN_00549ff0@batch_0139, FUN_0054bf30@batch_0140, FUN_00553860@batch_0143` |
@@ -130,8 +130,8 @@
 | `0x3eb` | `1003` | `54` | `___libm_error_support@batch_0116, FUN_00583e4c@batch_0166, FUN_007276b0@batch_0339, FUN_0073cb70@batch_0345, FUN_0075fb10@batch_0354` |
 | `0xbba` | `3002` | `54` | `FUN_006a6410@batch_0298, FUN_006a6a40@batch_0298, FUN_006e7360@batch_0327, FUN_006e7f80@batch_0327, FUN_006ea440@batch_0327` |
 | `0x111` | `273` | `53` | `FUN_00409da0@batch_0008, FUN_0040a460@batch_0008, FUN_00530930@batch_0131, FUN_0054bf30@batch_0140, FUN_005816ff@batch_0165` |
-| `0x7d4` | `2004` | `53` | `FUN_005440a0@batch_0137, FUN_005445e0@batch_0137, FUN_005cc8c2@batch_0179, FUN_0069fba0@batch_0295, FUN_00708a60@batch_0333` |
 | `0x7e4` | `2020` | `53` | `FUN_005440a0@batch_0137, FUN_005445e0@batch_0137, FUN_005cca8d@batch_0179, FUN_006f1160@batch_0329, FUN_006f1f20@batch_0329` |
+| `0x7d4` | `2004` | `53` | `FUN_005440a0@batch_0137, FUN_005445e0@batch_0137, FUN_005cc8c2@batch_0179, FUN_0069fba0@batch_0295, FUN_00708a60@batch_0333` |
 | `0x230` | `560` | `53` | `FUN_00549ff0@batch_0139, FUN_0054dd30@batch_0141, FUN_00557e80@batch_0146, FUN_005585e0@batch_0146, FUN_0057c880@batch_0163` |
 | `0x280` | `640` | `53` | `FUN_0057b610@batch_0162, FUN_0057fe76@batch_0164, FUN_0057ffb5@batch_0164, FUN_0058039d@batch_0165, FUN_00580c4c@batch_0165` |
 | `0x274` | `628` | `53` | `FUN_006217e0@batch_0218, FUN_0069a7d0@batch_0295, FUN_006a71d0@batch_0299, FUN_00714f70@batch_0335, FUN_0072af70@batch_0340` |
@@ -159,8 +159,8 @@
 | `0x7fffbffb` | `2147467259` | `49` | `FUN_00581c51@batch_0165, FUN_00585efe@batch_0166, FUN_005860f4@batch_0167, FUN_00588ebc@batch_0167, FUN_0059163b@batch_0167` |
 | `0x7d5` | `2005` | `49` | `FUN_005cda33@batch_0179, FUN_005cda3e@batch_0179, FUN_005cdea4@batch_0179, FUN_00700ad0@batch_0332, FUN_00725540@batch_0338` |
 | `0x10e` | `270` | `48` | `FUN_00489b50@batch_0078, FUN_00530930@batch_0131, FUN_00546b10@batch_0138, FUN_005490b0@batch_0139, FUN_00549230@batch_0139` |
-| `0x24c` | `588` | `48` | `FUN_0054b8f0@batch_0139, FUN_005ed920@batch_0191, FUN_005f3840@batch_0194, FUN_00608170@batch_0205, FUN_00609910@batch_0206` |
 | `0x25c` | `604` | `48` | `FUN_0054b8f0@batch_0139, FUN_0057c880@batch_0163, FUN_006217e0@batch_0218, FUN_0068b4b0@batch_0289, FUN_00695470@batch_0294` |
+| `0x24c` | `588` | `48` | `FUN_0054b8f0@batch_0139, FUN_005ed920@batch_0191, FUN_005f3840@batch_0194, FUN_00608170@batch_0205, FUN_00609910@batch_0206` |
 | `0xbcc` | `3020` | `48` | `FUN_005b1249@batch_0174, FUN_005b17e3@batch_0174, FUN_00700960@batch_0332, FUN_00702470@batch_0332, FUN_0070e160@batch_0335` |
 | `0x20000` | `131072` | `47` | `FUN_004067a0@batch_0006, FUN_0040a690@batch_0008, FUN_00490f20@batch_0080, FUN_00499110@batch_0081, FUN_00499d40@batch_0081` |
 | `0x10a` | `266` | `47` | `FUN_00489b50@batch_0078, FUN_005816ff@batch_0165, FUN_005b1cb0@batch_0174, FUN_005b3a91@batch_0174, FUN_005b4dfa@batch_0174` |
@@ -183,8 +183,8 @@
 | `0x21c` | `540` | `44` | `FUN_005b870c@batch_0175, FUN_005c0bbb@batch_0176, FUN_005c486e@batch_0177, FUN_006095c0@batch_0206, FUN_00627ed0@batch_0221` |
 | `0x7ee` | `2030` | `44` | `FUN_005cd542@batch_0179, FUN_006f1160@batch_0329, FUN_006f1f20@batch_0329, FUN_0073d820@batch_0346, FUN_00742e50@batch_0347` |
 | `0xfff` | `4095` | `43` | `FUN_0045ea30@batch_0052, FUN_00464be0@batch_0056, FUN_00476900@batch_0068, FUN_00484860@batch_0076, FUN_004b8d20@batch_0084` |
-| `0x254` | `596` | `43` | `FUN_0057c880@batch_0163, FUN_00608170@batch_0205, FUN_00609910@batch_0206, FUN_006217e0@batch_0218, FUN_0068ce10@batch_0290` |
 | `0x2f8` | `760` | `43` | `FUN_0057c880@batch_0163, FUN_00611cd0@batch_0210, FUN_00623b70@batch_0219, FUN_00624fc0@batch_0221, FUN_006279f0@batch_0221` |
+| `0x254` | `596` | `43` | `FUN_0057c880@batch_0163, FUN_00608170@batch_0205, FUN_00609910@batch_0206, FUN_006217e0@batch_0218, FUN_0068ce10@batch_0290` |
 | `0x109` | `265` | `42` | `FUN_004d2b00@batch_0100, FUN_004d53c0@batch_0101, FUN_004d5620@batch_0101, FUN_004d5820@batch_0101, FUN_004d5b60@batch_0102` |
 | `0x3fc` | `1020` | `42` | `FUN_004fab70@batch_0123, FUN_005078a0@batch_0130, FUN_0050bea0@batch_0130, FUN_0057c880@batch_0163, FUN_00625000@batch_0221` |
 | `0x264` | `612` | `42` | `FUN_0057c880@batch_0163, FUN_005f3840@batch_0194, FUN_006217e0@batch_0218, FUN_0069cbd0@batch_0295, FUN_006a6410@batch_0298` |
@@ -229,8 +229,8 @@
 | `0x2d0` | `720` | `34` | `FUN_004e9e33@batch_0116, FUN_004e9e3a@batch_0116, FUN_00558120@batch_0146, FUN_00624320@batch_0220, FUN_00624390@batch_0220` |
 | `0x126` | `294` | `34` | `FUN_00530930@batch_0131, FUN_005b1cb0@batch_0174, FUN_005b3a91@batch_0174, FUN_005b4dfa@batch_0174, FUN_005f7f70@batch_0195` |
 | `0x60000000` | `1610612736` | `34` | `FUN_00565660@batch_0152, FUN_00566bf0@batch_0153, FUN_00566de0@batch_0153, FUN_005896a2@batch_0167, FUN_00596ca7@batch_0169` |
-| `0x11000000` | `285212672` | `34` | `FUN_00584a90@batch_0166, FUN_00588a9e@batch_0167, FUN_00592797@batch_0167, FUN_0059e48d@batch_0172, FUN_005a0008@batch_0172` |
 | `0x20500000` | `542113792` | `34` | `FUN_00584a90@batch_0166, FUN_005860f4@batch_0167, FUN_00586c83@batch_0167, FUN_00587525@batch_0167, FUN_00587aa3@batch_0167` |
+| `0x11000000` | `285212672` | `34` | `FUN_00584a90@batch_0166, FUN_00588a9e@batch_0167, FUN_00592797@batch_0167, FUN_0059e48d@batch_0172, FUN_005a0008@batch_0172` |
 | `0x2711` | `10001` | `34` | `FUN_00614500@batch_0211, FUN_006bdc40@batch_0308, FUN_00723910@batch_0338, FUN_0073d530@batch_0346, FUN_0073fdd0@batch_0346` |
 | `0x290` | `656` | `34` | `FUN_006217e0@batch_0218, FUN_0067a380@batch_0282, FUN_0068b360@batch_0289, FUN_0068bb30@batch_0289, FUN_00695470@batch_0294` |
 | `0x13ec` | `5100` | `34` | `FUN_00627ed0@batch_0221, FUN_0067f920@batch_0285, FUN_006e5a30@batch_0327, FUN_006e7360@batch_0327, FUN_006e7f80@batch_0327` |
@@ -254,84 +254,12 @@
 | `0x7fff` | `32767` | `31` | `FUN_00457fe0@batch_0048, _getenv@batch_0108, ___tmainCRTStartup@batch_0110, _rand@batch_0111, __fload@batch_0116` |
 | `0x195` | `405` | `31` | `FUN_00502fc0@batch_0127, FUN_006aa5d0@batch_0300, FUN_006aae60@batch_0300, FUN_006ac6e0@batch_0300, FUN_0071f790@batch_0338` |
 
-## Top 250 Non-Trivial Float Constants
+## Top 250 Non-Trivial Float Constants (Strings & Subnormals < 1e-37 Excluded)
 | Float Literal | Occurrences | Sample Functions |
 |---|---:|---|
-| `0.5` | `10` | `FUN_004a2e50@batch_0082, FUN_004b3230@batch_0083, FUN_004b3810@batch_0083, FUN_004b3df0@batch_0083, FUN_004b43d0@batch_0083` |
-| `2.8026e-45` | `8` | `FUN_00412d30@batch_0015, FUN_00461ec0@batch_0054, FUN_00689d80@batch_0288, FUN_006cdb70@batch_0318, FUN_006cddf0@batch_0318` |
-| `1.4013e-45` | `7` | `FUN_0040ae00@batch_0009, FUN_00412d30@batch_0015, FUN_00461ec0@batch_0054, FUN_009852c0@batch_0504, FUN_009b99b0@batch_0516` |
 | `0.6931471805599453` | `5` | `FUN_00406510@batch_0006, FUN_00406580@batch_0006, FUN_00584a90@batch_0166, FUN_005a5a14@batch_0172, FUN_005ac654@batch_0173` |
-| `9.9609381e-1` | `4` | `FUN_0050a990@batch_0130, FUN_00513870@batch_0131, FUN_00518a30@batch_0131, FUN_00532330@batch_0131` |
-| `1.5199185e-5` | `4` | `FUN_0050a990@batch_0130, FUN_00513870@batch_0131, FUN_00518a30@batch_0131, FUN_00532330@batch_0131` |
-| `3.8909914e-3` | `4` | `FUN_0050a990@batch_0130, FUN_00513870@batch_0131, FUN_00518a30@batch_0131, FUN_00532330@batch_0131` |
-| `3.3f` | `4` | `FUN_00678e80@batch_0282, FUN_006797a0@batch_0282, FUN_0067a380@batch_0282, FUN_0067c830@batch_0282` |
-| `1.67862e-41` | `4` | `FUN_006cdb70@batch_0318, FUN_006cddf0@batch_0318, FUN_006ce310@batch_0318, FUN_006ce580@batch_0318` |
-| `0.2f` | `4` | `FUN_0077c4b0@batch_0363, FUN_008e63a0@batch_0463, FUN_009a49a0@batch_0512, FUN_009a56b0@batch_0512` |
-| `5.3f` | `3` | `FUN_00455c20@batch_0046, FUN_00455c80@batch_0046, FUN_00474140@batch_0066` |
 | `1.4426950408889634` | `3` | `FUN_004cd0d0@batch_0096, FUN_004cd100@batch_0096, FUN_004d3290@batch_0100` |
-| `0.715158` | `3` | `FUN_00513870@batch_0131, FUN_00518030@batch_0131, FUN_00518da0@batch_0131` |
-| `0.212656` | `3` | `FUN_00513870@batch_0131, FUN_00518030@batch_0131, FUN_00518da0@batch_0131` |
-| `0.072186` | `3` | `FUN_00513870@batch_0131, FUN_00518030@batch_0131, FUN_00518da0@batch_0131` |
-| `4.2f` | `3` | `FUN_007b3f80@batch_0379, FUN_007bd990@batch_0383, FUN_007c3bf0@batch_0384` |
-| `5.60519e-45` | `2` | `FUN_00411d30@batch_0014, FUN_0083cd10@batch_0414` |
-| `4.2039e-45` | `2` | `FUN_00412d30@batch_0015, FUN_00689d80@batch_0288` |
-| `3.0` | `2` | `FUN_004a1d50@batch_0082, FUN_00513870@batch_0131` |
-| `128.0` | `2` | `FUN_004ec3b9@batch_0117, FUN_00518030@batch_0131` |
-| `7.5` | `2` | `FUN_00512320@batch_0131, FUN_00513870@batch_0131` |
-| `3.5f` | `2` | `FUN_005eeb20@batch_0191, FUN_005eee70@batch_0191` |
-| `1.12104e-44` | `2` | `FUN_00620670@batch_0217, FUN_0083cd10@batch_0414` |
-| `100.00` | `2` | `FUN_009188d0@batch_0478, FUN_00918c30@batch_0478` |
-| `1.4013e-43` | `2` | `FUN_00939e40@batch_0487, FUN_00947be0@batch_0490` |
-| `192.168` | `2` | `FUN_0097d470@batch_0503, FUN_00a34f50@batch_0575` |
-| `4.0` | `2` | `FUN_009e19e0@batch_0537, FUN_009e24d0@batch_0538` |
-| `3.51` | `2` | `FUN_009e19e0@batch_0537, FUN_009e24d0@batch_0538` |
-| `0.3f` | `2` | `FUN_009e2030@batch_0537, FUN_009e2260@batch_0538` |
-| `2.4` | `1` | `FUN_00406f60@batch_0006` |
-| `6.1f` | `1` | `FUN_00406ff0@batch_0006` |
-| `7.1f` | `1` | `FUN_00406ff0@batch_0006` |
-| `5.1f` | `1` | `FUN_00406ff0@batch_0006` |
-| `20.3` | `1` | `FUN_004575a0@batch_0047` |
-| `0.05` | `1` | `FUN_004a2e50@batch_0082` |
 | `3.141592653589793` | `1` | `FUN_004dea48@batch_0110` |
-| `1.8446744073709552e+19` | `1` | `FUN_004ec3b9@batch_0117` |
 | `0.0078125` | `1` | `FUN_004ec3b9@batch_0117` |
-| `0.2` | `1` | `FUN_00510a80@batch_0131` |
-| `0.8` | `1` | `FUN_00510a80@batch_0131` |
-| `4.5` | `1` | `FUN_00512320@batch_0131` |
-| `11.5` | `1` | `FUN_00512320@batch_0131` |
-| `1.5` | `1` | `FUN_00512320@batch_0131` |
-| `3.5` | `1` | `FUN_00512320@batch_0131` |
-| `2.5` | `1` | `FUN_00512320@batch_0131` |
-| `30.0` | `1` | `FUN_00513870@batch_0131` |
-| `15.0` | `1` | `FUN_00513870@batch_0131` |
-| `32.0` | `1` | `FUN_00513870@batch_0131` |
-| `3.75` | `1` | `FUN_00513870@batch_0131` |
-| `1536.0` | `1` | `FUN_00513870@batch_0131` |
-| `6.0` | `1` | `FUN_00513870@batch_0131` |
-| `256.0` | `1` | `FUN_00518030@batch_0131` |
-| `0.75` | `1` | `FUN_00518da0@batch_0131` |
-| `0.35` | `1` | `FUN_00518da0@batch_0131` |
-| `0.40` | `1` | `FUN_00518da0@batch_0131` |
-| `0.75f` | `1` | `FUN_0053c8d0@batch_0134` |
-| `0.250f` | `1` | `FUN_0053c8d0@batch_0134` |
-| `0.125f` | `1` | `FUN_0053c8d0@batch_0134` |
-| `0.5f` | `1` | `FUN_0053c8d0@batch_0134` |
-| `0.166f` | `1` | `FUN_0053c8d0@batch_0134` |
-| `8.5f` | `1` | `FUN_0055d890@batch_0148` |
-| `5.0` | `1` | `FUN_005f0200@batch_0192` |
-| `127.0` | `1` | `FUN_005f38f0@batch_0194` |
-| `0.1f` | `1` | `FUN_00608170@batch_0205` |
-| `8.26766e-44` | `1` | `FUN_00689d80@batch_0288` |
-| `1.29592e-41` | `1` | `FUN_00689d80@batch_0288` |
-| `2.60642e-43` | `1` | `FUN_006a9f00@batch_0300` |
-| `2.63444e-43` | `1` | `FUN_006ab510@batch_0300` |
-| `3.44719e-43` | `1` | `FUN_00709570@batch_0333` |
-| `4.48416e-44` | `1` | `FUN_007f3570@batch_0395` |
-| `00.00` | `1` | `FUN_007feb30@batch_0397` |
-| `1.4027e-42` | `1` | `FUN_009b99b0@batch_0516` |
-| `8.1` | `1` | `FUN_009e19e0@batch_0537` |
-| `4.01` | `1` | `FUN_009e6ac0@batch_0540` |
-| `1.4801934e-38` | `1` | `FUN_00a12d30@batch_0556` |
-| `1.4802049e-38` | `1` | `FUN_00a12d30@batch_0556` |
-| `1.2` | `1` | `FUN_00a27560@batch_0567` |
-| `4.1f` | `1` | `FUN_00b930e0@batch_0750` |
+| `1.8446744073709552e+19` | `1` | `FUN_004ec3b9@batch_0117` |
+| `128.0` | `1` | `FUN_004ec3b9@batch_0117` |

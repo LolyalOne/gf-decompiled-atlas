@@ -1,6 +1,6 @@
 # Grand Fantasia (`GrandFantasia.exe`) — Layer 1 Master Metrics (Zero-Rounding)
 
-Generated UTC: `2026-12-03T00:21:54Z`
+Generated UTC: `2026-12-05T02:42:22Z`
 
 ## Exact Inventory Counts
 | Metric | Exact Value |
@@ -16,17 +16,22 @@ Generated UTC: `2026-12-03T00:21:54Z`
 | `metadata_opcodes_v3_rows` | `694` |
 | `metadata_opcodes_detailed_rows` | `694` |
 | `metadata_rtti_classes` | `700` |
-| `total_decompiled_code_bytes` | `7686163` |
+| `total_decompiled_x86_code_bytes` | `7686163` |
+| `total_decompiled_c_text_bytes` | `46621170` |
 | `client64_src_files` | `28` |
 | `client64_src_lines` | `34526` |
 | `client64_src_bytes` | `1631088` |
+| `client64_libs_files` | `68` |
+| `client64_libs_lines` | `119403` |
+| `client64_libs_bytes` | `4953084` |
 
 ## Function Categories
 | Category | Count |
 |---|---:|
-| `game_or_engine` | `30195` |
+| `game_or_engine` | `26884` |
 | `named_symbol` | `21203` |
-| `crt_range_candidate` | `473` |
+| `rtti_vtable_method` | `3315` |
+| `crt_range_candidate` | `469` |
 | `crt_stl` | `347` |
 
 ## Top 30 Largest Functions (Exact Bytes)
